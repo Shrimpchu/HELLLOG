@@ -1,0 +1,2752 @@
+{
+  "weapons": [
+    {
+      "id": "ar_23_liberator",
+      "name": "AR-23 Liberator",
+      "zh_cn": "AR-23 解放者",
+      "zh_tw": "AR-23 解放者",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_23_liberator.png"
+    },
+    {
+      "id": "ar_23p_liberator_penetrator",
+      "name": "AR-23P Liberator Penetrator",
+      "zh_cn": "AR-23P 穿甲“解放者”",
+      "zh_tw": "AR-23P 穿甲解放者",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_23p_liberator_penetrator.png"
+    },
+    {
+      "id": "ar_23c_liberator_concussive",
+      "name": "AR-23C Liberator Concussive",
+      "zh_cn": "AR-23C 震荡“解放者”",
+      "zh_tw": "AR-23C 震盪解放者",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_23c_liberator_concussive.png"
+    },
+    {
+      "id": "br_14_adjudicator",
+      "name": "BR-14 Adjudicator",
+      "zh_cn": "BR-14 审判者",
+      "zh_tw": "BR-14 審判者",
+      "kind": "weapons",
+      "image": "assets/weapons/br_14_adjudicator.png"
+    },
+    {
+      "id": "ar_61_tenderizer",
+      "name": "AR-61 Tenderizer",
+      "zh_cn": "AR-61 肉锤",
+      "zh_tw": "AR-61 肉錘",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_61_tenderizer.png"
+    },
+    {
+      "id": "ar_23a_liberator_carbine",
+      "name": "AR-23A Liberator Carbine",
+      "zh_cn": "AR-23A “解放者”卡宾枪",
+      "zh_tw": "AR-23A 卡賓槍解放者",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_23a_liberator_carbine.png"
+    },
+    {
+      "id": "sta_52_assault_rifle",
+      "name": "StA-52 Assault Rifle",
+      "zh_cn": "StA-52 突击步枪",
+      "zh_tw": "StA-52 突擊步槍",
+      "kind": "weapons",
+      "image": "assets/weapons/sta_52_assault_rifle.png"
+    },
+    {
+      "id": "ar_32_pacifier",
+      "name": "AR-32 Pacifier",
+      "zh_cn": "AR-32 安抚者",
+      "zh_tw": "AR-32 安撫者",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_32_pacifier.png"
+    },
+    {
+      "id": "ma5c_assault_rifle",
+      "name": "MA5C Assault Rifle",
+      "zh_cn": "MA5C Assault Rifle",
+      "zh_tw": "MA5C Assault Rifle",
+      "kind": "weapons",
+      "image": "assets/weapons/ma5c_assault_rifle.png"
+    },
+    {
+      "id": "ar_2_coyote",
+      "name": "AR-2 Coyote",
+      "zh_cn": "AR-2 野狼",
+      "zh_tw": "AR-2 郊狼",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_2_coyote.png"
+    },
+    {
+      "id": "ar_gl_21_one_two",
+      "name": "AR/GL-21 One-Two",
+      "zh_cn": "AR/GL-21 幺二",
+      "zh_tw": "AR/GL-21 雙響",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_gl_21_one_two.png"
+    },
+    {
+      "id": "ar_59_suppressor",
+      "name": "AR-59 Suppressor",
+      "zh_cn": "AR-59 消音器",
+      "zh_tw": "AR-59 消音器",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_59_suppressor.png"
+    },
+    {
+      "id": "ar_11_arbitrator",
+      "name": "AR-11 Arbitrator",
+      "zh_cn": "AR-11 仲裁者",
+      "zh_tw": "AR-11 仲裁者",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_11_arbitrator.png"
+    },
+    {
+      "id": "ar_23l_liberator_legacy",
+      "name": "AR-23L Liberator Legacy",
+      "zh_cn": "AR-23L “解放者”传承",
+      "zh_tw": "AR-23L 解放者「榮光」",
+      "kind": "weapons",
+      "image": "assets/weapons/ar_23l_liberator_legacy.png"
+    },
+    {
+      "id": "r_63_diligence",
+      "name": "R-63 Diligence",
+      "zh_cn": "R-63 勤勉",
+      "zh_tw": "R-63 勤勉",
+      "kind": "weapons",
+      "image": "assets/weapons/r_63_diligence.png"
+    },
+    {
+      "id": "r_63cs_diligence_counter_sniper",
+      "name": "R-63CS Diligence Counter Sniper",
+      "zh_cn": "R-63CS 反狙击“勤勉”",
+      "zh_tw": "R-63CS 反狙擊勤勉",
+      "kind": "weapons",
+      "image": "assets/weapons/r_63cs_diligence_counter_sniper.png"
+    },
+    {
+      "id": "r_2124_constitution",
+      "name": "R-2124 Constitution",
+      "zh_cn": "R-2124 宪法",
+      "zh_tw": "R-2124 憲法",
+      "kind": "weapons",
+      "image": "assets/weapons/r_2124_constitution.png"
+    },
+    {
+      "id": "r_6_deadeye",
+      "name": "R-6 Deadeye",
+      "zh_cn": "R-6 鹰眼",
+      "zh_tw": "R-6 鷹眼",
+      "kind": "weapons",
+      "image": "assets/weapons/r_6_deadeye.png"
+    },
+    {
+      "id": "r_2_amendment",
+      "name": "R-2 Amendment",
+      "zh_cn": "R-2 修正",
+      "zh_tw": "R-2 修正",
+      "kind": "weapons",
+      "image": "assets/weapons/r_2_amendment.png"
+    },
+    {
+      "id": "r_72_censor",
+      "name": "R-72 Censor",
+      "zh_cn": "R-72 审查官",
+      "zh_tw": "R-72 審查官",
+      "kind": "weapons",
+      "image": "assets/weapons/r_72_censor.png"
+    },
+    {
+      "id": "r_4_hyena",
+      "name": "R-4 Hyena",
+      "zh_cn": "R-4 鬣狗",
+      "zh_tw": "R-4 土狼",
+      "kind": "weapons",
+      "image": "assets/weapons/r_4_hyena.png"
+    },
+    {
+      "id": "r_40_sightliner",
+      "name": "R-40 Sightliner",
+      "zh_cn": "R-40 视界者",
+      "zh_tw": "R-40 視界者",
+      "kind": "weapons",
+      "image": "assets/weapons/r_40_sightliner.png"
+    },
+    {
+      "id": "mp_98_knight",
+      "name": "MP-98 Knight",
+      "zh_cn": "MP-98 骑士",
+      "zh_tw": "MP-98 騎士",
+      "kind": "weapons",
+      "image": "assets/weapons/mp_98_knight.png"
+    },
+    {
+      "id": "smg_37_defender",
+      "name": "SMG-37 Defender",
+      "zh_cn": "SMG-37 防卫者",
+      "zh_tw": "SMG-37 防衛者",
+      "kind": "weapons",
+      "image": "assets/weapons/smg_37_defender.png"
+    },
+    {
+      "id": "smg_72_pummeler",
+      "name": "SMG-72 Pummeler",
+      "zh_cn": "SMG-72 暴击斗士",
+      "zh_tw": "SMG-72 猛擊者",
+      "kind": "weapons",
+      "image": "assets/weapons/smg_72_pummeler.png"
+    },
+    {
+      "id": "smg_32_reprimand",
+      "name": "SMG-32 Reprimand",
+      "zh_cn": "SMG-32 训斥",
+      "zh_tw": "SMG-32 懲戒",
+      "kind": "weapons",
+      "image": "assets/weapons/smg_32_reprimand.png"
+    },
+    {
+      "id": "sta_11_smg",
+      "name": "StA-11 SMG",
+      "zh_cn": "StA-11 冲锋枪",
+      "zh_tw": "StA-11 衝鋒槍",
+      "kind": "weapons",
+      "image": "assets/weapons/sta_11_smg.png"
+    },
+    {
+      "id": "m7s_smg",
+      "name": "M7S SMG",
+      "zh_cn": "M7S SMG",
+      "zh_tw": "M7S SMG",
+      "kind": "weapons",
+      "image": "assets/weapons/m7s_smg.png"
+    },
+    {
+      "id": "smg_flam_34_stoker",
+      "name": "SMG/FLAM-34 Stoker",
+      "zh_cn": "SMG/FLAM-34 司炉者",
+      "zh_tw": "SMG/FLAM-34 爆燃者",
+      "kind": "weapons",
+      "image": "assets/weapons/smg_flam_34_stoker.png"
+    },
+    {
+      "id": "smg_203_gallant",
+      "name": "SMG-203 Gallant",
+      "zh_cn": "SMG-203 英勇无畏",
+      "zh_tw": "SMG-203 英勇",
+      "kind": "weapons",
+      "image": "assets/weapons/smg_203_gallant.png"
+    },
+    {
+      "id": "sg_8_punisher",
+      "name": "SG-8 Punisher",
+      "zh_cn": "SG-8 制裁者",
+      "zh_tw": "SG-8 制裁者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_8_punisher.png"
+    },
+    {
+      "id": "sg_225_breaker",
+      "name": "SG-225 Breaker",
+      "zh_cn": "SG-225 破裂者",
+      "zh_tw": "SG-225 破裂者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_225_breaker.png"
+    },
+    {
+      "id": "sg_8s_slugger",
+      "name": "SG-8S Slugger",
+      "zh_cn": "SG-8S 重炮手",
+      "zh_tw": "SG-8S 制裁者散彈槍",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_8s_slugger.png"
+    },
+    {
+      "id": "sg_225sp_breaker_spray_pray",
+      "name": "SG-225SP Breaker Spray&Pray",
+      "zh_cn": "SG-225SP 千发百中“破裂者”",
+      "zh_tw": "SG-225SP 掃射破裂者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_225sp_breaker_spray_pray.png"
+    },
+    {
+      "id": "sg_225ie_breaker_incendiary",
+      "name": "SG-225IE Breaker Incendiary",
+      "zh_cn": "SG-225IE 高燃“破裂者”",
+      "zh_tw": "SG-225IE 燃燒破裂者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_225ie_breaker_incendiary.png"
+    },
+    {
+      "id": "sg_451_cookout",
+      "name": "SG-451 Cookout",
+      "zh_cn": "SG-451 野炊",
+      "zh_tw": "SG-451 燎原",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_451_cookout.png"
+    },
+    {
+      "id": "sg_20_halt",
+      "name": "SG-20 Halt",
+      "zh_cn": "SG-20 止息",
+      "zh_tw": "SG-20 制止者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_20_halt.png"
+    },
+    {
+      "id": "dbs_2_double_freedom",
+      "name": "DBS-2 Double Freedom",
+      "zh_cn": "DBS-2 双重自由",
+      "zh_tw": "DBS-2 雙重自由",
+      "kind": "weapons",
+      "image": "assets/weapons/dbs_2_double_freedom.png"
+    },
+    {
+      "id": "m90a_shotgun",
+      "name": "M90A Shotgun",
+      "zh_cn": "M90A Shotgun",
+      "zh_tw": "M90A Shotgun",
+      "kind": "weapons",
+      "image": "assets/weapons/m90a_shotgun.png"
+    },
+    {
+      "id": "sg_97_sweeper",
+      "name": "SG-97 Sweeper",
+      "zh_cn": "SG-97 扫荡者",
+      "zh_tw": "SG-97 掃蕩者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_97_sweeper.png"
+    },
+    {
+      "id": "r_36_eruptor",
+      "name": "R-36 Eruptor",
+      "zh_cn": "R-36 爆裂铳",
+      "zh_tw": "R-36 噴發者",
+      "kind": "weapons",
+      "image": "assets/weapons/r_36_eruptor.png"
+    },
+    {
+      "id": "cb_9_exploding_crossbow",
+      "name": "CB-9 Exploding Crossbow",
+      "zh_cn": "CB-9 爆燃弩",
+      "zh_tw": "CB-9 猛爆十字弓",
+      "kind": "weapons",
+      "image": "assets/weapons/cb_9_exploding_crossbow.png"
+    },
+    {
+      "id": "gl_15_evictor",
+      "name": "GL-15 Evictor",
+      "zh_cn": "GL-15 驱逐者",
+      "zh_tw": "GL-15 驅離者",
+      "kind": "weapons",
+      "image": "assets/weapons/gl_15_evictor.png"
+    },
+    {
+      "id": "las_5_scythe",
+      "name": "LAS-5 Scythe",
+      "zh_cn": "LAS-5 长柄镰",
+      "zh_tw": "LAS-5 長柄鐮",
+      "kind": "weapons",
+      "image": "assets/weapons/las_5_scythe.png"
+    },
+    {
+      "id": "plas_1_scorcher",
+      "name": "PLAS-1 Scorcher",
+      "zh_cn": "PLAS-1 焦土",
+      "zh_tw": "PLAS-1 焦土",
+      "kind": "weapons",
+      "image": "assets/weapons/plas_1_scorcher.png"
+    },
+    {
+      "id": "las_16_sickle",
+      "name": "LAS-16 Sickle",
+      "zh_cn": "LAS-16 镰刀",
+      "zh_tw": "LAS-16 鐮刀",
+      "kind": "weapons",
+      "image": "assets/weapons/las_16_sickle.png"
+    },
+    {
+      "id": "sg_8p_punisher_plasma",
+      "name": "SG-8P Punisher Plasma",
+      "zh_cn": "SG-8P 等离子“制裁者”",
+      "zh_tw": "SG-8P 電漿制裁者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_8p_punisher_plasma.png"
+    },
+    {
+      "id": "arc_12_blitzer",
+      "name": "ARC-12 Blitzer",
+      "zh_cn": "ARC-12 雷霆",
+      "zh_tw": "ARC-12 閃擊者",
+      "kind": "weapons",
+      "image": "assets/weapons/arc_12_blitzer.png"
+    },
+    {
+      "id": "plas_101_purifier",
+      "name": "PLAS-101 Purifier",
+      "zh_cn": "PLAS-101 净化者",
+      "zh_tw": "PLAS-101 淨化者",
+      "kind": "weapons",
+      "image": "assets/weapons/plas_101_purifier.png"
+    },
+    {
+      "id": "plas_39_accelerator_rifle",
+      "name": "PLAS-39 Accelerator Rifle",
+      "zh_cn": "PLAS-39 加速步枪",
+      "zh_tw": "PLAS-39 加速步槍",
+      "kind": "weapons",
+      "image": "assets/weapons/plas_39_accelerator_rifle.png"
+    },
+    {
+      "id": "las_17_double_edge_sickle",
+      "name": "LAS-17 Double-Edge Sickle",
+      "zh_cn": "LAS-17 双刃镰刀",
+      "zh_tw": "LAS-17 雙刃鐮刀",
+      "kind": "weapons",
+      "image": "assets/weapons/las_17_double_edge_sickle.png"
+    },
+    {
+      "id": "las_13_trident",
+      "name": "LAS-13 Trident",
+      "zh_cn": "LAS-13“三叉戟”",
+      "zh_tw": "LAS-13 三叉戟",
+      "kind": "weapons",
+      "image": "assets/weapons/las_13_trident.png"
+    },
+    {
+      "id": "r_40_k_hot_shot_marksman_rifle",
+      "name": "R/40-K Hot-Shot Marksman Rifle",
+      "zh_cn": "R/40-K Hot-Shot Marksman Rifle",
+      "zh_tw": "R/40-K Hot-Shot Marksman Rifle",
+      "kind": "weapons",
+      "image": "assets/weapons/r_40_k_hot_shot_marksman_rifle.png"
+    },
+    {
+      "id": "las_12_sai",
+      "name": "LAS-12 Sai",
+      "zh_cn": "LAS-12 钗",
+      "zh_tw": "LAS-12 釵",
+      "kind": "weapons",
+      "image": "assets/weapons/las_12_sai.png"
+    },
+    {
+      "id": "las_22_shear",
+      "name": "LAS-22 Shear",
+      "zh_cn": "LAS-22 切变",
+      "zh_tw": "LAS-22 雷射剪",
+      "kind": "weapons",
+      "image": "assets/weapons/las_22_shear.png"
+    },
+    {
+      "id": "jar_5_dominator",
+      "name": "JAR-5 Dominator",
+      "zh_cn": "JAR-5 主宰",
+      "zh_tw": "JAR-5 主導者",
+      "kind": "weapons",
+      "image": "assets/weapons/jar_5_dominator.png"
+    },
+    {
+      "id": "flam_66_torcher",
+      "name": "FLAM-66 Torcher",
+      "zh_cn": "FLAM-66 火炬手",
+      "zh_tw": "FLAM-66 噴火者",
+      "kind": "weapons",
+      "image": "assets/weapons/flam_66_torcher.png"
+    },
+    {
+      "id": "vg_70_variable",
+      "name": "VG-70 Variable",
+      "zh_cn": "VG-70 变数",
+      "zh_tw": "VG-70 變數",
+      "kind": "weapons",
+      "image": "assets/weapons/vg_70_variable.png"
+    },
+    {
+      "id": "p_2_peacemaker",
+      "name": "P-2 Peacemaker",
+      "zh_cn": "P-2 和平制造者",
+      "zh_tw": "P-2 和平製造者",
+      "kind": "weapons",
+      "image": "assets/weapons/p_2_peacemaker.png"
+    },
+    {
+      "id": "p_19_redeemer",
+      "name": "P-19 Redeemer",
+      "zh_cn": "P-19 救世主",
+      "zh_tw": "P-19 救世主",
+      "kind": "weapons",
+      "image": "assets/weapons/p_19_redeemer.png"
+    },
+    {
+      "id": "p_4_senator",
+      "name": "P-4 Senator",
+      "zh_cn": "P-4 参议员",
+      "zh_tw": "P-4 參議員",
+      "kind": "weapons",
+      "image": "assets/weapons/p_4_senator.png"
+    },
+    {
+      "id": "p_113_verdict",
+      "name": "P-113 Verdict",
+      "zh_cn": "P-113 裁决",
+      "zh_tw": "P-113 判官",
+      "kind": "weapons",
+      "image": "assets/weapons/p_113_verdict.png"
+    },
+    {
+      "id": "p_92_warrant",
+      "name": "P-92 Warrant",
+      "zh_cn": "P-92 法令",
+      "zh_tw": "P-92 搜查令",
+      "kind": "weapons",
+      "image": "assets/weapons/p_92_warrant.png"
+    },
+    {
+      "id": "m6c_socom_pistol",
+      "name": "M6C/SOCOM Pistol",
+      "zh_cn": "M6C/SOCOM Pistol",
+      "zh_tw": "M6C/SOCOM Pistol",
+      "kind": "weapons",
+      "image": "assets/weapons/m6c_socom_pistol.png"
+    },
+    {
+      "id": "p_69_veto",
+      "name": "P-69 Veto",
+      "zh_cn": "P-69 否决者",
+      "zh_tw": "P-69 否決者",
+      "kind": "weapons",
+      "image": "assets/weapons/p_69_veto.png"
+    },
+    {
+      "id": "p_44_mist",
+      "name": "P-44 Mist",
+      "zh_cn": "P-44 迷雾",
+      "zh_tw": "P-44 迷霧",
+      "kind": "weapons",
+      "image": "assets/weapons/p_44_mist.png"
+    },
+    {
+      "id": "cqc_19_stun_lance",
+      "name": "CQC-19 Stun Lance",
+      "zh_cn": "CQC-19 眩晕长矛",
+      "zh_tw": "CQC-19 暈眩長槍",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_19_stun_lance.png"
+    },
+    {
+      "id": "cqc_30_stun_baton",
+      "name": "CQC-30 Stun Baton",
+      "zh_cn": "CQC-30 眩晕短棍",
+      "zh_tw": "CQC-30 暈眩棍",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_30_stun_baton.png"
+    },
+    {
+      "id": "cqc_5_combat_hatchet",
+      "name": "CQC-5 Combat Hatchet",
+      "zh_cn": "CQC-5 战斗短柄斧",
+      "zh_tw": "CQC-5 戰鬥斧",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_5_combat_hatchet.png"
+    },
+    {
+      "id": "cqc_2_saber",
+      "name": "CQC-2 Saber",
+      "zh_cn": "CQC-2 军刀",
+      "zh_tw": "CQC-2 軍刀",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_2_saber.png"
+    },
+    {
+      "id": "cqc_42_machete",
+      "name": "CQC-42 Machete",
+      "zh_cn": "CQC-42 砍刀",
+      "zh_tw": "CQC-42 彎刀",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_42_machete.png"
+    },
+    {
+      "id": "cqc_73_entrenchment_tool",
+      "name": "CQC-73 Entrenchment Tool",
+      "zh_cn": "CQC-73 堑壕工具",
+      "zh_tw": "CQC-73 掘壕工具",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_73_entrenchment_tool.png"
+    },
+    {
+      "id": "las_7_dagger",
+      "name": "LAS-7 Dagger",
+      "zh_cn": "LAS-7 匕首",
+      "zh_tw": "LAS-7 匕首",
+      "kind": "weapons",
+      "image": "assets/weapons/las_7_dagger.png"
+    },
+    {
+      "id": "gp_31_grenade_pistol",
+      "name": "GP-31 Grenade Pistol",
+      "zh_cn": "GP-31 榴弹手枪",
+      "zh_tw": "GP-31 榴彈槍",
+      "kind": "weapons",
+      "image": "assets/weapons/gp_31_grenade_pistol.png"
+    },
+    {
+      "id": "sg_22_bushwhacker",
+      "name": "SG-22 Bushwhacker",
+      "zh_cn": "SG-22 游击兵",
+      "zh_tw": "SG-22 游擊者",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_22_bushwhacker.png"
+    },
+    {
+      "id": "p_72_crisper",
+      "name": "P-72 Crisper",
+      "zh_cn": "P-72 迅击",
+      "zh_tw": "P-72 火舌",
+      "kind": "weapons",
+      "image": "assets/weapons/p_72_crisper.png"
+    },
+    {
+      "id": "p_11_stim_pistol",
+      "name": "P-11 Stim Pistol",
+      "zh_cn": "P-11 治疗剂手枪",
+      "zh_tw": "P-11 治療槍",
+      "kind": "weapons",
+      "image": "assets/weapons/p_11_stim_pistol.png"
+    },
+    {
+      "id": "plas_15_loyalist",
+      "name": "PLAS-15 Loyalist",
+      "zh_cn": "PLAS-15 忠诚者",
+      "zh_tw": "PLAS-15 忠誠者",
+      "kind": "weapons",
+      "image": "assets/weapons/plas_15_loyalist.png"
+    },
+    {
+      "id": "gp_20_ultimatum",
+      "name": "GP-20 Ultimatum",
+      "zh_cn": "GP-20 最后通牒",
+      "zh_tw": "GP-20 最後通牒",
+      "kind": "weapons",
+      "image": "assets/weapons/gp_20_ultimatum.png"
+    },
+    {
+      "id": "las_58_talon",
+      "name": "LAS-58 Talon",
+      "zh_cn": "LAS-58 猛爪",
+      "zh_tw": "LAS-58 利爪",
+      "kind": "weapons",
+      "image": "assets/weapons/las_58_talon.png"
+    },
+    {
+      "id": "p_35_re_educator",
+      "name": "P-35 Re-Educator",
+      "zh_cn": "P-35 思想改造",
+      "zh_tw": "P-35 思想改造",
+      "kind": "weapons",
+      "image": "assets/weapons/p_35_re_educator.png"
+    },
+    {
+      "id": "p_33_missile_pistol",
+      "name": "P-33 Missile Pistol",
+      "zh_cn": "P-33 制导手枪",
+      "zh_tw": "P-33 飛彈手槍",
+      "kind": "weapons",
+      "image": "assets/weapons/p_33_missile_pistol.png"
+    },
+    {
+      "id": "p_40_k_bolt_pistol",
+      "name": "P/40-K Bolt Pistol",
+      "zh_cn": "P/40-K Bolt Pistol",
+      "zh_tw": "P/40-K Bolt Pistol",
+      "kind": "weapons",
+      "image": "assets/weapons/p_40_k_bolt_pistol.png"
+    },
+    {
+      "id": "p_34_breacher",
+      "name": "P-34 Breacher",
+      "zh_cn": "P-34 爆破者",
+      "zh_tw": "P-34 突破者",
+      "kind": "weapons",
+      "image": "assets/weapons/p_34_breacher.png"
+    },
+    {
+      "id": "g_12_high_explosive",
+      "name": "G-12 High Explosive",
+      "zh_cn": "G-12 高爆弹",
+      "zh_tw": "G-12 高爆彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_12_high_explosive.png"
+    },
+    {
+      "id": "g_6_frag",
+      "name": "G-6 Frag",
+      "zh_cn": "G-6 破片弹",
+      "zh_tw": "G-6 破片彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_6_frag.png"
+    },
+    {
+      "id": "g_10_incendiary",
+      "name": "G-10 Incendiary",
+      "zh_cn": "G-10 燃烧弹",
+      "zh_tw": "G-10 燃燒彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_10_incendiary.png"
+    },
+    {
+      "id": "ted_63_dynamite",
+      "name": "TED-63 Dynamite",
+      "zh_cn": "TED-63 炸药",
+      "zh_tw": "TED-63 炸藥",
+      "kind": "weapons",
+      "image": "assets/weapons/ted_63_dynamite.png"
+    },
+    {
+      "id": "g_7_pineapple",
+      "name": "G-7 Pineapple",
+      "zh_cn": "G-7 菠萝",
+      "zh_tw": "G-7 鳳梨",
+      "kind": "weapons",
+      "image": "assets/weapons/g_7_pineapple.png"
+    },
+    {
+      "id": "g_16_impact",
+      "name": "G-16 Impact",
+      "zh_cn": "G-16 影响",
+      "zh_tw": "G-16 影響力",
+      "kind": "weapons",
+      "image": "assets/weapons/g_16_impact.png"
+    },
+    {
+      "id": "g_3_smoke",
+      "name": "G-3 Smoke",
+      "zh_cn": "G-3 烟雾弹",
+      "zh_tw": "G-3 煙霧彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_3_smoke.png"
+    },
+    {
+      "id": "g_23_stun",
+      "name": "G-23 Stun",
+      "zh_cn": "G-23 眩晕弹",
+      "zh_tw": "G-23 暈眩彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_23_stun.png"
+    },
+    {
+      "id": "g_123_thermite",
+      "name": "G-123 Thermite",
+      "zh_cn": "G-123 铝热弹",
+      "zh_tw": "G-123 鋁熱彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_123_thermite.png"
+    },
+    {
+      "id": "g_13_incendiary_impact",
+      "name": "G-13 Incendiary Impact",
+      "zh_cn": "G-13 燃烧冲击弹",
+      "zh_tw": "G-13 衝擊燃燒彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_13_incendiary_impact.png"
+    },
+    {
+      "id": "k_2_throwing_knife",
+      "name": "K-2 Throwing Knife",
+      "zh_cn": "K-2 飞刀",
+      "zh_tw": "K-2 飛刀",
+      "kind": "weapons",
+      "image": "assets/weapons/k_2_throwing_knife.png"
+    },
+    {
+      "id": "g_4_gas",
+      "name": "G-4 Gas",
+      "zh_cn": "G-4 毒气榴弹",
+      "zh_tw": "G-4 毒氣彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_4_gas.png"
+    },
+    {
+      "id": "g_50_seeker",
+      "name": "G-50 Seeker",
+      "zh_cn": "G-50 寻踪者",
+      "zh_tw": "G-50 追擊者",
+      "kind": "weapons",
+      "image": "assets/weapons/g_50_seeker.png"
+    },
+    {
+      "id": "g_142_pyrotech",
+      "name": "G-142 Pyrotech",
+      "zh_cn": "G-142 烟花术",
+      "zh_tw": "G-142 煙火表演",
+      "kind": "weapons",
+      "image": "assets/weapons/g_142_pyrotech.png"
+    },
+    {
+      "id": "g_109_urchin",
+      "name": "G-109 Urchin",
+      "zh_cn": "G-109 海胆",
+      "zh_tw": "G-109 海膽",
+      "kind": "weapons",
+      "image": "assets/weapons/g_109_urchin.png"
+    },
+    {
+      "id": "g_31_arc",
+      "name": "G-31 Arc",
+      "zh_cn": "G-31 电弧",
+      "zh_tw": "G-31 電弧",
+      "kind": "weapons",
+      "image": "assets/weapons/g_31_arc.png"
+    },
+    {
+      "id": "tm_1_lure_mine",
+      "name": "TM-1 Lure Mine",
+      "zh_cn": "TM-1 诱饵地雷",
+      "zh_tw": "TM-1 誘餌地雷",
+      "kind": "weapons",
+      "image": "assets/weapons/tm_1_lure_mine.png"
+    },
+    {
+      "id": "smokescreen",
+      "name": "Smokescreen",
+      "zh_cn": "烟幕",
+      "zh_tw": "煙幕",
+      "kind": "weapons",
+      "image": "assets/weapons/smokescreen.png"
+    },
+    {
+      "id": "g_sh_39_shield",
+      "name": "G/SH-39 Shield",
+      "zh_cn": "G/SH-39 盾雷",
+      "zh_tw": "G/SH-39 防護罩",
+      "kind": "weapons",
+      "image": "assets/weapons/g_sh_39_shield.png"
+    },
+    {
+      "id": "g_48_giga_grenade",
+      "name": "G-48 Giga Grenade",
+      "zh_cn": "G-48 千兆级榴弹",
+      "zh_tw": "G-48 巨型手榴彈",
+      "kind": "weapons",
+      "image": "assets/weapons/g_48_giga_grenade.png"
+    },
+    {
+      "id": "g_40_k_melta_mine",
+      "name": "G/40-K Melta Mine",
+      "zh_cn": "G/40-K Melta Mine",
+      "zh_tw": "G/40-K Melta Mine",
+      "kind": "weapons",
+      "image": "assets/weapons/g_40_k_melta_mine.png"
+    },
+    {
+      "id": "g_8_immolation",
+      "name": "G-8 Immolation",
+      "zh_cn": "G-8 焚身",
+      "zh_tw": "G-8 焚毀",
+      "kind": "weapons",
+      "image": "assets/weapons/g_8_immolation.png"
+    },
+    {
+      "id": "g_60_anti_tank_seeker",
+      "name": "G-60 Anti-Tank Seeker",
+      "zh_cn": "G-60 反坦克追踪者",
+      "zh_tw": "G-60 反坦克追擊者",
+      "kind": "weapons",
+      "image": "assets/weapons/g_60_anti_tank_seeker.png"
+    },
+    {
+      "id": "g_11_caltrops",
+      "name": "G-11 Caltrops",
+      "zh_cn": "G-11 铁蒺藜",
+      "zh_tw": "G-11 蒺藜",
+      "kind": "weapons",
+      "image": "assets/weapons/g_11_caltrops.png"
+    },
+    {
+      "id": "be_3_hive",
+      "name": "BE-3 Hive",
+      "zh_cn": "BE-3 虫窝",
+      "zh_tw": "BE-3 巢穴",
+      "kind": "weapons",
+      "image": "assets/weapons/be_3_hive.png"
+    },
+    {
+      "id": "mg_43_machine_gun",
+      "name": "MG-43 Machine Gun",
+      "zh_cn": "MG-43 机枪",
+      "zh_tw": "MG-43 機槍",
+      "kind": "weapons",
+      "image": "assets/weapons/mg_43_machine_gun.png"
+    },
+    {
+      "id": "m_105_stalwart",
+      "name": "M-105 Stalwart",
+      "zh_cn": "M-105 盟友",
+      "zh_tw": "M-105 盟友",
+      "kind": "weapons",
+      "image": "assets/weapons/m_105_stalwart.png"
+    },
+    {
+      "id": "apw_1_anti_materiel_rifle",
+      "name": "APW-1 Anti-Materiel Rifle",
+      "zh_cn": "APW-1 反器材步枪",
+      "zh_tw": "APW-1 反器材步槍",
+      "kind": "weapons",
+      "image": "assets/weapons/apw_1_anti_materiel_rifle.png"
+    },
+    {
+      "id": "eat_17_expendable_anti_tank",
+      "name": "EAT-17 Expendable Anti-Tank",
+      "zh_cn": "EAT-17 消耗性反坦克武器",
+      "zh_tw": "EAT-17 反坦克消耗品",
+      "kind": "weapons",
+      "image": "assets/weapons/eat_17_expendable_anti_tank.png"
+    },
+    {
+      "id": "gr_8_recoilless_rifle",
+      "name": "GR-8 Recoilless Rifle",
+      "zh_cn": "GR-8 无后坐力炮",
+      "zh_tw": "GR-8 無後座力炮",
+      "kind": "weapons",
+      "image": "assets/weapons/gr_8_recoilless_rifle.png"
+    },
+    {
+      "id": "flam_40_flamethrower",
+      "name": "FLAM-40 Flamethrower",
+      "zh_cn": "FLAM-40 火焰喷射器",
+      "zh_tw": "FLAM-40 火焰噴射器",
+      "kind": "weapons",
+      "image": "assets/weapons/flam_40_flamethrower.png"
+    },
+    {
+      "id": "ac_8_autocannon",
+      "name": "AC-8 Autocannon",
+      "zh_cn": "AC-8 机炮",
+      "zh_tw": "AC-8 機炮",
+      "kind": "weapons",
+      "image": "assets/weapons/ac_8_autocannon.png"
+    },
+    {
+      "id": "mg_206_heavy_machine_gun",
+      "name": "MG-206 Heavy Machine Gun",
+      "zh_cn": "MG-206 重机枪",
+      "zh_tw": "MG-206 重機槍",
+      "kind": "weapons",
+      "image": "assets/weapons/mg_206_heavy_machine_gun.png"
+    },
+    {
+      "id": "mls_4x_commando",
+      "name": "MLS-4X Commando",
+      "zh_cn": "MLS-4X 突击兵",
+      "zh_tw": "MLS-4X 突擊兵",
+      "kind": "weapons",
+      "image": "assets/weapons/mls_4x_commando.png"
+    },
+    {
+      "id": "rl_77_airburst_rocket_launcher",
+      "name": "RL-77 Airburst Rocket Launcher",
+      "zh_cn": "RL-77 空爆火箭弹发射器",
+      "zh_tw": "RL-77 空爆火箭發射器",
+      "kind": "weapons",
+      "image": "assets/weapons/rl_77_airburst_rocket_launcher.png"
+    },
+    {
+      "id": "faf_14_spear",
+      "name": "FAF-14 Spear",
+      "zh_cn": "FAF-14 飞矛",
+      "zh_tw": "FAF-14 長矛",
+      "kind": "weapons",
+      "image": "assets/weapons/faf_14_spear.png"
+    },
+    {
+      "id": "rs_422_railgun",
+      "name": "RS-422 Railgun",
+      "zh_cn": "RS-422 磁轨炮",
+      "zh_tw": "RS-422 磁軌炮",
+      "kind": "weapons",
+      "image": "assets/weapons/rs_422_railgun.png"
+    },
+    {
+      "id": "sta_x3_w_a_s_p_launcher",
+      "name": "StA-X3 W.A.S.P. Launcher",
+      "zh_cn": "StA-X3 W.A.S.P. Launcher",
+      "zh_tw": "StA-X3 W.A.S.P. Launcher",
+      "kind": "weapons",
+      "image": "assets/weapons/sta_x3_w_a_s_p_launcher.png"
+    },
+    {
+      "id": "las_98_laser_cannon",
+      "name": "LAS-98 Laser Cannon",
+      "zh_cn": "LAS-98 激光大炮",
+      "zh_tw": "LAS-98 雷射大炮",
+      "kind": "weapons",
+      "image": "assets/weapons/las_98_laser_cannon.png"
+    },
+    {
+      "id": "gl_21_grenade_launcher",
+      "name": "GL-21 Grenade Launcher",
+      "zh_cn": "GL-21 榴弹发射器",
+      "zh_tw": "GL-21 榴彈發射器",
+      "kind": "weapons",
+      "image": "assets/weapons/gl_21_grenade_launcher.png"
+    },
+    {
+      "id": "arc_3_arc_thrower",
+      "name": "ARC-3 Arc Thrower",
+      "zh_cn": "ARC-3 电弧发射器",
+      "zh_tw": "ARC-3 電弧發射器",
+      "kind": "weapons",
+      "image": "assets/weapons/arc_3_arc_thrower.png"
+    },
+    {
+      "id": "las_99_quasar_cannon",
+      "name": "LAS-99 Quasar Cannon",
+      "zh_cn": "LAS-99 类星体加农炮",
+      "zh_tw": "LAS-99 類星體大砲",
+      "kind": "weapons",
+      "image": "assets/weapons/las_99_quasar_cannon.png"
+    },
+    {
+      "id": "sg_88_break_action_shotgun",
+      "name": "SG-88 Break-Action Shotgun",
+      "zh_cn": "SG-88 中折式霰弹枪",
+      "zh_tw": "SG-88 中折式散彈槍",
+      "kind": "weapons",
+      "image": "assets/weapons/sg_88_break_action_shotgun.png"
+    },
+    {
+      "id": "entrenchment_tool",
+      "name": "Entrenchment Tool",
+      "zh_cn": "堑壕工具",
+      "zh_tw": "掘壕工具",
+      "kind": "weapons",
+      "image": "assets/weapons/entrenchment_tool.png"
+    },
+    {
+      "id": "tx_41_sterilizer",
+      "name": "TX-41 Sterilizer",
+      "zh_cn": "TX-41 灭菌器",
+      "zh_tw": "TX-41 滅菌者",
+      "kind": "weapons",
+      "image": "assets/weapons/tx_41_sterilizer.png"
+    },
+    {
+      "id": "gl_52_de_escalator",
+      "name": "GL-52 De-Escalator",
+      "zh_cn": "GL-52 缓和使者",
+      "zh_tw": "GL-52 緩和使者",
+      "kind": "weapons",
+      "image": "assets/weapons/gl_52_de_escalator.png"
+    },
+    {
+      "id": "plas_45_epoch",
+      "name": "PLAS-45 Epoch",
+      "zh_cn": "PLAS-45 纪元",
+      "zh_tw": "PLAS-45 紀元",
+      "kind": "weapons",
+      "image": "assets/weapons/plas_45_epoch.png"
+    },
+    {
+      "id": "s_11_speargun",
+      "name": "S-11 Speargun",
+      "zh_cn": "S-11 矛枪",
+      "zh_tw": "S-11 矛槍",
+      "kind": "weapons",
+      "image": "assets/weapons/s_11_speargun.png"
+    },
+    {
+      "id": "eat_700_expendable_napalm",
+      "name": "EAT-700 Expendable Napalm",
+      "zh_cn": "EAT-700 消耗性凝固汽油弹",
+      "zh_tw": "EAT-700 消耗型凝固汽油彈",
+      "kind": "weapons",
+      "image": "assets/weapons/eat_700_expendable_napalm.png"
+    },
+    {
+      "id": "ms_11_solo_silo",
+      "name": "MS-11 Solo Silo",
+      "zh_cn": "MS-11 单兵导弹发射井",
+      "zh_tw": "MS-11 單發導彈筒",
+      "kind": "weapons",
+      "image": "assets/weapons/ms_11_solo_silo.png"
+    },
+    {
+      "id": "cqc_9_defoliation_tool",
+      "name": "CQC-9 Defoliation Tool",
+      "zh_cn": "CQC-9 除叶工具",
+      "zh_tw": "CQC-9 除草器",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_9_defoliation_tool.png"
+    },
+    {
+      "id": "m_1000_maxigun",
+      "name": "M-1000 Maxigun",
+      "zh_cn": "M-1000 重装机枪",
+      "zh_tw": "M-1000 麥西極槍",
+      "kind": "weapons",
+      "image": "assets/weapons/m_1000_maxigun.png"
+    },
+    {
+      "id": "b_md_c4_pack",
+      "name": "B/MD C4 Pack",
+      "zh_cn": "B/MD C4 Pack",
+      "zh_tw": "B/MD C4 Pack",
+      "kind": "weapons",
+      "image": "assets/weapons/b_md_c4_pack.png"
+    },
+    {
+      "id": "cqc_20_breaching_hammer",
+      "name": "CQC-20 Breaching Hammer",
+      "zh_cn": "CQC-20 破门锤",
+      "zh_tw": "CQC-20 破門戰錘",
+      "kind": "weapons",
+      "image": "assets/weapons/cqc_20_breaching_hammer.png"
+    },
+    {
+      "id": "eat_411_leveller",
+      "name": "EAT-411 Leveller",
+      "zh_cn": "EAT-411 荡平者",
+      "zh_tw": "EAT-411 夷平者",
+      "kind": "weapons",
+      "image": "assets/weapons/eat_411_leveller.png"
+    },
+    {
+      "id": "gl_28_belt_fed_grenade_launcher",
+      "name": "GL-28 Belt-Fed Grenade Launcher",
+      "zh_cn": "GL-28 弹链式榴弹发射器",
+      "zh_tw": "GL-28 彈鏈式榴彈發射器",
+      "kind": "weapons",
+      "image": "assets/weapons/gl_28_belt_fed_grenade_launcher.png"
+    },
+    {
+      "id": "b_flam_80_cremator",
+      "name": "B/FLAM-80 Cremator",
+      "zh_cn": "B/FLAM-80 焚燃者",
+      "zh_tw": "B/FLAM-80 火葬者",
+      "kind": "weapons",
+      "image": "assets/weapons/b_flam_80_cremator.png"
+    },
+    {
+      "id": "mgx_42_bullet_storm",
+      "name": "MGX-42 Bullet Storm",
+      "zh_cn": "MGX-42 子弹风暴",
+      "zh_tw": "MGX-42 子彈風暴",
+      "kind": "weapons",
+      "image": "assets/weapons/mgx_42_bullet_storm.png"
+    },
+    {
+      "id": "40_k_meltagun",
+      "name": "40-K Meltagun",
+      "zh_cn": "40-K Meltagun",
+      "zh_tw": "40-K Meltagun",
+      "kind": "weapons",
+      "image": "assets/weapons/40_k_meltagun.png"
+    },
+    {
+      "id": "amw_20_apex",
+      "name": "AMW-20 Apex",
+      "zh_cn": "AMW-20 尖峰",
+      "zh_tw": "AMW-20 巔峰",
+      "kind": "weapons",
+      "image": "assets/weapons/amw_20_apex.png"
+    },
+    {
+      "id": "las_44_nova",
+      "name": "LAS-44 Nova",
+      "zh_cn": "LAS-44 新星",
+      "zh_tw": "LAS-44 新星",
+      "kind": "weapons",
+      "image": "assets/weapons/las_44_nova.png"
+    },
+    {
+      "id": "orbital_precision_strike",
+      "name": "Orbital Precision Strike",
+      "zh_cn": "轨道精准攻击",
+      "zh_tw": "軌道精準攻擊",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_precision_strike.png"
+    },
+    {
+      "id": "orbital_gatling_barrage",
+      "name": "Orbital Gatling Barrage",
+      "zh_cn": "轨道加特林火力网",
+      "zh_tw": "軌道格林機槍彈幕",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_gatling_barrage.png"
+    },
+    {
+      "id": "orbital_gas_strike",
+      "name": "Orbital Gas Strike",
+      "zh_cn": "轨道毒气攻击",
+      "zh_tw": "軌道毒氣攻擊",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_gas_strike.png"
+    },
+    {
+      "id": "orbital_120mm_he_barrage",
+      "name": "Orbital 120mm HE Barrage",
+      "zh_cn": "轨道120mm高爆弹火力网",
+      "zh_tw": "軌道120mm高爆彈彈幕",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_120mm_he_barrage.png"
+    },
+    {
+      "id": "orbital_airburst_strike",
+      "name": "Orbital Airburst Strike",
+      "zh_cn": "轨道空爆攻击",
+      "zh_tw": "軌道空爆打擊",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_airburst_strike.png"
+    },
+    {
+      "id": "orbital_smoke_strike",
+      "name": "Orbital Smoke Strike",
+      "zh_cn": "轨道烟雾攻击",
+      "zh_tw": "軌道煙霧突襲",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_smoke_strike.png"
+    },
+    {
+      "id": "orbital_ems_strike",
+      "name": "Orbital EMS Strike",
+      "zh_cn": "轨道电磁冲击波攻击",
+      "zh_tw": "軌道電磁干擾打擊",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_ems_strike.png"
+    },
+    {
+      "id": "orbital_380mm_he_barrage",
+      "name": "Orbital 380mm HE Barrage",
+      "zh_cn": "轨道380MM高爆弹火力网",
+      "zh_tw": "軌道380mm高爆彈彈幕",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_380mm_he_barrage.png"
+    },
+    {
+      "id": "orbital_walking_barrage",
+      "name": "Orbital Walking Barrage",
+      "zh_cn": "轨道游走火力网",
+      "zh_tw": "軌道步行者彈幕",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_walking_barrage.png"
+    },
+    {
+      "id": "orbital_laser",
+      "name": "Orbital Laser",
+      "zh_cn": "轨道激光炮",
+      "zh_tw": "軌道雷射",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_laser.png"
+    },
+    {
+      "id": "orbital_napalm_barrage",
+      "name": "Orbital Napalm Barrage",
+      "zh_cn": "轨道凝固汽油弹火力网",
+      "zh_tw": "軌道汽油彈彈幕",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_napalm_barrage.png"
+    },
+    {
+      "id": "orbital_railcannon_strike",
+      "name": "Orbital Railcannon Strike",
+      "zh_cn": "轨道炮攻击",
+      "zh_tw": "軌道電磁炮攻擊",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_railcannon_strike.png"
+    },
+    {
+      "id": "eagle_strafing_run",
+      "name": "Eagle Strafing Run",
+      "zh_cn": "“飞鹰”机枪扫射",
+      "zh_tw": "飛鷹機槍掃射",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_strafing_run.png"
+    },
+    {
+      "id": "eagle_airstrike",
+      "name": "Eagle Airstrike",
+      "zh_cn": "“飞鹰”空袭",
+      "zh_tw": "飛鷹空襲",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_airstrike.png"
+    },
+    {
+      "id": "eagle_cluster_bomb",
+      "name": "Eagle Cluster Bomb",
+      "zh_cn": "“飞鹰”集束炸弹",
+      "zh_tw": "飛鷹集束炸彈",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_cluster_bomb.png"
+    },
+    {
+      "id": "eagle_smoke_strike",
+      "name": "Eagle Smoke Strike",
+      "zh_cn": "“飞鹰”烟雾攻击",
+      "zh_tw": "飛鷹煙霧突襲",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_smoke_strike.png"
+    },
+    {
+      "id": "eagle_gas_airstrike",
+      "name": "Eagle Gas Airstrike",
+      "zh_cn": "“飞鹰”毒气空袭",
+      "zh_tw": "飛鷹毒氣空襲",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_gas_airstrike.png"
+    },
+    {
+      "id": "eagle_napalm_airstrike",
+      "name": "Eagle Napalm Airstrike",
+      "zh_cn": "“飞鹰”凝固汽油弹空袭",
+      "zh_tw": "飛鷹凝固汽油彈空襲",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_napalm_airstrike.png"
+    },
+    {
+      "id": "eagle_110mm_rocket_pods",
+      "name": "Eagle 110mm Rocket Pods",
+      "zh_cn": "“飞鹰”110MM火箭巢",
+      "zh_tw": "飛鷹110mm火箭莢艙",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_110mm_rocket_pods.png"
+    },
+    {
+      "id": "eagle_500kg_bomb",
+      "name": "Eagle 500kg Bomb",
+      "zh_cn": "“飞鹰”500kg炸弹",
+      "zh_tw": "飛鷹500kg炸彈",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_500kg_bomb.png"
+    },
+    {
+      "id": "b_1_supply_pack",
+      "name": "B-1 Supply Pack",
+      "zh_cn": "B-1 补给背包",
+      "zh_tw": "B-1 補給背包",
+      "kind": "weapons",
+      "image": "assets/weapons/b_1_supply_pack.png"
+    },
+    {
+      "id": "lift_850_jump_pack",
+      "name": "LIFT-850 Jump Pack",
+      "zh_cn": "LIFT-850 喷射背包",
+      "zh_tw": "LIFT-850 彈跳背包",
+      "kind": "weapons",
+      "image": "assets/weapons/lift_850_jump_pack.png"
+    },
+    {
+      "id": "sh_20_ballistic_shield_backpack",
+      "name": "SH-20 Ballistic Shield Backpack",
+      "zh_cn": "SH-20 防弹护盾背包",
+      "zh_tw": "SH-20 彈道防護罩背包",
+      "kind": "weapons",
+      "image": "assets/weapons/sh_20_ballistic_shield_backpack.png"
+    },
+    {
+      "id": "ax_ar_23_guard_dog",
+      "name": "AX/AR-23 Guard Dog",
+      "zh_cn": "AX/AR-23 “护卫犬”",
+      "zh_tw": "AX/AR-23 護衛犬",
+      "kind": "weapons",
+      "image": "assets/weapons/ax_ar_23_guard_dog.png"
+    },
+    {
+      "id": "ax_las_5_rover",
+      "name": "AX/LAS-5 Rover",
+      "zh_cn": "AX/LAS-5 漫游车",
+      "zh_tw": "AX/LAS-5 漫遊者",
+      "kind": "weapons",
+      "image": "assets/weapons/ax_las_5_rover.png"
+    },
+    {
+      "id": "sh_32_shield_generator_pack",
+      "name": "SH-32 Shield Generator Pack",
+      "zh_cn": "SH-32 防护罩生成包",
+      "zh_tw": "SH-32 防護罩生成背包",
+      "kind": "weapons",
+      "image": "assets/weapons/sh_32_shield_generator_pack.png"
+    },
+    {
+      "id": "sh_51_directional_shield",
+      "name": "SH-51 Directional Shield",
+      "zh_cn": "SH-51 定向护盾",
+      "zh_tw": "SH-51 定向護盾",
+      "kind": "weapons",
+      "image": "assets/weapons/sh_51_directional_shield.png"
+    },
+    {
+      "id": "ax_flam_75_hot_dog",
+      "name": "AX/FLAM-75 Hot Dog",
+      "zh_cn": "AX/FLAM-75 热狗",
+      "zh_tw": "AX/FLAM-75 熱狗",
+      "kind": "weapons",
+      "image": "assets/weapons/ax_flam_75_hot_dog.png"
+    },
+    {
+      "id": "b_100_portable_hellbomb",
+      "name": "B-100 Portable Hellbomb",
+      "zh_cn": "B-100 便携式地狱火炸弹",
+      "zh_tw": "B-100 可攜式絕地彈",
+      "kind": "weapons",
+      "image": "assets/weapons/b_100_portable_hellbomb.png"
+    },
+    {
+      "id": "ax_arc_3_k_9",
+      "name": "AX/ARC-3 K-9",
+      "zh_cn": "AX/ARC-3 K-9",
+      "zh_tw": "AX/ARC-3 K-9",
+      "kind": "weapons",
+      "image": "assets/weapons/ax_arc_3_k_9.png"
+    },
+    {
+      "id": "lift_860_hover_pack",
+      "name": "LIFT-860 Hover Pack",
+      "zh_cn": "LIFT-860 悬浮背包",
+      "zh_tw": "LIFT-860 懸浮背包",
+      "kind": "weapons",
+      "image": "assets/weapons/lift_860_hover_pack.png"
+    },
+    {
+      "id": "ax_tx_13_dog_breath",
+      "name": "AX/TX-13 Dog Breath",
+      "zh_cn": "AX/TX-13 腐息",
+      "zh_tw": "AX/TX-13 腐氣",
+      "kind": "weapons",
+      "image": "assets/weapons/ax_tx_13_dog_breath.png"
+    },
+    {
+      "id": "lift_182_warp_pack",
+      "name": "LIFT-182 Warp Pack",
+      "zh_cn": "LIFT-182 传送背包",
+      "zh_tw": "LIFT-182 傳送背包",
+      "kind": "weapons",
+      "image": "assets/weapons/lift_182_warp_pack.png"
+    },
+    {
+      "id": "a_mg_43_machine_gun_sentry",
+      "name": "A/MG-43 Machine Gun Sentry",
+      "zh_cn": "A/MG-43 哨戒机枪",
+      "zh_tw": "A/MG-43 哨戒機槍",
+      "kind": "weapons",
+      "image": "assets/weapons/a_mg_43_machine_gun_sentry.png"
+    },
+    {
+      "id": "a_g_16_gatling_sentry",
+      "name": "A/G-16 Gatling Sentry",
+      "zh_cn": "A/G-16 加特林哨戒炮",
+      "zh_tw": "A/G-16 哨戒格林炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_g_16_gatling_sentry.png"
+    },
+    {
+      "id": "a_ac_8_autocannon_sentry",
+      "name": "A/AC-8 Autocannon Sentry",
+      "zh_cn": "A/AC-8 自动哨戒炮",
+      "zh_tw": "A/AC-8 哨戒機炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_ac_8_autocannon_sentry.png"
+    },
+    {
+      "id": "a_m_12_mortar_sentry",
+      "name": "A/M-12 Mortar Sentry",
+      "zh_cn": "A/M-12 迫击哨戒炮",
+      "zh_tw": "A/M-12 哨戒迫擊炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_m_12_mortar_sentry.png"
+    },
+    {
+      "id": "a_mls_4x_rocket_sentry",
+      "name": "A/MLS-4X Rocket Sentry",
+      "zh_cn": "A/MLS-4X 火箭哨戒炮",
+      "zh_tw": "A/MLS-4X 哨戒火箭炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_mls_4x_rocket_sentry.png"
+    },
+    {
+      "id": "a_arc_3_tesla_tower",
+      "name": "A/ARC-3 Tesla Tower",
+      "zh_cn": "A/ARC-3 特斯拉塔",
+      "zh_tw": "A/ARC-3 特斯拉塔",
+      "kind": "weapons",
+      "image": "assets/weapons/a_arc_3_tesla_tower.png"
+    },
+    {
+      "id": "a_m_23_ems_mortar_sentry",
+      "name": "A/M-23 EMS Mortar Sentry",
+      "zh_cn": "A/M-23 电磁冲击波迫击哨戒炮",
+      "zh_tw": "A/M-23 電磁干擾哨戒迫擊炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_m_23_ems_mortar_sentry.png"
+    },
+    {
+      "id": "a_las_98_laser_sentry",
+      "name": "A/LAS-98 Laser Sentry",
+      "zh_cn": "A/LAS-98 激光哨戒炮",
+      "zh_tw": "A/LAS-98 雷射哨戒炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_las_98_laser_sentry.png"
+    },
+    {
+      "id": "a_flam_40_flame_sentry",
+      "name": "A/FLAM-40 Flame Sentry",
+      "zh_cn": "A/FLAM-40 火焰喷射哨戒炮",
+      "zh_tw": "A/FLAM-40 火焰火箭炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_flam_40_flame_sentry.png"
+    },
+    {
+      "id": "a_gm_17_gas_mortar_sentry",
+      "name": "A/GM-17 Gas Mortar Sentry",
+      "zh_cn": "A/GM-17 瓦斯迫击哨戒炮",
+      "zh_tw": "A/GM-17 毒氣彈哨戒迫擊炮",
+      "kind": "weapons",
+      "image": "assets/weapons/a_gm_17_gas_mortar_sentry.png"
+    },
+    {
+      "id": "md_6_anti_personnel_minefield",
+      "name": "MD-6 Anti-Personnel Minefield",
+      "zh_cn": "MD-6 反步兵雷区",
+      "zh_tw": "MD-6 反步兵雷區",
+      "kind": "weapons",
+      "image": "assets/weapons/md_6_anti_personnel_minefield.png"
+    },
+    {
+      "id": "md_i4_incendiary_mines",
+      "name": "MD-I4 Incendiary Mines",
+      "zh_cn": "MD-I4 Incendiary Mines",
+      "zh_tw": "MD-I4 Incendiary Mines",
+      "kind": "weapons",
+      "image": "assets/weapons/md_i4_incendiary_mines.png"
+    },
+    {
+      "id": "md_17_anti_tank_mines",
+      "name": "MD-17 Anti-Tank Mines",
+      "zh_cn": "MD-17 反坦克地雷",
+      "zh_tw": "MD-17 反坦克地雷",
+      "kind": "weapons",
+      "image": "assets/weapons/md_17_anti_tank_mines.png"
+    },
+    {
+      "id": "fx_12_shield_generator_relay",
+      "name": "FX-12 Shield Generator Relay",
+      "zh_cn": "FX-12 防护罩生成中继器",
+      "zh_tw": "FX-12 防護罩生成中繼器",
+      "kind": "weapons",
+      "image": "assets/weapons/fx_12_shield_generator_relay.png"
+    },
+    {
+      "id": "e_mg_101_hmg_emplacement",
+      "name": "E/MG-101 HMG Emplacement",
+      "zh_cn": "E/MG-101 重机枪部署支架",
+      "zh_tw": "E/MG-101 重機槍炮台",
+      "kind": "weapons",
+      "image": "assets/weapons/e_mg_101_hmg_emplacement.png"
+    },
+    {
+      "id": "e_gl_21_grenadier_battlement",
+      "name": "E/GL-21 Grenadier Battlement",
+      "zh_cn": "E/GL-21 掷弹兵防卫墙",
+      "zh_tw": "E/GL-21 擲彈兵掩體",
+      "kind": "weapons",
+      "image": "assets/weapons/e_gl_21_grenadier_battlement.png"
+    },
+    {
+      "id": "md_8_gas_mines",
+      "name": "MD-8 Gas Mines",
+      "zh_cn": "MD-8 毒气地雷",
+      "zh_tw": "MD-8 毒氣地雷",
+      "kind": "weapons",
+      "image": "assets/weapons/md_8_gas_mines.png"
+    },
+    {
+      "id": "e_at_12_anti_tank_emplacement",
+      "name": "E/AT-12 Anti-Tank Emplacement",
+      "zh_cn": "E/AT-12 反坦克炮台",
+      "zh_tw": "E/AT-12 反坦克炮台",
+      "kind": "weapons",
+      "image": "assets/weapons/e_at_12_anti_tank_emplacement.png"
+    },
+    {
+      "id": "call_in_super_destroyer",
+      "name": "Call In Super Destroyer",
+      "zh_cn": "呼叫超级驱逐舰",
+      "zh_tw": "呼叫超級驅逐艦",
+      "kind": "weapons",
+      "image": "assets/weapons/call_in_super_destroyer.png"
+    },
+    {
+      "id": "reinforce",
+      "name": "Reinforce",
+      "zh_cn": "增援",
+      "zh_tw": "增援",
+      "kind": "weapons",
+      "image": "assets/weapons/reinforce.png"
+    },
+    {
+      "id": "resupply",
+      "name": "Resupply",
+      "zh_cn": "重新补给",
+      "zh_tw": "重新補給",
+      "kind": "weapons",
+      "image": "assets/weapons/resupply.png"
+    },
+    {
+      "id": "sos_beacon",
+      "name": "SoS Beacon",
+      "zh_cn": "S.O.S.求救信标",
+      "zh_tw": "SoS信標",
+      "kind": "weapons",
+      "image": "assets/weapons/sos_beacon.png"
+    },
+    {
+      "id": "eagle_rearm",
+      "name": "Eagle Rearm",
+      "zh_cn": "重新武装“飞鹰”",
+      "zh_tw": "飛鷹重新武裝",
+      "kind": "weapons",
+      "image": "assets/weapons/eagle_rearm.png"
+    },
+    {
+      "id": "seismic_probe",
+      "name": "Seismic Probe",
+      "zh_cn": "地震探测仪",
+      "zh_tw": "地震探測器",
+      "kind": "weapons",
+      "image": "assets/weapons/seismic_probe.png"
+    },
+    {
+      "id": "seaf_artillery",
+      "name": "SEAF Artillery",
+      "zh_cn": "超级地球武装部队大炮",
+      "zh_tw": "SEAF大炮",
+      "kind": "weapons",
+      "image": "assets/weapons/seaf_artillery.png"
+    },
+    {
+      "id": "nux_223_hellbomb",
+      "name": "NUX-223 Hellbomb",
+      "zh_cn": "NUX-223 地狱火炸弹",
+      "zh_tw": "NUX-223 絕地彈",
+      "kind": "weapons",
+      "image": "assets/weapons/nux_223_hellbomb.png"
+    },
+    {
+      "id": "upload_data",
+      "name": "Upload Data",
+      "zh_cn": "上传数据",
+      "zh_tw": "上傳資料",
+      "kind": "weapons",
+      "image": "assets/weapons/upload_data.png"
+    },
+    {
+      "id": "tectonic_drill",
+      "name": "Tectonic Drill",
+      "zh_cn": "地壳钻机",
+      "zh_tw": "地殼鑽頭",
+      "kind": "weapons",
+      "image": "assets/weapons/tectonic_drill.png"
+    },
+    {
+      "id": "tactical_video_camera",
+      "name": "Tactical Video Camera",
+      "zh_cn": "战术摄像机",
+      "zh_tw": "戰術攝影機",
+      "kind": "weapons",
+      "image": "assets/weapons/tactical_video_camera.png"
+    },
+    {
+      "id": "sssd_delivery",
+      "name": "SSSD Delivery",
+      "zh_cn": "运送超级固态硬盘",
+      "zh_tw": "SSSD傳遞",
+      "kind": "weapons",
+      "image": "assets/weapons/sssd_delivery.png"
+    },
+    {
+      "id": "cargo_container",
+      "name": "Cargo Container",
+      "zh_cn": "货物集装箱",
+      "zh_tw": "貨櫃",
+      "kind": "weapons",
+      "image": "assets/weapons/cargo_container.png"
+    },
+    {
+      "id": "reinforcement_pods",
+      "name": "Reinforcement Pods",
+      "zh_cn": "增援太空舱",
+      "zh_tw": "增援太空艙",
+      "kind": "weapons",
+      "image": "assets/weapons/reinforcement_pods.png"
+    },
+    {
+      "id": "prospecting_drill",
+      "name": "Prospecting Drill",
+      "zh_cn": "勘探钻机",
+      "zh_tw": "探勘鑽頭",
+      "kind": "weapons",
+      "image": "assets/weapons/prospecting_drill.png"
+    },
+    {
+      "id": "portable_comms_relay",
+      "name": "Portable Comms Relay",
+      "zh_cn": "便携式通信中继站",
+      "zh_tw": "移動型通訊中繼站",
+      "kind": "weapons",
+      "image": "assets/weapons/portable_comms_relay.png"
+    },
+    {
+      "id": "hive_breaker_drill",
+      "name": "Hive Breaker Drill",
+      "zh_cn": "“虫窝破裂者”钻机",
+      "zh_tw": "破巢鑽",
+      "kind": "weapons",
+      "image": "assets/weapons/hive_breaker_drill.png"
+    },
+    {
+      "id": "dark_fluid_vessel",
+      "name": "Dark Fluid Vessel",
+      "zh_cn": "暗液体容器",
+      "zh_tw": "暗流體容器",
+      "kind": "weapons",
+      "image": "assets/weapons/dark_fluid_vessel.png"
+    },
+    {
+      "id": "aquifer_drill",
+      "name": "Aquifer Drill",
+      "zh_cn": "含水层钻机",
+      "zh_tw": "含水層鑽頭",
+      "kind": "weapons",
+      "image": "assets/weapons/aquifer_drill.png"
+    },
+    {
+      "id": "activate_e_711_extraction_drill",
+      "name": "Activate E-711 Extraction Drill",
+      "zh_cn": "Activate E-711 Extraction Drill",
+      "zh_tw": "Activate E-711 Extraction Drill",
+      "kind": "weapons",
+      "image": "assets/weapons/activate_e_711_extraction_drill.png"
+    },
+    {
+      "id": "orbital_illumination_flare",
+      "name": "Orbital Illumination Flare",
+      "zh_cn": "轨道照明弹",
+      "zh_tw": "軌道照明彈",
+      "kind": "weapons",
+      "image": "assets/weapons/orbital_illumination_flare.png"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "m_104_incinerator_frv",
+      "name": "M-104 Incinerator FRV",
+      "zh_cn": "M-104 炽灼型快速侦察载具",
+      "zh_tw": "M-104 焚燒者FRV",
+      "kind": "vehicles",
+      "image": "assets/vehicles/m_104_incinerator_frv.png"
+    },
+    {
+      "id": "td_110_maelstrom",
+      "name": "TD-110 Maelstrom",
+      "zh_cn": "TD-110 风暴漩涡",
+      "zh_tw": "TD-110 風暴渦旋",
+      "kind": "vehicles",
+      "image": "assets/vehicles/td_110_maelstrom.png"
+    },
+    {
+      "id": "exo_49_emancipator_exosuit",
+      "name": "EXO-49 Emancipator Exosuit",
+      "zh_cn": "EXO-49 “解放者”外骨骼装甲",
+      "zh_tw": "EXO-49 解放者外骨骼裝甲",
+      "kind": "vehicles",
+      "image": "assets/vehicles/exo_49_emancipator_exosuit.png"
+    },
+    {
+      "id": "exo_45_patriot_exosuit",
+      "name": "EXO-45 Patriot Exosuit",
+      "zh_cn": "EXO-45 “爱国者”外骨骼装甲",
+      "zh_tw": "EXO-45 愛國者外骨骼裝甲",
+      "kind": "vehicles",
+      "image": "assets/vehicles/exo_45_patriot_exosuit.png"
+    },
+    {
+      "id": "m_103_supply_frv",
+      "name": "M-103 Supply FRV",
+      "zh_cn": "M-103 补给型快速侦察载具",
+      "zh_tw": "M-103 補給FRV",
+      "kind": "vehicles",
+      "image": "assets/vehicles/m_103_supply_frv.png"
+    },
+    {
+      "id": "m_102_gunner_frv",
+      "name": "M-102 Gunner FRV",
+      "zh_cn": "M-102 炮手快速侦察载具",
+      "zh_tw": "M-102 炮手FRV",
+      "kind": "vehicles",
+      "image": "assets/vehicles/m_102_gunner_frv.png"
+    },
+    {
+      "id": "td_220_bastion_mk_xvi",
+      "name": "TD-220 Bastion MK XVI",
+      "zh_cn": "TD-220 堡垒MK XVI",
+      "zh_tw": "TD-220 堡壘MK XVI",
+      "kind": "vehicles",
+      "image": "assets/vehicles/td_220_bastion_mk_xvi.png"
+    },
+    {
+      "id": "exo_55_breakthrough_exosuit",
+      "name": "EXO-55 Breakthrough Exosuit",
+      "zh_cn": "EXO-55 “突破”外骨骼装甲",
+      "zh_tw": "EXO-55 突破外骨骼裝甲",
+      "kind": "vehicles",
+      "image": "assets/vehicles/exo_55_breakthrough_exosuit.png"
+    },
+    {
+      "id": "exo_51_lumberer_exosuit",
+      "name": "EXO-51 Lumberer Exosuit",
+      "zh_cn": "EXO-51 “伐木者”外骨骼装甲",
+      "zh_tw": "EXO-51 伐木工外骨骼裝甲",
+      "kind": "vehicles",
+      "image": "assets/vehicles/exo_51_lumberer_exosuit.png"
+    }
+  ],
+  "armors": [
+    {
+      "id": "sc_37_legionnaire",
+      "name": "SC-37 Legionnaire",
+      "zh_cn": "SC-37“军团士兵”",
+      "zh_tw": "SC-37退伍軍人",
+      "kind": "armors",
+      "image": "assets/armors/sc_37_legionnaire.png"
+    },
+    {
+      "id": "sc_34_infiltrator",
+      "name": "SC-34 Infiltrator",
+      "zh_cn": "SC-34“深入敌阵”",
+      "zh_tw": "SC-34臥底",
+      "kind": "armors",
+      "image": "assets/armors/sc_34_infiltrator.png"
+    },
+    {
+      "id": "sc_30_trailblazer_scout",
+      "name": "SC-30 Trailblazer Scout",
+      "zh_cn": "SC-30“开路侦察兵”",
+      "zh_tw": "SC-30開拓者偵查兵",
+      "kind": "armors",
+      "image": "assets/armors/sc_30_trailblazer_scout.png"
+    },
+    {
+      "id": "ce_74_breaker",
+      "name": "CE-74 Breaker",
+      "zh_cn": "CE-74“破裂者”",
+      "zh_tw": "CE-74破裂者",
+      "kind": "armors",
+      "image": "assets/armors/ce_74_breaker.png"
+    },
+    {
+      "id": "fs_38_eradicator",
+      "name": "FS-38 Eradicator",
+      "zh_cn": "FS-38“根除者”",
+      "zh_tw": "FS-38殲滅者",
+      "kind": "armors",
+      "image": "assets/armors/fs_38_eradicator.png"
+    },
+    {
+      "id": "b_08_light_gunner",
+      "name": "B-08 Light Gunner",
+      "zh_cn": "B-08“轻装枪手”",
+      "zh_tw": "B-08輕裝槍手",
+      "kind": "armors",
+      "image": "assets/armors/b_08_light_gunner.png"
+    },
+    {
+      "id": "cm_21_trench_paramedic",
+      "name": "CM-21 Trench Paramedic",
+      "zh_cn": "CM-21“战壕护理员”",
+      "zh_tw": "CM-21戰壕急救員",
+      "kind": "armors",
+      "image": "assets/armors/cm_21_trench_paramedic.png"
+    },
+    {
+      "id": "ce_67_titan",
+      "name": "CE-67 Titan",
+      "zh_cn": "CE-67“泰坦”",
+      "zh_tw": "CE-67泰坦",
+      "kind": "armors",
+      "image": "assets/armors/ce_67_titan.png"
+    },
+    {
+      "id": "ex_00_prototype_x",
+      "name": "EX-00 Prototype X",
+      "zh_cn": "EX-00“原型X”",
+      "zh_tw": "EX-00原型X號",
+      "kind": "armors",
+      "image": "assets/armors/ex_00_prototype_x.png"
+    },
+    {
+      "id": "ce_07_demolition_specialist",
+      "name": "CE-07 Demolition Specialist",
+      "zh_cn": "CE-07“拆除专家”",
+      "zh_tw": "CE-07拆除專家",
+      "kind": "armors",
+      "image": "assets/armors/ce_07_demolition_specialist.png"
+    },
+    {
+      "id": "fs_37_ravager",
+      "name": "FS-37 Ravager",
+      "zh_cn": "FS-37“破坏者”",
+      "zh_tw": "FS-37破壞狂",
+      "kind": "armors",
+      "image": "assets/armors/fs_37_ravager.png"
+    },
+    {
+      "id": "cw_4_arctic_ranger",
+      "name": "CW-4 Arctic Ranger",
+      "zh_cn": "CW-4“极地游骑兵”",
+      "zh_tw": "CW-4極地遊騎兵",
+      "kind": "armors",
+      "image": "assets/armors/cw_4_arctic_ranger.png"
+    },
+    {
+      "id": "ph_9_predator",
+      "name": "PH-9 Predator",
+      "zh_cn": "PH-9“掠食者”",
+      "zh_tw": "PH-9掠食者",
+      "kind": "armors",
+      "image": "assets/armors/ph_9_predator.png"
+    },
+    {
+      "id": "i_09_heatseeker",
+      "name": "I-09 Heatseeker",
+      "zh_cn": "I-09“热力追踪”",
+      "zh_tw": "I-09烈焰追蹤者",
+      "kind": "armors",
+      "image": "assets/armors/i_09_heatseeker.png"
+    },
+    {
+      "id": "af_50_noxious_ranger",
+      "name": "AF-50 Noxious Ranger",
+      "zh_cn": "AF-50“毒瘴游骑兵”",
+      "zh_tw": "AF-50劇毒遊騎兵",
+      "kind": "armors",
+      "image": "assets/armors/af_50_noxious_ranger.png"
+    },
+    {
+      "id": "uf_16_inspector",
+      "name": "UF-16 Inspector",
+      "zh_cn": "UF-16“督察员”",
+      "zh_tw": "UF-16監察者",
+      "kind": "armors",
+      "image": "assets/armors/uf_16_inspector.png"
+    },
+    {
+      "id": "sr_24_street_scout",
+      "name": "SR-24 Street Scout",
+      "zh_cn": "SR-24“街头侦察兵”",
+      "zh_tw": "SR-24街頭偵察兵",
+      "kind": "armors",
+      "image": "assets/armors/sr_24_street_scout.png"
+    },
+    {
+      "id": "ac_2_obedient",
+      "name": "AC-2 Obedient",
+      "zh_cn": "AC-2“服从指挥”",
+      "zh_tw": "AC-2服從",
+      "kind": "armors",
+      "image": "assets/armors/ac_2_obedient.png"
+    },
+    {
+      "id": "ie_57_hell_bent",
+      "name": "IE-57 Hell-Bent",
+      "zh_cn": "IE-57“奋不顾身”",
+      "zh_tw": "IE-57決心",
+      "kind": "armors",
+      "image": "assets/armors/ie_57_hell_bent.png"
+    },
+    {
+      "id": "gs_11_democracy_s_deputy",
+      "name": "GS-11 Democracy's Deputy",
+      "zh_cn": "GS-11“民主代理人”",
+      "zh_tw": "GS-11民主代表",
+      "kind": "armors",
+      "image": "assets/armors/gs_11_democracy_s_deputy.png"
+    },
+    {
+      "id": "re_1861_parade_commander",
+      "name": "RE-1861 Parade Commander",
+      "zh_cn": "RE-1861“阅兵指挥官”",
+      "zh_tw": "RE-1861閱兵指揮官",
+      "kind": "armors",
+      "image": "assets/armors/re_1861_parade_commander.png"
+    },
+    {
+      "id": "bp_32_jackboot",
+      "name": "BP-32 Jackboot",
+      "zh_cn": "BP-32“杰克军靴”",
+      "zh_tw": "BP-32傑克軍靴",
+      "kind": "armors",
+      "image": "assets/armors/bp_32_jackboot.png"
+    },
+    {
+      "id": "ad_11_livewire",
+      "name": "AD-11 Livewire",
+      "zh_cn": "AD-11“生龙活虎”",
+      "zh_tw": "AD-11火線",
+      "kind": "armors",
+      "image": "assets/armors/ad_11_livewire.png"
+    },
+    {
+      "id": "ds_10_big_game_hunter",
+      "name": "DS-10 Big Game Hunter",
+      "zh_cn": "DS-10“巨兽猎手”",
+      "zh_tw": "DS-10巨怪獵手",
+      "kind": "armors",
+      "image": "assets/armors/ds_10_big_game_hunter.png"
+    },
+    {
+      "id": "rs_20_constrictor",
+      "name": "RS-20 Constrictor",
+      "zh_cn": "RS-20“绞杀者”",
+      "zh_tw": "RS-20絞殺者",
+      "kind": "armors",
+      "image": "assets/armors/rs_20_constrictor.png"
+    },
+    {
+      "id": "rs_100_sanctioner",
+      "name": "RS-100 Sanctioner",
+      "zh_cn": "RS-100“制裁者”",
+      "zh_tw": "RS-100制裁者",
+      "kind": "armors",
+      "image": "assets/armors/rs_100_sanctioner.png"
+    },
+    {
+      "id": "rs_89_shadow_paragon",
+      "name": "RS-89 Shadow Paragon",
+      "zh_cn": "RS-89“暗影典范”",
+      "zh_tw": "RS-89陰影典範",
+      "kind": "armors",
+      "image": "assets/armors/rs_89_shadow_paragon.png"
+    },
+    {
+      "id": "cph_26_commandant",
+      "name": "CPH-26 Commandant",
+      "zh_cn": "CPH-26“司令官”",
+      "zh_tw": "CPH-26 司令官",
+      "kind": "armors",
+      "image": "assets/armors/cph_26_commandant.png"
+    },
+    {
+      "id": "o_3_free_spirit",
+      "name": "O-3 Free Spirit",
+      "zh_cn": "O-3“自由之魂”",
+      "zh_tw": "O-3自由之魂",
+      "kind": "armors",
+      "image": "assets/armors/o_3_free_spirit.png"
+    },
+    {
+      "id": "bfm_16_tanker",
+      "name": "BFM-16 Tanker",
+      "zh_cn": "BFM-16“坦克手”",
+      "zh_tw": "BFM-16戰車兵",
+      "kind": "armors",
+      "image": "assets/armors/bfm_16_tanker.png"
+    },
+    {
+      "id": "ss_33_mimetic_marshal",
+      "name": "SS-33 Mimetic Marshal",
+      "zh_cn": "SS-33“拟态元帅”",
+      "zh_tw": "SS-33擬態執法官",
+      "kind": "armors",
+      "image": "assets/armors/ss_33_mimetic_marshal.png"
+    },
+    {
+      "id": "ss_500_pale_prosecutor",
+      "name": "SS-500 Pale Prosecutor",
+      "zh_cn": "SS-500“苍白检察官”",
+      "zh_tw": "SS-500蒼白檢察官",
+      "kind": "armors",
+      "image": "assets/armors/ss_500_pale_prosecutor.png"
+    },
+    {
+      "id": "kdm_763_pacesetter",
+      "name": "KDM-763 Pacesetter",
+      "zh_cn": "KDM-763“领跑者”",
+      "zh_tw": "KDM-763領跑先鋒",
+      "kind": "armors",
+      "image": "assets/armors/kdm_763_pacesetter.png"
+    },
+    {
+      "id": "ps_26_death_commando",
+      "name": "PS-26 Death Commando",
+      "zh_cn": "PS-26 Death Commando",
+      "zh_tw": "PS-26 Death Commando",
+      "kind": "armors",
+      "image": "assets/armors/ps_26_death_commando.png"
+    },
+    {
+      "id": "b_01_tactical",
+      "name": "B-01 Tactical",
+      "zh_cn": "B-01“战术”",
+      "zh_tw": "B-01戰術",
+      "kind": "armors",
+      "image": "assets/armors/b_01_tactical.png"
+    },
+    {
+      "id": "tr_7_ambassador_of_the_brand",
+      "name": "TR-7 Ambassador of the Brand",
+      "zh_cn": "TR-7“形象大使”",
+      "zh_tw": "TR-7品牌大使",
+      "kind": "armors",
+      "image": "assets/armors/tr_7_ambassador_of_the_brand.png"
+    },
+    {
+      "id": "tr_9_cavalier_of_democracy",
+      "name": "TR-9 Cavalier of Democracy",
+      "zh_cn": "TR-9“民主骑兵”",
+      "zh_tw": "TR-9民主騎士",
+      "kind": "armors",
+      "image": "assets/armors/tr_9_cavalier_of_democracy.png"
+    },
+    {
+      "id": "dp_53_savior_of_the_free",
+      "name": "DP-53 Savior of the Free",
+      "zh_cn": "DP-53“自由救星”",
+      "zh_tw": "DP-53自由救世主",
+      "kind": "armors",
+      "image": "assets/armors/dp_53_savior_of_the_free.png"
+    },
+    {
+      "id": "tr_117_alpha_commander",
+      "name": "TR-117 Alpha Commander",
+      "zh_cn": "TR-117“阿尔法指挥官”",
+      "zh_tw": "TR-117阿法指揮官",
+      "kind": "armors",
+      "image": "assets/armors/tr_117_alpha_commander.png"
+    },
+    {
+      "id": "sc_15_drone_master",
+      "name": "SC-15 Drone Master",
+      "zh_cn": "SC-15“无人机大师”",
+      "zh_tw": "SC-15無人機大師",
+      "kind": "armors",
+      "image": "assets/armors/sc_15_drone_master.png"
+    },
+    {
+      "id": "ce_35_trench_engineer",
+      "name": "CE-35 Trench Engineer",
+      "zh_cn": "CE-35“战壕工程师”",
+      "zh_tw": "CE-35戰壕工程師",
+      "kind": "armors",
+      "image": "assets/armors/ce_35_trench_engineer.png"
+    },
+    {
+      "id": "cm_09_bonesnapper",
+      "name": "CM-09 Bonesnapper",
+      "zh_cn": "CM-09“碎骨杀手”",
+      "zh_tw": "CM-09斷骨者",
+      "kind": "armors",
+      "image": "assets/armors/cm_09_bonesnapper.png"
+    },
+    {
+      "id": "dp_40_hero_of_the_federation",
+      "name": "DP-40 Hero of the Federation",
+      "zh_cn": "DP-40“联邦英雄”",
+      "zh_tw": "DP-40聯邦英雄",
+      "kind": "armors",
+      "image": "assets/armors/dp_40_hero_of_the_federation.png"
+    },
+    {
+      "id": "sa_04_combat_technician",
+      "name": "SA-04 Combat Technician",
+      "zh_cn": "SA-04“技术兵”",
+      "zh_tw": "SA-04戰鬥技師",
+      "kind": "armors",
+      "image": "assets/armors/sa_04_combat_technician.png"
+    },
+    {
+      "id": "cm_14_physician",
+      "name": "CM-14 Physician",
+      "zh_cn": "CM-14“医师”",
+      "zh_tw": "CM-14行醫者",
+      "kind": "armors",
+      "image": "assets/armors/cm_14_physician.png"
+    },
+    {
+      "id": "dp_11_champion_of_the_people",
+      "name": "DP-11 Champion of the People",
+      "zh_cn": "DP-11“人民捍卫者”",
+      "zh_tw": "DP-11人民的鬥士",
+      "kind": "armors",
+      "image": "assets/armors/dp_11_champion_of_the_people.png"
+    },
+    {
+      "id": "sa_25_steel_trooper",
+      "name": "SA-25 Steel Trooper",
+      "zh_cn": "SA-25“钢铁士兵”",
+      "zh_tw": "SA-25鋼鐵騎兵",
+      "kind": "armors",
+      "image": "assets/armors/sa_25_steel_trooper.png"
+    },
+    {
+      "id": "sa_12_servo_assisted",
+      "name": "SA-12 Servo Assisted",
+      "zh_cn": "SA-12“伺服辅助”",
+      "zh_tw": "SA-12伺服輔助",
+      "kind": "armors",
+      "image": "assets/armors/sa_12_servo_assisted.png"
+    },
+    {
+      "id": "b_24_enforcer",
+      "name": "B-24 Enforcer",
+      "zh_cn": "B-24“执行者”",
+      "zh_tw": "B-24踐行者",
+      "kind": "armors",
+      "image": "assets/armors/b_24_enforcer.png"
+    },
+    {
+      "id": "ce_81_juggernaut",
+      "name": "CE-81 Juggernaut",
+      "zh_cn": "CE-81“巨人”",
+      "zh_tw": "CE-81巨無霸",
+      "kind": "armors",
+      "image": "assets/armors/ce_81_juggernaut.png"
+    },
+    {
+      "id": "fs_34_exterminator",
+      "name": "FS-34 Exterminator",
+      "zh_cn": "FS-34“灭绝者”",
+      "zh_tw": "FS-34滅絕者",
+      "kind": "armors",
+      "image": "assets/armors/fs_34_exterminator.png"
+    },
+    {
+      "id": "ex_03_prototype_3",
+      "name": "EX-03 Prototype 3",
+      "zh_cn": "EX-03“原型 3”",
+      "zh_tw": "EX-03原型3號",
+      "kind": "armors",
+      "image": "assets/armors/ex_03_prototype_3.png"
+    },
+    {
+      "id": "ex_16_prototype_16",
+      "name": "EX-16 Prototype 16",
+      "zh_cn": "EX-16“原型 16”",
+      "zh_tw": "EX-16原型16號",
+      "kind": "armors",
+      "image": "assets/armors/ex_16_prototype_16.png"
+    },
+    {
+      "id": "ce_27_ground_breaker",
+      "name": "CE-27 Ground Breaker",
+      "zh_cn": "CE-27“裂地者”",
+      "zh_tw": "CE-27破地者",
+      "kind": "armors",
+      "image": "assets/armors/ce_27_ground_breaker.png"
+    },
+    {
+      "id": "cm_10_clinician",
+      "name": "CM-10 Clinician",
+      "zh_cn": "CM-10“临床医师”",
+      "zh_tw": "CM-10臨床醫師",
+      "kind": "armors",
+      "image": "assets/armors/cm_10_clinician.png"
+    },
+    {
+      "id": "cw_9_white_wolf",
+      "name": "CW-9 White Wolf",
+      "zh_cn": "CW-9“白狼”",
+      "zh_tw": "CW-9白狼",
+      "kind": "armors",
+      "image": "assets/armors/cw_9_white_wolf.png"
+    },
+    {
+      "id": "ph_56_jaguar",
+      "name": "PH-56 Jaguar",
+      "zh_cn": "PH-56“捷豹”",
+      "zh_tw": "PH-56捷豹",
+      "kind": "armors",
+      "image": "assets/armors/ph_56_jaguar.png"
+    },
+    {
+      "id": "tr_40_gold_eagle",
+      "name": "TR-40 Gold Eagle",
+      "zh_cn": "TR-40“金鹰”",
+      "zh_tw": "TR-40金鷹",
+      "kind": "armors",
+      "image": "assets/armors/tr_40_gold_eagle.png"
+    },
+    {
+      "id": "i_92_fire_fighter",
+      "name": "I-92 Fire Fighter",
+      "zh_cn": "I-92“消防队”",
+      "zh_tw": "I-92消防員",
+      "kind": "armors",
+      "image": "assets/armors/i_92_fire_fighter.png"
+    },
+    {
+      "id": "i_102_draconaught",
+      "name": "I-102 Draconaught",
+      "zh_cn": "I-102“龙行者”",
+      "zh_tw": "I-102龍禦者",
+      "kind": "armors",
+      "image": "assets/armors/i_102_draconaught.png"
+    },
+    {
+      "id": "af_91_field_chemist",
+      "name": "AF-91 Field Chemist",
+      "zh_cn": "AF-91“实地化学家”",
+      "zh_tw": "AF-91現場化學家",
+      "kind": "armors",
+      "image": "assets/armors/af_91_field_chemist.png"
+    },
+    {
+      "id": "af_02_haz_master",
+      "name": "AF-02 Haz-Master",
+      "zh_cn": "AF-02“危害大师”",
+      "zh_tw": "AF-02防危大師",
+      "kind": "armors",
+      "image": "assets/armors/af_02_haz_master.png"
+    },
+    {
+      "id": "dp_00_tactical",
+      "name": "DP-00 Tactical",
+      "zh_cn": "DP-00“战术”",
+      "zh_tw": "DP-00戰略",
+      "kind": "armors",
+      "image": "assets/armors/dp_00_tactical.png"
+    },
+    {
+      "id": "uf_84_doubt_killer",
+      "name": "UF-84 Doubt Killer",
+      "zh_cn": "UF-84“疑虑克星”",
+      "zh_tw": "UF-84弒疑者",
+      "kind": "armors",
+      "image": "assets/armors/uf_84_doubt_killer.png"
+    },
+    {
+      "id": "uf_50_bloodhound",
+      "name": "UF-50 Bloodhound",
+      "zh_cn": "UF-50“猎犬”",
+      "zh_tw": "UF-50血獵",
+      "kind": "armors",
+      "image": "assets/armors/uf_50_bloodhound.png"
+    },
+    {
+      "id": "ac_1_dutiful",
+      "name": "AC-1 Dutiful",
+      "zh_cn": "AC-1“恪尽职守”",
+      "zh_tw": "AC-1盡職",
+      "kind": "armors",
+      "image": "assets/armors/ac_1_dutiful.png"
+    },
+    {
+      "id": "ie_3_martyr",
+      "name": "IE-3 Martyr",
+      "zh_cn": "IE-3“烈士”",
+      "zh_tw": "IE-3殉道者",
+      "kind": "armors",
+      "image": "assets/armors/ie_3_martyr.png"
+    },
+    {
+      "id": "ie_12_righteous",
+      "name": "IE-12 Righteous",
+      "zh_cn": "IE-12“义士”",
+      "zh_tw": "IE-12正義",
+      "kind": "armors",
+      "image": "assets/armors/ie_12_righteous.png"
+    },
+    {
+      "id": "b_22_model_citizen",
+      "name": "B-22 Model Citizen",
+      "zh_cn": "B-22“模范公民”",
+      "zh_tw": "B-22模範公民",
+      "kind": "armors",
+      "image": "assets/armors/b_22_model_citizen.png"
+    },
+    {
+      "id": "gunslinger",
+      "name": "Gunslinger",
+      "zh_cn": "神枪手",
+      "zh_tw": "神槍手",
+      "kind": "armors",
+      "image": "assets/armors/gunslinger.png"
+    },
+    {
+      "id": "re_2310_honorary_guard",
+      "name": "RE-2310 Honorary Guard",
+      "zh_cn": "RE-2310“荣誉卫队”",
+      "zh_tw": "RE-2310榮譽護衛",
+      "kind": "armors",
+      "image": "assets/armors/re_2310_honorary_guard.png"
+    },
+    {
+      "id": "bp_20_correct_officer",
+      "name": "BP-20 Correct Officer",
+      "zh_cn": "BP-20“思想矫正官”",
+      "zh_tw": "BP-20懲教官",
+      "kind": "armors",
+      "image": "assets/armors/bp_20_correct_officer.png"
+    },
+    {
+      "id": "ad_26_bleeding_edge",
+      "name": "AD-26 Bleeding Edge",
+      "zh_cn": "AD-26“血刃科技”",
+      "zh_tw": "AD-26血刃",
+      "kind": "armors",
+      "image": "assets/armors/ad_26_bleeding_edge.png"
+    },
+    {
+      "id": "a_9_helljumper",
+      "name": "A-9 Helljumper",
+      "zh_cn": "A-9“地狱伞兵”",
+      "zh_tw": "A-9地獄傘兵",
+      "kind": "armors",
+      "image": "assets/armors/a_9_helljumper.png"
+    },
+    {
+      "id": "a_35_recon",
+      "name": "A-35 Recon",
+      "zh_cn": "A-35“侦察者”",
+      "zh_tw": "A-35偵察者",
+      "kind": "armors",
+      "image": "assets/armors/a_35_recon.png"
+    },
+    {
+      "id": "ds_191_scorpion",
+      "name": "DS-191 Scorpion",
+      "zh_cn": "DS-191“天蝎”",
+      "zh_tw": "DS-191天蠍",
+      "kind": "armors",
+      "image": "assets/armors/ds_191_scorpion.png"
+    },
+    {
+      "id": "rs_6_fiend_destroyer",
+      "name": "RS-6 Fiend Destroyer",
+      "zh_cn": "RS-6“歼魔者”",
+      "zh_tw": "RS-6 殲魔者",
+      "kind": "armors",
+      "image": "assets/armors/rs_6_fiend_destroyer.png"
+    },
+    {
+      "id": "rs_67_null_cipher",
+      "name": "RS-67 Null Cipher",
+      "zh_cn": "RS-67“空密码”",
+      "zh_tw": "RS-67絕空密碼",
+      "kind": "armors",
+      "image": "assets/armors/rs_67_null_cipher.png"
+    },
+    {
+      "id": "sa_7_headfirst",
+      "name": "SA-7 Headfirst",
+      "zh_cn": "SA-7“冲锋者”",
+      "zh_tw": "SA-7衝鋒者",
+      "kind": "armors",
+      "image": "assets/armors/sa_7_headfirst.png"
+    },
+    {
+      "id": "dp_8_mountain_scaled",
+      "name": "DP-8 Mountain-Scaled",
+      "zh_cn": "DP-8“山峦鳞甲”",
+      "zh_tw": "DP-8山岳之鱗",
+      "kind": "armors",
+      "image": "assets/armors/dp_8_mountain_scaled.png"
+    },
+    {
+      "id": "cpg_48_sapper",
+      "name": "CPG-48 Sapper",
+      "zh_cn": "CPG-48“工兵”",
+      "zh_tw": "CPG-48 工兵",
+      "kind": "armors",
+      "image": "assets/armors/cpg_48_sapper.png"
+    },
+    {
+      "id": "o_44_bonded_pilot",
+      "name": "O-44 Bonded Pilot",
+      "zh_cn": "O-44“契约驾驶员”",
+      "zh_tw": "O-44契約駕駛員",
+      "kind": "armors",
+      "image": "assets/armors/o_44_bonded_pilot.png"
+    },
+    {
+      "id": "tg_8_sharpshooter",
+      "name": "TG-8 Sharpshooter",
+      "zh_cn": "TG-8“神枪手”",
+      "zh_tw": "TG-8神槍手",
+      "kind": "armors",
+      "image": "assets/armors/tg_8_sharpshooter.png"
+    },
+    {
+      "id": "bfm_77_reformer",
+      "name": "BFM-77 Reformer",
+      "zh_cn": "BFM-77“改良者”",
+      "zh_tw": "BFM-77改革者",
+      "kind": "armors",
+      "image": "assets/armors/bfm_77_reformer.png"
+    },
+    {
+      "id": "ss_15_focal_point",
+      "name": "SS-15 Focal Point",
+      "zh_cn": "SS-15“焦点”",
+      "zh_tw": "SS-15焦點",
+      "kind": "armors",
+      "image": "assets/armors/ss_15_focal_point.png"
+    },
+    {
+      "id": "kdm_73_dragoon",
+      "name": "KDM-73 Dragoon",
+      "zh_cn": "KDM-73“龙骑兵”",
+      "zh_tw": "KDM-73龍騎兵",
+      "kind": "armors",
+      "image": "assets/armors/kdm_73_dragoon.png"
+    },
+    {
+      "id": "ps_01_interplanetary_soldier",
+      "name": "PS-01 Interplanetary Soldier",
+      "zh_cn": "PS-01 Interplanetary Soldier",
+      "zh_tw": "PS-01 Interplanetary Soldier",
+      "kind": "armors",
+      "image": "assets/armors/ps_01_interplanetary_soldier.png"
+    },
+    {
+      "id": "tr_62_knight",
+      "name": "TR-62 Knight",
+      "zh_cn": "TR-62“骑士”",
+      "zh_tw": "TR-62騎士",
+      "kind": "armors",
+      "image": "assets/armors/tr_62_knight.png"
+    },
+    {
+      "id": "fs_05_marksman",
+      "name": "FS-05 Marksman",
+      "zh_cn": "FS-05“神射手”",
+      "zh_tw": "FS-05神射手",
+      "kind": "armors",
+      "image": "assets/armors/fs_05_marksman.png"
+    },
+    {
+      "id": "fs_23_battle_master",
+      "name": "FS-23 Battle Master",
+      "zh_cn": "FS-23“战斗大师”",
+      "zh_tw": "FS-23戰鬥大師",
+      "kind": "armors",
+      "image": "assets/armors/fs_23_battle_master.png"
+    },
+    {
+      "id": "sa_32_dynamo",
+      "name": "SA-32 Dynamo",
+      "zh_cn": "SA-32“精力充沛”",
+      "zh_tw": "SA-32精力充沛",
+      "kind": "armors",
+      "image": "assets/armors/sa_32_dynamo.png"
+    },
+    {
+      "id": "b_27_fortified_commando",
+      "name": "B-27 Fortified Commando",
+      "zh_cn": "B-27“强化突击兵”",
+      "zh_tw": "B-27強化突擊兵",
+      "kind": "armors",
+      "image": "assets/armors/b_27_fortified_commando.png"
+    },
+    {
+      "id": "fs_61_dreadnought",
+      "name": "FS-61 Dreadnought",
+      "zh_cn": "FS-61“无畏”",
+      "zh_tw": "FS-61勇者",
+      "kind": "armors",
+      "image": "assets/armors/fs_61_dreadnought.png"
+    },
+    {
+      "id": "fs_11_executioner",
+      "name": "FS-11 Executioner",
+      "zh_cn": "FS-11“行刑者”",
+      "zh_tw": "FS-11劊子手",
+      "kind": "armors",
+      "image": "assets/armors/fs_11_executioner.png"
+    },
+    {
+      "id": "cm_17_butcher",
+      "name": "CM-17 Butcher",
+      "zh_cn": "CM-17“屠夫”",
+      "zh_tw": "CM-17屠夫",
+      "kind": "armors",
+      "image": "assets/armors/cm_17_butcher.png"
+    },
+    {
+      "id": "fs_55_devastator",
+      "name": "FS-55 Devastator",
+      "zh_cn": "FS-55“蹂躏者”",
+      "zh_tw": "FS-55破壞者",
+      "kind": "armors",
+      "image": "assets/armors/fs_55_devastator.png"
+    },
+    {
+      "id": "ce_64_grenadier",
+      "name": "CE-64 Grenadier",
+      "zh_cn": "CE-64“掷弹兵”",
+      "zh_tw": "CE-64擲彈兵",
+      "kind": "armors",
+      "image": "assets/armors/ce_64_grenadier.png"
+    },
+    {
+      "id": "cw_36_winter_warrior",
+      "name": "CW-36 Winter Warrior",
+      "zh_cn": "CW-36“冬日战兵”",
+      "zh_tw": "CW-36凜冬戰士",
+      "kind": "armors",
+      "image": "assets/armors/cw_36_winter_warrior.png"
+    },
+    {
+      "id": "cw_22_kodiak",
+      "name": "CW-22 Kodiak",
+      "zh_cn": "CW-22“科迪亚克”",
+      "zh_tw": "CW-22科迪亞克",
+      "kind": "armors",
+      "image": "assets/armors/cw_22_kodiak.png"
+    },
+    {
+      "id": "ce_101_guerilla_gorilla",
+      "name": "CE-101 Guerilla Gorilla",
+      "zh_cn": "CE-101“游击猩猩”",
+      "zh_tw": "CE-101游擊猩猩",
+      "kind": "armors",
+      "image": "assets/armors/ce_101_guerilla_gorilla.png"
+    },
+    {
+      "id": "ph_202_twigsnapper",
+      "name": "PH-202 Twigsnapper",
+      "zh_cn": "PH-202“折枝”",
+      "zh_tw": "PH-202斷枝",
+      "kind": "armors",
+      "image": "assets/armors/ph_202_twigsnapper.png"
+    },
+    {
+      "id": "i_44_salamander",
+      "name": "I-44 Salamander",
+      "zh_cn": "I-44“火蜥”",
+      "zh_tw": "I-44火蜥蜴",
+      "kind": "armors",
+      "image": "assets/armors/i_44_salamander.png"
+    },
+    {
+      "id": "af_52_lockdown",
+      "name": "AF-52 Lockdown",
+      "zh_cn": "AF-52“禁锢”",
+      "zh_tw": "AF-52封鎖",
+      "kind": "armors",
+      "image": "assets/armors/af_52_lockdown.png"
+    },
+    {
+      "id": "sr_64_cinderblock",
+      "name": "SR-64 Cinderblock",
+      "zh_cn": "SR-64“煤渣砖”",
+      "zh_tw": "SR-64煤渣磚",
+      "kind": "armors",
+      "image": "assets/armors/sr_64_cinderblock.png"
+    },
+    {
+      "id": "sr_18_roadblock",
+      "name": "SR-18 Roadblock",
+      "zh_cn": "SR-18“路障”",
+      "zh_tw": "SR-18路障",
+      "kind": "armors",
+      "image": "assets/armors/sr_18_roadblock.png"
+    },
+    {
+      "id": "gs_66_lawmaker",
+      "name": "GS-66 Lawmaker",
+      "zh_cn": "GS-66“立法者”",
+      "zh_tw": "GS-66立法者",
+      "kind": "armors",
+      "image": "assets/armors/gs_66_lawmaker.png"
+    },
+    {
+      "id": "re_824_bearer_of_the_standard",
+      "name": "RE-824 Bearer of the Standard",
+      "zh_cn": "RE-824“执旗手”",
+      "zh_tw": "RE-824執旗手",
+      "kind": "armors",
+      "image": "assets/armors/re_824_bearer_of_the_standard.png"
+    },
+    {
+      "id": "bp_77_grand_juror",
+      "name": "BP-77 Grand Juror",
+      "zh_cn": "BP-77“大陪审员”",
+      "zh_tw": "BP-77大陪審員",
+      "kind": "armors",
+      "image": "assets/armors/bp_77_grand_juror.png"
+    },
+    {
+      "id": "ad_49_apollonian",
+      "name": "AD-49 Apollonian",
+      "zh_cn": "AD-49“阿波罗神”",
+      "zh_tw": "AD-49阿波羅",
+      "kind": "armors",
+      "image": "assets/armors/ad_49_apollonian.png"
+    },
+    {
+      "id": "ds_42_federation_s_blade",
+      "name": "DS-42 Federation's Blade",
+      "zh_cn": "DS-42“联邦之刃”",
+      "zh_tw": "DS-42聯邦之刃",
+      "kind": "armors",
+      "image": "assets/armors/ds_42_federation_s_blade.png"
+    },
+    {
+      "id": "rs_40_beast_of_prey",
+      "name": "RS-40 Beast of Prey",
+      "zh_cn": "RS-40“掠食凶兽”",
+      "zh_tw": "RS-40猛獸",
+      "kind": "armors",
+      "image": "assets/armors/rs_40_beast_of_prey.png"
+    },
+    {
+      "id": "sa_8_ram",
+      "name": "SA-8 Ram",
+      "zh_cn": "SA-8“蛮悍”",
+      "zh_tw": "SA-8衝撞者",
+      "kind": "armors",
+      "image": "assets/armors/sa_8_ram.png"
+    },
+    {
+      "id": "cpr_80_bulwark",
+      "name": "CPR-80 Bulwark",
+      "zh_cn": "CPR-80 “壁垒”",
+      "zh_tw": "CPR-80 鐵壁",
+      "kind": "armors",
+      "image": "assets/armors/cpr_80_bulwark.png"
+    },
+    {
+      "id": "o_2_heavy_operator",
+      "name": "O-2 Heavy Operator",
+      "zh_cn": "O-2“重装操作者”",
+      "zh_tw": "O-2大型機械操作員",
+      "kind": "armors",
+      "image": "assets/armors/o_2_heavy_operator.png"
+    },
+    {
+      "id": "kdm_500_outrider",
+      "name": "KDM-500 Outrider",
+      "zh_cn": "KDM-500“先驱骑兵”",
+      "zh_tw": "KDM-500開道者",
+      "kind": "armors",
+      "image": "assets/armors/kdm_500_outrider.png"
+    },
+    {
+      "id": "tg_122_demo_trooper",
+      "name": "TG-122 Demo-Trooper",
+      "zh_cn": "TG-122“爆破兵”",
+      "zh_tw": "TG-122爆破兵",
+      "kind": "armors",
+      "image": "assets/armors/tg_122_demo_trooper.png"
+    },
+    {
+      "id": "bfm_220_ironclad",
+      "name": "BFM-220 Ironclad",
+      "zh_cn": "BFM-220“铁甲”",
+      "zh_tw": "BFM-220鐵甲",
+      "kind": "armors",
+      "image": "assets/armors/bfm_220_ironclad.png"
+    }
+  ]
+}

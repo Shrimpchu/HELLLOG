@@ -1,0 +1,50 @@
+{
+  "name": "helllog",
+  "version": "0.1.0",
+  "description": "Battlefield 4 Battlelog-styled desktop companion and career telemetry dashboard for Helldivers 2.",
+  "main": "electron/main.cjs",
+  "author": "Shrimpchu",
+  "license": "MIT",
+  "scripts": {
+    "dev:vite": "vite",
+    "build:vite": "vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "electron .",
+    "dist:win": "vite build && electron-builder --win portable"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  },
+  "build": {
+    "appId": "com.shrimpchu.helllog",
+    "productName": "HELLLOG",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "HELLLOG-v${version}-win-x64.exe"
+    }
+  }
+}
