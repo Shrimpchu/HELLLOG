@@ -87,7 +87,7 @@ export const StatsView: React.FC<StatsViewProps> = ({ stats, lang }) => {
                   <tr key={`${w.isVehicle ? 'v' : 'w'}:${w.displayName}`}>
                     <td>
                       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                        <img src={w.image} alt={w.displayName} style={{ width: 52, height: 28, objectFit: 'contain' }} />
+                        <img src={w.image} alt={w.displayName} style={{ width: 96, height: 52, objectFit: 'contain' }} />
                         <span style={{ fontWeight: 700 }}>{w.displayName}</span>
                       </div>
                     </td>

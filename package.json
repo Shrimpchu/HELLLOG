@@ -1,6 +1,6 @@
 {
   "name": "helllog",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Battlefield 4 Battlelog-styled desktop companion and career telemetry dashboard for Helldivers 2.",
   "main": "electron/main.cjs",
   "author": "Shrimpchu",

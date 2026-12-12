@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Pencil, Trash2 } from 'lucide-react';
 import type { MissionReport, Profile } from '../types';
-import { formatDuration, formatNum, matchCatalogWeapon } from '../lib/stats';
+import { formatDuration, formatNum, localizeEnemyName, matchCatalogWeapon } from '../lib/stats';
 import { getRibbonTitle, t } from '../lib/i18n';
 
 interface ReportsViewProps {
@@ -197,7 +197,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                             <tr key={wKey}>
                               <td>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                                  <img src={m.image} alt={m.displayName} style={{ width: 42, height: 22, objectFit: 'contain' }} />
+                                  <img src={m.image} alt={m.displayName} style={{ width: 80, height: 44, objectFit: 'contain' }} />
                                   <span>{m.displayName}</span>
                                 </div>
                               </td>
@@ -219,7 +219,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                         .sort((a, b) => b[1] - a[1])
                         .map(([eName, count]) => (
                           <tr key={eName}>
-                            <td>{eName}</td>
+                            <td>{localizeEnemyName(eName, lang)}</td>
                             <td style={{ textAlign: 'right', fontWeight: 700 }}>{count}</td>
                           </tr>
                         ))}

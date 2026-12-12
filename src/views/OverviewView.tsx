@@ -1,6 +1,6 @@
 import React from 'react';
 import type { CareerStats, LiveSession, MissionReport, Profile } from '../types';
-import { CATALOG, formatDuration, formatNum } from '../lib/stats';
+import { CATALOG, formatDuration, formatNum, localizeEnemyName } from '../lib/stats';
 import { t } from '../lib/i18n';
 
 interface OverviewViewProps {
@@ -91,7 +91,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
             </div>
             {liveSession.lastKill && (
               <div style={{ fontSize: 12, color: '#ffd391' }}>
-                [{liveSession.lastKill.weapon}] → {liveSession.lastKill.enemy}
+                [{liveSession.lastKill.weapon}] → {localizeEnemyName(liveSession.lastKill.enemy, lang)}
               </div>
             )}
           </div>

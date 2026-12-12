@@ -5,7 +5,7 @@
     "xp_total": 1,
     "zh_cn": "军校生",
     "zh_tw": "軍校生",
-    "icon": "assets/ranks/level_1_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_1_cadet_rank_icon.svg",
     "xp_next": 99
   },
   {
@@ -14,7 +14,7 @@
     "xp_total": 100,
     "zh_cn": "军校生",
     "zh_tw": "軍校生",
-    "icon": "assets/ranks/level_1_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_1_cadet_rank_icon.svg",
     "xp_next": 250
   },
   {
@@ -23,7 +23,7 @@
     "xp_total": 350,
     "zh_cn": "军校生",
     "zh_tw": "軍校生",
-    "icon": "assets/ranks/level_1_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_1_cadet_rank_icon.svg",
     "xp_next": 500
   },
   {
@@ -32,7 +32,7 @@
     "xp_total": 850,
     "zh_cn": "军校生",
     "zh_tw": "軍校生",
-    "icon": "assets/ranks/level_1_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_1_cadet_rank_icon.svg",
     "xp_next": 750
   },
   {
@@ -41,7 +41,7 @@
     "xp_total": 1600,
     "zh_cn": "太空军校生",
     "zh_tw": "太空軍校生",
-    "icon": "assets/ranks/level_5_space_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_5_space_cadet_rank_icon.svg",
     "xp_next": 1000
   },
   {
@@ -50,7 +50,7 @@
     "xp_total": 2600,
     "zh_cn": "太空军校生",
     "zh_tw": "太空軍校生",
-    "icon": "assets/ranks/level_5_space_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_5_space_cadet_rank_icon.svg",
     "xp_next": 1000
   },
   {
@@ -59,7 +59,7 @@
     "xp_total": 3600,
     "zh_cn": "太空军校生",
     "zh_tw": "太空軍校生",
-    "icon": "assets/ranks/level_5_space_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_5_space_cadet_rank_icon.svg",
     "xp_next": 1000
   },
   {
@@ -68,7 +68,7 @@
     "xp_total": 4600,
     "zh_cn": "太空军校生",
     "zh_tw": "太空軍校生",
-    "icon": "assets/ranks/level_5_space_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_5_space_cadet_rank_icon.svg",
     "xp_next": 1250
   },
   {
@@ -77,7 +77,7 @@
     "xp_total": 5850,
     "zh_cn": "太空军校生",
     "zh_tw": "太空軍校生",
-    "icon": "assets/ranks/level_5_space_cadet_rank_icon.png",
+    "icon": "assets/ranks/level_5_space_cadet_rank_icon.svg",
     "xp_next": 1250
   },
   {
@@ -86,7 +86,7 @@
     "xp_total": 7100,
     "zh_cn": "中士",
     "zh_tw": "中士",
-    "icon": "assets/ranks/level_10_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_10_sergeant_rank_icon.svg",
     "xp_next": 1300
   },
   {
@@ -95,7 +95,7 @@
     "xp_total": 8400,
     "zh_cn": "中士",
     "zh_tw": "中士",
-    "icon": "assets/ranks/level_10_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_10_sergeant_rank_icon.svg",
     "xp_next": 1500
   },
   {
@@ -104,7 +104,7 @@
     "xp_total": 9900,
     "zh_cn": "中士",
     "zh_tw": "中士",
-    "icon": "assets/ranks/level_10_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_10_sergeant_rank_icon.svg",
     "xp_next": 1500
   },
   {
@@ -113,7 +113,7 @@
     "xp_total": 11400,
     "zh_cn": "中士",
     "zh_tw": "中士",
-    "icon": "assets/ranks/level_10_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_10_sergeant_rank_icon.svg",
     "xp_next": 1500
   },
   {
@@ -122,7 +122,7 @@
     "xp_total": 12900,
     "zh_cn": "中士",
     "zh_tw": "中士",
-    "icon": "assets/ranks/level_10_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_10_sergeant_rank_icon.svg",
     "xp_next": 1500
   },
   {
@@ -131,7 +131,7 @@
     "xp_total": 14400,
     "zh_cn": "军士长",
     "zh_tw": "二等士官長",
-    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.svg",
     "xp_next": 1500
   },
   {
@@ -140,7 +140,7 @@
     "xp_total": 15900,
     "zh_cn": "军士长",
     "zh_tw": "二等士官長",
-    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.svg",
     "xp_next": 2000
   },
   {
@@ -149,7 +149,7 @@
     "xp_total": 17900,
     "zh_cn": "军士长",
     "zh_tw": "二等士官長",
-    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.svg",
     "xp_next": 2000
   },
   {
@@ -158,7 +158,7 @@
     "xp_total": 19900,
     "zh_cn": "军士长",
     "zh_tw": "二等士官長",
-    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.svg",
     "xp_next": 2000
   },
   {
@@ -167,7 +167,7 @@
     "xp_total": 21900,
     "zh_cn": "军士长",
     "zh_tw": "二等士官長",
-    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.png",
+    "icon": "assets/ranks/level_15_master_sergeant_rank_icon.svg",
     "xp_next": 2000
   },
   {
@@ -176,7 +176,7 @@
     "xp_total": 23900,
     "zh_cn": "军督",
     "zh_tw": "士官長",
-    "icon": "assets/ranks/level_20_chief_rank_icon.png",
+    "icon": "assets/ranks/level_20_chief_rank_icon.svg",
     "xp_next": 2000
   },
   {
@@ -185,7 +185,7 @@
     "xp_total": 25900,
     "zh_cn": "军督",
     "zh_tw": "士官長",
-    "icon": "assets/ranks/level_20_chief_rank_icon.png",
+    "icon": "assets/ranks/level_20_chief_rank_icon.svg",
     "xp_next": 2500
   },
   {
@@ -194,7 +194,7 @@
     "xp_total": 28400,
     "zh_cn": "军督",
     "zh_tw": "士官長",
-    "icon": "assets/ranks/level_20_chief_rank_icon.png",
+    "icon": "assets/ranks/level_20_chief_rank_icon.svg",
     "xp_next": 2500
   },
   {
@@ -203,7 +203,7 @@
     "xp_total": 30900,
     "zh_cn": "军督",
     "zh_tw": "士官長",
-    "icon": "assets/ranks/level_20_chief_rank_icon.png",
+    "icon": "assets/ranks/level_20_chief_rank_icon.svg",
     "xp_next": 2500
   },
   {
@@ -212,7 +212,7 @@
     "xp_total": 33400,
     "zh_cn": "军督",
     "zh_tw": "士官長",
-    "icon": "assets/ranks/level_20_chief_rank_icon.png",
+    "icon": "assets/ranks/level_20_chief_rank_icon.svg",
     "xp_next": 2500
   },
   {
@@ -221,7 +221,7 @@
     "xp_total": 35900,
     "zh_cn": "太空军督",
     "zh_tw": "太空士官長",
-    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.png",
+    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.svg",
     "xp_next": 2500
   },
   {
@@ -230,7 +230,7 @@
     "xp_total": 38400,
     "zh_cn": "太空军督",
     "zh_tw": "太空士官長",
-    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.png",
+    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.svg",
     "xp_next": 3000
   },
   {
@@ -239,7 +239,7 @@
     "xp_total": 41400,
     "zh_cn": "太空军督",
     "zh_tw": "太空士官長",
-    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.png",
+    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.svg",
     "xp_next": 3000
   },
   {
@@ -248,7 +248,7 @@
     "xp_total": 44400,
     "zh_cn": "太空军督",
     "zh_tw": "太空士官長",
-    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.png",
+    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.svg",
     "xp_next": 3000
   },
   {
@@ -257,7 +257,7 @@
     "xp_total": 47400,
     "zh_cn": "太空军督",
     "zh_tw": "太空士官長",
-    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.png",
+    "icon": "assets/ranks/level_25_space_chief_prime_rank_icon.svg",
     "xp_next": 3000
   },
   {
@@ -266,7 +266,7 @@
     "xp_total": 50400,
     "zh_cn": "死神少校",
     "zh_tw": "奪命少校",
-    "icon": "assets/ranks/level_30_death_captain_rank_icon.png",
+    "icon": "assets/ranks/level_30_death_captain_rank_icon.svg",
     "xp_next": 3000
   },
   {
@@ -275,7 +275,7 @@
     "xp_total": 53400,
     "zh_cn": "死神少校",
     "zh_tw": "奪命少校",
-    "icon": "assets/ranks/level_30_death_captain_rank_icon.png",
+    "icon": "assets/ranks/level_30_death_captain_rank_icon.svg",
     "xp_next": 3500
   },
   {
@@ -284,7 +284,7 @@
     "xp_total": 56900,
     "zh_cn": "死神少校",
     "zh_tw": "奪命少校",
-    "icon": "assets/ranks/level_30_death_captain_rank_icon.png",
+    "icon": "assets/ranks/level_30_death_captain_rank_icon.svg",
     "xp_next": 3500
   },
   {
@@ -293,7 +293,7 @@
     "xp_total": 60400,
     "zh_cn": "死神少校",
     "zh_tw": "奪命少校",
-    "icon": "assets/ranks/level_30_death_captain_rank_icon.png",
+    "icon": "assets/ranks/level_30_death_captain_rank_icon.svg",
     "xp_next": 3500
   },
   {
@@ -302,7 +302,7 @@
     "xp_total": 63900,
     "zh_cn": "死神少校",
     "zh_tw": "奪命少校",
-    "icon": "assets/ranks/level_30_death_captain_rank_icon.png",
+    "icon": "assets/ranks/level_30_death_captain_rank_icon.svg",
     "xp_next": 3500
   },
   {
@@ -311,7 +311,7 @@
     "xp_total": 67400,
     "zh_cn": "元帅",
     "zh_tw": "元帥",
-    "icon": "assets/ranks/level_35_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_35_marshal_rank_icon.svg",
     "xp_next": 3500
   },
   {
@@ -320,7 +320,7 @@
     "xp_total": 70900,
     "zh_cn": "元帅",
     "zh_tw": "元帥",
-    "icon": "assets/ranks/level_35_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_35_marshal_rank_icon.svg",
     "xp_next": 4000
   },
   {
@@ -329,7 +329,7 @@
     "xp_total": 74900,
     "zh_cn": "元帅",
     "zh_tw": "元帥",
-    "icon": "assets/ranks/level_35_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_35_marshal_rank_icon.svg",
     "xp_next": 4000
   },
   {
@@ -338,7 +338,7 @@
     "xp_total": 78900,
     "zh_cn": "元帅",
     "zh_tw": "元帥",
-    "icon": "assets/ranks/level_35_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_35_marshal_rank_icon.svg",
     "xp_next": 4000
   },
   {
@@ -347,7 +347,7 @@
     "xp_total": 82900,
     "zh_cn": "元帅",
     "zh_tw": "元帥",
-    "icon": "assets/ranks/level_35_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_35_marshal_rank_icon.svg",
     "xp_next": 4000
   },
   {
@@ -356,7 +356,7 @@
     "xp_total": 86900,
     "zh_cn": "星级元帅",
     "zh_tw": "星級元帥",
-    "icon": "assets/ranks/level_40_star_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_40_star_marshal_rank_icon.svg",
     "xp_next": 4000
   },
   {
@@ -365,7 +365,7 @@
     "xp_total": 90900,
     "zh_cn": "星级元帅",
     "zh_tw": "星級元帥",
-    "icon": "assets/ranks/level_40_star_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_40_star_marshal_rank_icon.svg",
     "xp_next": 4500
   },
   {
@@ -374,7 +374,7 @@
     "xp_total": 95400,
     "zh_cn": "星级元帅",
     "zh_tw": "星級元帥",
-    "icon": "assets/ranks/level_40_star_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_40_star_marshal_rank_icon.svg",
     "xp_next": 4500
   },
   {
@@ -383,7 +383,7 @@
     "xp_total": 99900,
     "zh_cn": "星级元帅",
     "zh_tw": "星級元帥",
-    "icon": "assets/ranks/level_40_star_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_40_star_marshal_rank_icon.svg",
     "xp_next": 4500
   },
   {
@@ -392,7 +392,7 @@
     "xp_total": 104400,
     "zh_cn": "星级元帅",
     "zh_tw": "星級元帥",
-    "icon": "assets/ranks/level_40_star_marshal_rank_icon.png",
+    "icon": "assets/ranks/level_40_star_marshal_rank_icon.svg",
     "xp_next": 4500
   },
   {
@@ -401,7 +401,7 @@
     "xp_total": 108900,
     "zh_cn": "上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_45_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_45_admiral_rank_icon.svg",
     "xp_next": 4500
   },
   {
@@ -410,7 +410,7 @@
     "xp_total": 113400,
     "zh_cn": "上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_45_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_45_admiral_rank_icon.svg",
     "xp_next": 5000
   },
   {
@@ -419,7 +419,7 @@
     "xp_total": 118400,
     "zh_cn": "上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_45_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_45_admiral_rank_icon.svg",
     "xp_next": 5000
   },
   {
@@ -428,7 +428,7 @@
     "xp_total": 123400,
     "zh_cn": "上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_45_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_45_admiral_rank_icon.svg",
     "xp_next": 5000
   },
   {
@@ -437,7 +437,7 @@
     "xp_total": 128400,
     "zh_cn": "上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_45_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_45_admiral_rank_icon.svg",
     "xp_next": 5000
   },
   {
@@ -446,7 +446,7 @@
     "xp_total": 133400,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 5500
   },
   {
@@ -455,7 +455,7 @@
     "xp_total": 138900,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 5500
   },
   {
@@ -464,7 +464,7 @@
     "xp_total": 144400,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 5500
   },
   {
@@ -473,7 +473,7 @@
     "xp_total": 149900,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 5500
   },
   {
@@ -482,7 +482,7 @@
     "xp_total": 155400,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 5600
   },
   {
@@ -491,7 +491,7 @@
     "xp_total": 161000,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 6000
   },
   {
@@ -500,7 +500,7 @@
     "xp_total": 167000,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 6000
   },
   {
@@ -509,7 +509,7 @@
     "xp_total": 173000,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 6000
   },
   {
@@ -518,7 +518,7 @@
     "xp_total": 179000,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 6000
   },
   {
@@ -527,7 +527,7 @@
     "xp_total": 185000,
     "zh_cn": "骷髅上将",
     "zh_tw": "髑髏上將",
-    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_50_skull_admiral_rank_icon.svg",
     "xp_next": 6000
   },
   {
@@ -536,7 +536,7 @@
     "xp_total": 191000,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 6500
   },
   {
@@ -545,7 +545,7 @@
     "xp_total": 197500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 6500
   },
   {
@@ -554,7 +554,7 @@
     "xp_total": 204000,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 6500
   },
   {
@@ -563,7 +563,7 @@
     "xp_total": 210500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 6500
   },
   {
@@ -572,7 +572,7 @@
     "xp_total": 217000,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 6500
   },
   {
@@ -581,7 +581,7 @@
     "xp_total": 223500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 7000
   },
   {
@@ -590,7 +590,7 @@
     "xp_total": 230500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 7000
   },
   {
@@ -599,7 +599,7 @@
     "xp_total": 237500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 7000
   },
   {
@@ -608,7 +608,7 @@
     "xp_total": 244500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 7000
   },
   {
@@ -617,7 +617,7 @@
     "xp_total": 251500,
     "zh_cn": "舰队上将",
     "zh_tw": "艦隊司令",
-    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_60_fleet_admiral_rank_icon.svg",
     "xp_next": 7000
   },
   {
@@ -626,7 +626,7 @@
     "xp_total": 258500,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 7500
   },
   {
@@ -635,7 +635,7 @@
     "xp_total": 266000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 7500
   },
   {
@@ -644,7 +644,7 @@
     "xp_total": 273500,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 7500
   },
   {
@@ -653,7 +653,7 @@
     "xp_total": 281000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 7500
   },
   {
@@ -662,7 +662,7 @@
     "xp_total": 288500,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 7500
   },
   {
@@ -671,7 +671,7 @@
     "xp_total": 296000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 8000
   },
   {
@@ -680,7 +680,7 @@
     "xp_total": 304000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 8000
   },
   {
@@ -689,7 +689,7 @@
     "xp_total": 312000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 8000
   },
   {
@@ -698,7 +698,7 @@
     "xp_total": 320000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 8000
   },
   {
@@ -707,7 +707,7 @@
     "xp_total": 328000,
     "zh_cn": "承敬上将",
     "zh_tw": "崇高司令",
-    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.png",
+    "icon": "assets/ranks/level_70_admirable_admiral_rank_icon.svg",
     "xp_next": 8000
   },
   {
@@ -716,7 +716,7 @@
     "xp_total": 336000,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 8500
   },
   {
@@ -725,7 +725,7 @@
     "xp_total": 344500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 8500
   },
   {
@@ -734,7 +734,7 @@
     "xp_total": 353000,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 8500
   },
   {
@@ -743,7 +743,7 @@
     "xp_total": 361500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 8500
   },
   {
@@ -752,7 +752,7 @@
     "xp_total": 370000,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 8500
   },
   {
@@ -761,7 +761,7 @@
     "xp_total": 378500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 9000
   },
   {
@@ -770,7 +770,7 @@
     "xp_total": 387500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 9000
   },
   {
@@ -779,7 +779,7 @@
     "xp_total": 396500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 9000
   },
   {
@@ -788,7 +788,7 @@
     "xp_total": 405500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 9000
   },
   {
@@ -797,7 +797,7 @@
     "xp_total": 414500,
     "zh_cn": "上尉",
     "zh_tw": "指揮官",
-    "icon": "assets/ranks/level_80_commander_rank_icon.png",
+    "icon": "assets/ranks/level_80_commander_rank_icon.svg",
     "xp_next": 9000
   },
   {
@@ -806,7 +806,7 @@
     "xp_total": 423500,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 9500
   },
   {
@@ -815,7 +815,7 @@
     "xp_total": 433000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 9500
   },
   {
@@ -824,7 +824,7 @@
     "xp_total": 442500,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 9500
   },
   {
@@ -833,7 +833,7 @@
     "xp_total": 452000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 9500
   },
   {
@@ -842,7 +842,7 @@
     "xp_total": 461500,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 9500
   },
   {
@@ -851,7 +851,7 @@
     "xp_total": 471000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 10000
   },
   {
@@ -860,7 +860,7 @@
     "xp_total": 481000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 10000
   },
   {
@@ -869,7 +869,7 @@
     "xp_total": 491000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 10000
   },
   {
@@ -878,7 +878,7 @@
     "xp_total": 501000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 10000
   },
   {
@@ -887,7 +887,7 @@
     "xp_total": 511000,
     "zh_cn": "星系指挥官",
     "zh_tw": "銀河指揮官",
-    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.png",
+    "icon": "assets/ranks/level_90_galactic_commander_rank_icon.svg",
     "xp_next": 10500
   },
   {
@@ -896,7 +896,7 @@
     "xp_total": 521500,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 10500
   },
   {
@@ -905,7 +905,7 @@
     "xp_total": 532000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 10500
   },
   {
@@ -914,7 +914,7 @@
     "xp_total": 542500,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 10500
   },
   {
@@ -923,7 +923,7 @@
     "xp_total": 553000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11000
   },
   {
@@ -932,7 +932,7 @@
     "xp_total": 564000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11000
   },
   {
@@ -941,7 +941,7 @@
     "xp_total": 575000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11000
   },
   {
@@ -950,7 +950,7 @@
     "xp_total": 586000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11000
   },
   {
@@ -959,7 +959,7 @@
     "xp_total": 597000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11000
   },
   {
@@ -968,7 +968,7 @@
     "xp_total": 608000,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11500
   },
   {
@@ -977,7 +977,7 @@
     "xp_total": 619500,
     "zh_cn": "地狱上尉",
     "zh_tw": "地獄指揮官",
-    "icon": "assets/ranks/level_100_hell_commander_rank_icon.png",
+    "icon": "assets/ranks/level_100_hell_commander_rank_icon.svg",
     "xp_next": 11500
   },
   {
@@ -986,7 +986,7 @@
     "xp_total": 631000,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 11500
   },
   {
@@ -995,7 +995,7 @@
     "xp_total": 642500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 11500
   },
   {
@@ -1004,7 +1004,7 @@
     "xp_total": 654000,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 11500
   },
   {
@@ -1013,7 +1013,7 @@
     "xp_total": 665500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12000
   },
   {
@@ -1022,7 +1022,7 @@
     "xp_total": 677500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12000
   },
   {
@@ -1031,7 +1031,7 @@
     "xp_total": 689500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12000
   },
   {
@@ -1040,7 +1040,7 @@
     "xp_total": 701500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12000
   },
   {
@@ -1049,7 +1049,7 @@
     "xp_total": 713500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12000
   },
   {
@@ -1058,7 +1058,7 @@
     "xp_total": 725500,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12500
   },
   {
@@ -1067,7 +1067,7 @@
     "xp_total": 738000,
     "zh_cn": "其他",
     "zh_tw": "一般",
-    "icon": "assets/ranks/level_110_general_rank_icon.png",
+    "icon": "assets/ranks/level_110_general_rank_icon.svg",
     "xp_next": 12500
   },
   {
@@ -1076,7 +1076,7 @@
     "xp_total": 750500,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 12500
   },
   {
@@ -1085,7 +1085,7 @@
     "xp_total": 763000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 12500
   },
   {
@@ -1094,7 +1094,7 @@
     "xp_total": 775500,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 12500
   },
   {
@@ -1103,7 +1103,7 @@
     "xp_total": 788000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13000
   },
   {
@@ -1112,7 +1112,7 @@
     "xp_total": 801000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13000
   },
   {
@@ -1121,7 +1121,7 @@
     "xp_total": 814000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13000
   },
   {
@@ -1130,7 +1130,7 @@
     "xp_total": 827000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13000
   },
   {
@@ -1139,7 +1139,7 @@
     "xp_total": 840000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13000
   },
   {
@@ -1148,7 +1148,7 @@
     "xp_total": 853000,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13500
   },
   {
@@ -1157,7 +1157,7 @@
     "xp_total": 866500,
     "zh_cn": "五星将军",
     "zh_tw": "五星上將",
-    "icon": "assets/ranks/level_120_5_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_120_5_star_general_rank_icon.svg",
     "xp_next": 13500
   },
   {
@@ -1166,7 +1166,7 @@
     "xp_total": 880000,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 13500
   },
   {
@@ -1175,7 +1175,7 @@
     "xp_total": 893500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 13500
   },
   {
@@ -1184,7 +1184,7 @@
     "xp_total": 907000,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 13500
   },
   {
@@ -1193,7 +1193,7 @@
     "xp_total": 920500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14000
   },
   {
@@ -1202,7 +1202,7 @@
     "xp_total": 934500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14000
   },
   {
@@ -1211,7 +1211,7 @@
     "xp_total": 948500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14000
   },
   {
@@ -1220,7 +1220,7 @@
     "xp_total": 962500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14000
   },
   {
@@ -1229,7 +1229,7 @@
     "xp_total": 976500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14000
   },
   {
@@ -1238,7 +1238,7 @@
     "xp_total": 990500,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14500
   },
   {
@@ -1247,7 +1247,7 @@
     "xp_total": 1005000,
     "zh_cn": "十星将军",
     "zh_tw": "十星上將",
-    "icon": "assets/ranks/level_130_10_star_general_rank_icon.png",
+    "icon": "assets/ranks/level_130_10_star_general_rank_icon.svg",
     "xp_next": 14500
   },
   {
@@ -1256,7 +1256,7 @@
     "xp_total": 1019500,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 14500
   },
   {
@@ -1265,7 +1265,7 @@
     "xp_total": 1034000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 14500
   },
   {
@@ -1274,7 +1274,7 @@
     "xp_total": 1048500,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 14500
   },
   {
@@ -1283,7 +1283,7 @@
     "xp_total": 1063000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1292,7 +1292,7 @@
     "xp_total": 1078000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1301,7 +1301,7 @@
     "xp_total": 1093000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1310,7 +1310,7 @@
     "xp_total": 1108000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1319,7 +1319,7 @@
     "xp_total": 1123000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1328,7 +1328,7 @@
     "xp_total": 1138000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1337,7 +1337,7 @@
     "xp_total": 1153000,
     "zh_cn": "列兵",
     "zh_tw": "列兵",
-    "icon": "assets/ranks/level_140_private_rank_icon.png",
+    "icon": "assets/ranks/level_140_private_rank_icon.svg",
     "xp_next": 15000
   },
   {
@@ -1346,7 +1346,7 @@
     "xp_total": 1168000,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 16000
   },
   {
@@ -1355,7 +1355,7 @@
     "xp_total": 1184000,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 17000
   },
   {
@@ -1364,7 +1364,7 @@
     "xp_total": 1201000,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 17500
   },
   {
@@ -1373,7 +1373,7 @@
     "xp_total": 1218500,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 18000
   },
   {
@@ -1382,7 +1382,7 @@
     "xp_total": 1236500,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 19000
   },
   {
@@ -1391,7 +1391,7 @@
     "xp_total": 1255500,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 19500
   },
   {
@@ -1400,7 +1400,7 @@
     "xp_total": 1275000,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 20500
   },
   {
@@ -1409,7 +1409,7 @@
     "xp_total": 1295500,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 20500
   },
   {
@@ -1418,7 +1418,7 @@
     "xp_total": 1316000,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 21500
   },
   {
@@ -1427,7 +1427,7 @@
     "xp_total": 1337500,
     "zh_cn": "超级列兵",
     "zh_tw": "特等列兵",
-    "icon": "assets/ranks/level_150_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_150_super_private_rank_icon.svg",
     "xp_next": 22500
   },
   {
@@ -1436,7 +1436,7 @@
     "xp_total": 1360000,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 22500
   },
   {
@@ -1445,7 +1445,7 @@
     "xp_total": 1382500,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 24000
   },
   {
@@ -1454,7 +1454,7 @@
     "xp_total": 1406500,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 24000
   },
   {
@@ -1463,7 +1463,7 @@
     "xp_total": 1430500,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 25000
   },
   {
@@ -1472,7 +1472,7 @@
     "xp_total": 1455500,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 25500
   },
   {
@@ -1481,7 +1481,7 @@
     "xp_total": 1481000,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 26000
   },
   {
@@ -1490,7 +1490,7 @@
     "xp_total": 1507000,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 27000
   },
   {
@@ -1499,7 +1499,7 @@
     "xp_total": 1534000,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 27500
   },
   {
@@ -1508,7 +1508,7 @@
     "xp_total": 1561500,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 28500
   },
   {
@@ -1517,7 +1517,7 @@
     "xp_total": 1590000,
     "zh_cn": "五星超级列兵",
     "zh_tw": "五星特等列兵",
-    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_160_5_star_super_private_rank_icon.svg",
     "xp_next": 28500
   },
   {
@@ -1526,7 +1526,7 @@
     "xp_total": 1618500,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 30000
   },
   {
@@ -1535,7 +1535,7 @@
     "xp_total": 1648500,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 30000
   },
   {
@@ -1544,7 +1544,7 @@
     "xp_total": 1678500,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 31000
   },
   {
@@ -1553,7 +1553,7 @@
     "xp_total": 1709500,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 31500
   },
   {
@@ -1562,7 +1562,7 @@
     "xp_total": 1741000,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 32000
   },
   {
@@ -1571,7 +1571,7 @@
     "xp_total": 1773000,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 33000
   },
   {
@@ -1580,7 +1580,7 @@
     "xp_total": 1806000,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 33500
   },
   {
@@ -1589,7 +1589,7 @@
     "xp_total": 1839500,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 34500
   },
   {
@@ -1598,7 +1598,7 @@
     "xp_total": 1874000,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 35000
   },
   {
@@ -1607,7 +1607,7 @@
     "xp_total": 1909000,
     "zh_cn": "十星超级列兵",
     "zh_tw": "十星特等列兵",
-    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.png",
+    "icon": "assets/ranks/level_170_10_star_super_private_rank_icon.svg",
     "xp_next": 35500
   },
   {
@@ -1616,7 +1616,7 @@
     "xp_total": 1944500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 36500
   },
   {
@@ -1625,7 +1625,7 @@
     "xp_total": 1981000,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 36500
   },
   {
@@ -1634,7 +1634,7 @@
     "xp_total": 2017500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 38000
   },
   {
@@ -1643,7 +1643,7 @@
     "xp_total": 2055500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 38000
   },
   {
@@ -1652,7 +1652,7 @@
     "xp_total": 2093500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 39000
   },
   {
@@ -1661,7 +1661,7 @@
     "xp_total": 2132500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 39500
   },
   {
@@ -1670,7 +1670,7 @@
     "xp_total": 2172000,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 40500
   },
   {
@@ -1679,7 +1679,7 @@
     "xp_total": 2212500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 41000
   },
   {
@@ -1688,7 +1688,7 @@
     "xp_total": 2253500,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 41500
   },
   {
@@ -1697,7 +1697,7 @@
     "xp_total": 2295000,
     "zh_cn": "游骑兵",
     "zh_tw": "遊騎兵",
-    "icon": "assets/ranks/level_180_ranger_rank_icon.png",
+    "icon": "assets/ranks/level_180_ranger_rank_icon.svg",
     "xp_next": 42500
   },
   {
@@ -1706,7 +1706,7 @@
     "xp_total": 2337500,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 43000
   },
   {
@@ -1715,7 +1715,7 @@
     "xp_total": 2380500,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 43500
   },
   {
@@ -1724,7 +1724,7 @@
     "xp_total": 2424000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 44500
   },
   {
@@ -1733,7 +1733,7 @@
     "xp_total": 2468500,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 44500
   },
   {
@@ -1742,7 +1742,7 @@
     "xp_total": 2513000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 46000
   },
   {
@@ -1751,7 +1751,7 @@
     "xp_total": 2559000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 46000
   },
   {
@@ -1760,7 +1760,7 @@
     "xp_total": 2605000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 47000
   },
   {
@@ -1769,7 +1769,7 @@
     "xp_total": 2652000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 48000
   },
   {
@@ -1778,7 +1778,7 @@
     "xp_total": 2700000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 48000
   },
   {
@@ -1787,7 +1787,7 @@
     "xp_total": 2748000,
     "zh_cn": "飞鹰级游骑兵",
     "zh_tw": "飛鷹級遊騎兵",
-    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_190_ranger_eagle_class_rank_icon.svg",
     "xp_next": 49000
   },
   {
@@ -1796,7 +1796,7 @@
     "xp_total": 2797000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 50000
   },
   {
@@ -1805,7 +1805,7 @@
     "xp_total": 2847000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 50000
   },
   {
@@ -1814,7 +1814,7 @@
     "xp_total": 2897000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 51000
   },
   {
@@ -1823,7 +1823,7 @@
     "xp_total": 2948000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 52000
   },
   {
@@ -1832,7 +1832,7 @@
     "xp_total": 3000000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 52000
   },
   {
@@ -1841,7 +1841,7 @@
     "xp_total": 3052000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 53000
   },
   {
@@ -1850,7 +1850,7 @@
     "xp_total": 3105000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 54000
   },
   {
@@ -1859,7 +1859,7 @@
     "xp_total": 3159000,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 54500
   },
   {
@@ -1868,7 +1868,7 @@
     "xp_total": 3213500,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 55000
   },
   {
@@ -1877,7 +1877,7 @@
     "xp_total": 3268500,
     "zh_cn": "白头鹰级游骑兵",
     "zh_tw": "白頭鷹級遊騎兵",
-    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.png",
+    "icon": "assets/ranks/level_200_ranger_bald_eagle_class_rank_icon.svg",
     "xp_next": 55500
   },
   {
@@ -1886,7 +1886,7 @@
     "xp_total": 3324000,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 56500
   },
   {
@@ -1895,7 +1895,7 @@
     "xp_total": 3380500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 57000
   },
   {
@@ -1904,7 +1904,7 @@
     "xp_total": 3437500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 57500
   },
   {
@@ -1913,7 +1913,7 @@
     "xp_total": 3495000,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 58500
   },
   {
@@ -1922,7 +1922,7 @@
     "xp_total": 3553500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 59000
   },
   {
@@ -1931,7 +1931,7 @@
     "xp_total": 3612500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 59500
   },
   {
@@ -1940,7 +1940,7 @@
     "xp_total": 3672000,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 60500
   },
   {
@@ -1949,7 +1949,7 @@
     "xp_total": 3732500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 61000
   },
   {
@@ -1958,7 +1958,7 @@
     "xp_total": 3793500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 62000
   },
   {
@@ -1967,7 +1967,7 @@
     "xp_total": 3855500,
     "zh_cn": "潜兵长",
     "zh_tw": "俯衝大師",
-    "icon": "assets/ranks/level_210_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_210_divemaster_rank_icon.svg",
     "xp_next": 62500
   },
   {
@@ -1976,7 +1976,7 @@
     "xp_total": 3918000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 63000
   },
   {
@@ -1985,7 +1985,7 @@
     "xp_total": 3981000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 63500
   },
   {
@@ -1994,7 +1994,7 @@
     "xp_total": 4044500,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 64500
   },
   {
@@ -2003,7 +2003,7 @@
     "xp_total": 4109000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 65000
   },
   {
@@ -2012,7 +2012,7 @@
     "xp_total": 4174000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 66000
   },
   {
@@ -2021,7 +2021,7 @@
     "xp_total": 4240000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 66000
   },
   {
@@ -2030,7 +2030,7 @@
     "xp_total": 4306000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 67500
   },
   {
@@ -2039,7 +2039,7 @@
     "xp_total": 4373500,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 67500
   },
   {
@@ -2048,7 +2048,7 @@
     "xp_total": 4441000,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 68500
   },
   {
@@ -2057,7 +2057,7 @@
     "xp_total": 4509500,
     "zh_cn": "一等潜兵长",
     "zh_tw": "首席俯衝大師",
-    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_220_first_divemaster_rank_icon.svg",
     "xp_next": 69000
   },
   {
@@ -2066,7 +2066,7 @@
     "xp_total": 4578500,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 70000
   },
   {
@@ -2075,7 +2075,7 @@
     "xp_total": 4648500,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 70500
   },
   {
@@ -2084,7 +2084,7 @@
     "xp_total": 4719000,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 71000
   },
   {
@@ -2093,7 +2093,7 @@
     "xp_total": 4790000,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 71500
   },
   {
@@ -2102,7 +2102,7 @@
     "xp_total": 4861500,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 72500
   },
   {
@@ -2111,7 +2111,7 @@
     "xp_total": 4934000,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 73000
   },
   {
@@ -2120,7 +2120,7 @@
     "xp_total": 5007000,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 74000
   },
   {
@@ -2129,7 +2129,7 @@
     "xp_total": 5081000,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 74500
   },
   {
@@ -2138,7 +2138,7 @@
     "xp_total": 5155500,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 75000
   },
   {
@@ -2147,7 +2147,7 @@
     "xp_total": 5230500,
     "zh_cn": "潜兵长少校",
     "zh_tw": "俯衝大師少校",
-    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_230_divemaster_major_rank_icon.svg",
     "xp_next": 76000
   },
   {
@@ -2156,7 +2156,7 @@
     "xp_total": 5306500,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 76500
   },
   {
@@ -2165,7 +2165,7 @@
     "xp_total": 5383000,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 77000
   },
   {
@@ -2174,7 +2174,7 @@
     "xp_total": 5460000,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 78000
   },
   {
@@ -2183,7 +2183,7 @@
     "xp_total": 5538000,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 78500
   },
   {
@@ -2192,7 +2192,7 @@
     "xp_total": 5616500,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 79000
   },
   {
@@ -2201,7 +2201,7 @@
     "xp_total": 5695500,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 79500
   },
   {
@@ -2210,7 +2210,7 @@
     "xp_total": 5775000,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 80500
   },
   {
@@ -2219,7 +2219,7 @@
     "xp_total": 5855500,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 81500
   },
   {
@@ -2228,7 +2228,7 @@
     "xp_total": 5937000,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 81500
   },
   {
@@ -2237,7 +2237,7 @@
     "xp_total": 6018500,
     "zh_cn": "潜兵长少校指挥官",
     "zh_tw": "俯衝大師指揮官",
-    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.png",
+    "icon": "assets/ranks/level_240_command_divemaster_major_rank_icon.svg",
     "xp_next": 82500
   },
   {
@@ -2246,7 +2246,7 @@
     "xp_total": 6101000,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 83500
   },
   {
@@ -2255,7 +2255,7 @@
     "xp_total": 6184500,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 83500
   },
   {
@@ -2264,7 +2264,7 @@
     "xp_total": 6268000,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 84500
   },
   {
@@ -2273,7 +2273,7 @@
     "xp_total": 6352500,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 85500
   },
   {
@@ -2282,7 +2282,7 @@
     "xp_total": 6438000,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 85500
   },
   {
@@ -2291,7 +2291,7 @@
     "xp_total": 6523500,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 86500
   },
   {
@@ -2300,7 +2300,7 @@
     "xp_total": 6610000,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 87500
   },
   {
@@ -2309,7 +2309,7 @@
     "xp_total": 6697500,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 87500
   },
   {
@@ -2318,7 +2318,7 @@
     "xp_total": 6785000,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 89000
   },
   {
@@ -2327,7 +2327,7 @@
     "xp_total": 6874000,
     "zh_cn": "大师潜兵长",
     "zh_tw": "高手俯衝大師",
-    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.png",
+    "icon": "assets/ranks/level_250_master_divemaster_rank_icon.svg",
     "xp_next": 89000
   },
   {
@@ -2336,7 +2336,7 @@
     "xp_total": 6963000,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 90000
   },
   {
@@ -2345,7 +2345,7 @@
     "xp_total": 7053000,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 90500
   },
   {
@@ -2354,7 +2354,7 @@
     "xp_total": 7143500,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 91000
   },
   {
@@ -2363,7 +2363,7 @@
     "xp_total": 7234500,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 92000
   },
   {
@@ -2372,7 +2372,7 @@
     "xp_total": 7326500,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 92500
   },
   {
@@ -2381,7 +2381,7 @@
     "xp_total": 7419000,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 93000
   },
   {
@@ -2390,7 +2390,7 @@
     "xp_total": 7512000,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 94000
   },
   {
@@ -2399,7 +2399,7 @@
     "xp_total": 7606000,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 94500
   },
   {
@@ -2408,7 +2408,7 @@
     "xp_total": 7700500,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 95500
   },
   {
@@ -2417,7 +2417,7 @@
     "xp_total": 7796000,
     "zh_cn": "终极大师潜兵长少校",
     "zh_tw": "歐米茄高手俯衝大師少校",
-    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.png",
+    "icon": "assets/ranks/level_260_master_divemaster_major_omega_rank_icon.svg",
     "xp_next": 95500
   },
   {
@@ -2426,7 +2426,7 @@
     "xp_total": 7891500,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 97000
   },
   {
@@ -2435,7 +2435,7 @@
     "xp_total": 7988500,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 97000
   },
   {
@@ -2444,7 +2444,7 @@
     "xp_total": 8085500,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 98000
   },
   {
@@ -2453,7 +2453,7 @@
     "xp_total": 8183500,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 98500
   },
   {
@@ -2462,7 +2462,7 @@
     "xp_total": 8282000,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 99000
   },
   {
@@ -2471,7 +2471,7 @@
     "xp_total": 8381000,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 100000
   },
   {
@@ -2480,7 +2480,7 @@
     "xp_total": 8481000,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 100500
   },
   {
@@ -2489,7 +2489,7 @@
     "xp_total": 8581500,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 101500
   },
   {
@@ -2498,7 +2498,7 @@
     "xp_total": 8683000,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 102000
   },
   {
@@ -2507,7 +2507,7 @@
     "xp_total": 8785000,
     "zh_cn": "最高等级",
     "zh_tw": "最高階級",
-    "icon": "assets/ranks/level_270_max_rank_rank_icon.png",
+    "icon": "assets/ranks/level_270_max_rank_rank_icon.svg",
     "xp_next": 102500
   },
   {
@@ -2516,7 +2516,7 @@
     "xp_total": 8887500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 103000
   },
   {
@@ -2525,7 +2525,7 @@
     "xp_total": 8990500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 104000
   },
   {
@@ -2534,7 +2534,7 @@
     "xp_total": 9094500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 105000
   },
   {
@@ -2543,7 +2543,7 @@
     "xp_total": 9199500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 105000
   },
   {
@@ -2552,7 +2552,7 @@
     "xp_total": 9304500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 106000
   },
   {
@@ -2561,7 +2561,7 @@
     "xp_total": 9410500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 106500
   },
   {
@@ -2570,7 +2570,7 @@
     "xp_total": 9517000,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 107500
   },
   {
@@ -2579,7 +2579,7 @@
     "xp_total": 9624500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 108000
   },
   {
@@ -2588,7 +2588,7 @@
     "xp_total": 9732500,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 108500
   },
   {
@@ -2597,7 +2597,7 @@
     "xp_total": 9841000,
     "zh_cn": "无限最高等级",
     "zh_tw": "最高階級無限",
-    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.png",
+    "icon": "assets/ranks/level_280_max_rank_infinity_rank_icon.svg",
     "xp_next": 109000
   },
   {
@@ -2606,7 +2606,7 @@
     "xp_total": 9950000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 110000
   },
   {
@@ -2615,7 +2615,7 @@
     "xp_total": 10060000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 111000
   },
   {
@@ -2624,7 +2624,7 @@
     "xp_total": 10171000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 111000
   },
   {
@@ -2633,7 +2633,7 @@
     "xp_total": 10282000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 112000
   },
   {
@@ -2642,7 +2642,7 @@
     "xp_total": 10394000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 112500
   },
   {
@@ -2651,7 +2651,7 @@
     "xp_total": 10506500,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 113500
   },
   {
@@ -2660,7 +2660,7 @@
     "xp_total": 10620000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 114000
   },
   {
@@ -2669,7 +2669,7 @@
     "xp_total": 10734000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 114500
   },
   {
@@ -2678,7 +2678,7 @@
     "xp_total": 10848500,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 115500
   },
   {
@@ -2687,7 +2687,7 @@
     "xp_total": 10964000,
     "zh_cn": "无限最高等级+1",
     "zh_tw": "最高階級無限+1",
-    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.png",
+    "icon": "assets/ranks/level_290_max_rank_infinity_1_rank_icon.svg",
     "xp_next": 116000
   },
   {
@@ -2696,7 +2696,7 @@
     "xp_total": 11080000,
     "zh_cn": "300级",
     "zh_tw": "300級",
-    "icon": "assets/ranks/level_300_rank_300_rank_icon.png",
+    "icon": "assets/ranks/level_300_rank_300_rank_icon.svg",
     "xp_next": 0
   }
 ]

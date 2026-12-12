@@ -1,5 +1,6 @@
 import ranksRaw from '../data/ranks.json';
 import catalogRaw from '../data/catalog.json';
+import enemiesRaw from '../data/enemies.json';
 import type {
   AggregatedEnemy,
   AggregatedWeapon,
@@ -61,6 +62,45 @@ for (const item of CATALOG.weapons) {
   }
 }
 
+interface EnemyEntry {
+  pat: string;
+  en: string;
+  zh_cn: string;
+  zh_tw: string;
+}
+
+const ENEMIES: EnemyEntry[] = enemiesRaw as EnemyEntry[];
+
+export function localizeEnemyName(rawName: string, lang: Lang): string {
+  const n = normName(rawName);
+  if (!n) return rawName;
+
+  for (const e of ENEMIES) {
+    if (
+      normName(e.pat) === n ||
+      normName(e.en) === n ||
+      normName(e.zh_cn) === n ||
+      normName(e.zh_tw) === n
+    ) {
+      return lang === 'zh_cn' ? e.zh_cn : lang === 'zh_tw' ? e.zh_tw : e.en;
+    }
+  }
+
+  let best: EnemyEntry | null = null;
+  let bestLen = 0;
+  for (const e of ENEMIES) {
+    const p = normName(e.pat);
+    if (p && (n.includes(p) || p.includes(n)) && p.length > bestLen) {
+      bestLen = p.length;
+      best = e;
+    }
+  }
+  if (best) {
+    return lang === 'zh_cn' ? best.zh_cn : lang === 'zh_tw' ? best.zh_tw : best.en;
+  }
+  return rawName;
+}
+
 export function matchCatalogWeapon(rawKey: string, lang: Lang): { displayName: string; image: string; isVehicle: boolean } {
   const n = normName(rawKey);
   let best: { item: CatalogItem; isVehicle: boolean } | null = null;
@@ -99,7 +139,7 @@ export function matchCatalogWeapon(rawKey: string, lang: Lang): { displayName: s
   const isVeh = VEHICLE_KEYWORDS.some((kw) => n.includes(kw));
   return {
     displayName: rawKey,
-    image: isVeh ? 'assets/vehicles/exo_45_patriot_exosuit.png' : 'assets/weapons/ar_23_liberator.png',
+    image: isVeh ? 'assets/vehicles/exo_45_patriot_exosuit.svg' : 'assets/weapons/ar_23_liberator.png',
     isVehicle: isVeh,
   };
 }
@@ -171,7 +211,8 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
     }
 
     for (const [eKey, eKills] of Object.entries(r.enemies || {})) {
-      enemyMap.set(eKey, (enemyMap.get(eKey) || 0) + (eKills || 0));
+      const locEnemy = localizeEnemyName(eKey, profile.lang);
+      enemyMap.set(locEnemy, (enemyMap.get(locEnemy) || 0) + (eKills || 0));
     }
 
     for (const [rid, count] of Object.entries(r.ribbons || {})) {

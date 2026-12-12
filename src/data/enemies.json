@@ -1,0 +1,650 @@
+[
+  {
+    "pat": "jet brigade hulk scorcher",
+    "en": "JET BRIGADE HULK SCORCHER",
+    "zh_cn": "喷气旅巨型纵火者",
+    "zh_tw": "噴氣旅巨型縱火者"
+  },
+  {
+    "pat": "conflagration devastator",
+    "en": "CONFLAGRATION DEVASTATOR",
+    "zh_cn": "烈火蹂躏者",
+    "zh_tw": "烈火破壞者"
+  },
+  {
+    "pat": "incendiary mg devastator",
+    "en": "INCENDIARY MG DEVASTATOR",
+    "zh_cn": "燃烧机枪蹂躏者",
+    "zh_tw": "燃燒機槍破壞者"
+  },
+  {
+    "pat": "incendiary rocket raider",
+    "en": "INCENDIARY ROCKET RAIDER",
+    "zh_cn": "燃烧火箭掠夺者",
+    "zh_tw": "燃燒火箭掠奪者"
+  },
+  {
+    "pat": "jet brigade hulk bruiser",
+    "en": "JET BRIGADE HULK BRUISER",
+    "zh_cn": "喷气旅巨型碾压者",
+    "zh_tw": "噴氣旅巨型殲滅者"
+  },
+  {
+    "pat": "reinforced scout strider",
+    "en": "REINFORCED SCOUT STRIDER",
+    "zh_cn": "强化侦察纵步者",
+    "zh_tw": "強化偵察闊步者"
+  },
+  {
+    "pat": "jet brigade devastator",
+    "en": "JET BRIGADE DEVASTATOR",
+    "zh_cn": "喷气旅蹂躏者",
+    "zh_tw": "噴氣旅破壞者"
+  },
+  {
+    "pat": "spore burst bile titan",
+    "en": "SPORE BURST BILE TITAN",
+    "zh_cn": "孢爆吐酸泰坦",
+    "zh_tw": "孢爆闊步蟲"
+  },
+  {
+    "pat": "jet brigade commissar",
+    "en": "JET BRIGADE COMMISSAR",
+    "zh_cn": "喷气旅机械统帅",
+    "zh_tw": "噴射隊統帥"
+  },
+  {
+    "pat": "jet brigade mg raider",
+    "en": "JET BRIGADE MG RAIDER",
+    "zh_cn": "喷气旅机枪掠夺者",
+    "zh_tw": "噴氣旅機槍掠奪者"
+  },
+  {
+    "pat": "spore burst scavenger",
+    "en": "SPORE BURST SCAVENGER",
+    "zh_cn": "孢裂食腐虫",
+    "zh_tw": "孢裂清掃蟲"
+  },
+  {
+    "pat": "jet brigade trooper",
+    "en": "JET BRIGADE TROOPER",
+    "zh_cn": "喷气旅装甲兵",
+    "zh_tw": "噴射隊騎兵"
+  },
+  {
+    "pat": "spore burst warrior",
+    "en": "SPORE BURST WARRIOR",
+    "zh_cn": "孢裂武斗虫",
+    "zh_tw": "孢裂武鬥蟲"
+  },
+  {
+    "pat": "spore burst hunter",
+    "en": "SPORE BURST HUNTER",
+    "zh_cn": "孢裂追猎虫",
+    "zh_tw": "孢裂狩獵蟲"
+  },
+  {
+    "pat": "crescent overseer",
+    "en": "CRESCENT OVERSEER",
+    "zh_cn": "新月监视者",
+    "zh_tw": "新月監督者"
+  },
+  {
+    "pat": "elevated overseer",
+    "en": "ELEVATED OVERSEER",
+    "zh_cn": "崇高监视者",
+    "zh_tw": "高級監督者"
+  },
+  {
+    "pat": "noxious scavenger",
+    "en": "NOXIOUS SCAVENGER",
+    "zh_cn": "毒瘴食腐虫",
+    "zh_tw": "劇毒清掃蟲"
+  },
+  {
+    "pat": "rocket devastator",
+    "en": "ROCKET DEVASTATOR",
+    "zh_cn": "火箭蹂躏者",
+    "zh_tw": "火箭炮破壞者"
+  },
+  {
+    "pat": "annihilator tank",
+    "en": "ANNIHILATOR TANK",
+    "zh_cn": "湮灭坦克",
+    "zh_tw": "殲滅者坦克"
+  },
+  {
+    "pat": "charger behemoth",
+    "en": "CHARGER BEHEMOTH",
+    "zh_cn": "巨兽级强袭虫",
+    "zh_tw": "巨型衝鋒蟲"
+  },
+  {
+    "pat": "heavy devastator",
+    "en": "HEAVY DEVASTATOR",
+    "zh_cn": "重型蹂躏者",
+    "zh_tw": "重型破壞者"
+  },
+  {
+    "pat": "hulk obliterator",
+    "en": "HULK OBLITERATOR",
+    "zh_cn": "巨型抹杀者",
+    "zh_tw": "巨型消滅者"
+  },
+  {
+    "pat": "predator stalker",
+    "en": "PREDATOR STALKER",
+    "zh_cn": "掠食追踪虫",
+    "zh_tw": "掠食者跟蹤蟲"
+  },
+  {
+    "pat": "alpha commander",
+    "en": "ALPHA COMMANDER",
+    "zh_cn": "阿尔法指挥官",
+    "zh_tw": "阿爾法蟲族指揮官"
+  },
+  {
+    "pat": "brood commander",
+    "en": "BROOD COMMANDER",
+    "zh_cn": "虫族指挥官",
+    "zh_tw": "蟲族指揮官"
+  },
+  {
+    "pat": "caustic charger",
+    "en": "CAUSTIC CHARGER",
+    "zh_cn": "腐蚀强袭虫",
+    "zh_tw": "腐蝕衝鋒蟲"
+  },
+  {
+    "pat": "caustic spitter",
+    "en": "CAUSTIC SPITTER",
+    "zh_cn": "腐蚀吐沫虫",
+    "zh_tw": "腐蝕噴濺蟲"
+  },
+  {
+    "pat": "caustic warrior",
+    "en": "CAUSTIC WARRIOR",
+    "zh_cn": "腐蚀武斗虫",
+    "zh_tw": "腐蝕武鬥蟲"
+  },
+  {
+    "pat": "factory strider",
+    "en": "FACTORY STRIDER",
+    "zh_cn": "移动工厂",
+    "zh_tw": "移動工廠"
+  },
+  {
+    "pat": "hulk firebomber",
+    "en": "HULK FIREBOMBER",
+    "zh_cn": "巨型烈焰轰炸者",
+    "zh_tw": "巨型火焰炸彈兵"
+  },
+  {
+    "pat": "predator hunter",
+    "en": "PREDATOR HUNTER",
+    "zh_cn": "掠食追猎虫",
+    "zh_tw": "掠食者狩獵蟲"
+  },
+  {
+    "pat": "rupture charger",
+    "en": "RUPTURE CHARGER",
+    "zh_cn": "爆裂强袭虫",
+    "zh_tw": "裂破衝鋒蟲"
+  },
+  {
+    "pat": "rupture warrior",
+    "en": "RUPTURE WARRIOR",
+    "zh_cn": "爆裂武斗虫",
+    "zh_tw": "裂破武鬥蟲"
+  },
+  {
+    "pat": "assault raider",
+    "en": "ASSAULT RAIDER",
+    "zh_cn": "特攻奇袭者",
+    "zh_tw": "特攻襲擊者"
+  },
+  {
+    "pat": "caustic spewer",
+    "en": "CAUSTIC SPEWER",
+    "zh_cn": "腐蚀喷涌虫",
+    "zh_tw": "腐蝕嘔吐蟲"
+  },
+  {
+    "pat": "noxious spewer",
+    "en": "NOXIOUS SPEWER",
+    "zh_cn": "毒瘴喷涌虫",
+    "zh_tw": "劇毒嘔吐蟲"
+  },
+  {
+    "pat": "nursing spewer",
+    "en": "NURSING SPEWER",
+    "zh_cn": "抚育喷涌虫",
+    "zh_tw": "噴射蟲"
+  },
+  {
+    "pat": "rupture spewer",
+    "en": "RUPTURE SPEWER",
+    "zh_cn": "爆裂喷涌虫",
+    "zh_tw": "裂破嘔吐蟲"
+  },
+  {
+    "pat": "vote snatchers",
+    "en": "VOTE SNATCHERS",
+    "zh_cn": "窃票者",
+    "zh_tw": "選票盜賊"
+  },
+  {
+    "pat": "alpha warrior",
+    "en": "ALPHA WARRIOR",
+    "zh_cn": "阿尔法战士虫",
+    "zh_tw": "阿爾法戰士蟲"
+  },
+  {
+    "pat": "barrager tank",
+    "en": "BARRAGER TANK",
+    "zh_cn": "铁幕坦克",
+    "zh_tw": "火箭彈幕坦克"
+  },
+  {
+    "pat": "hulk scorcher",
+    "en": "HULK SCORCHER",
+    "zh_cn": "巨型炙炎者",
+    "zh_tw": "巨型灼焦者"
+  },
+  {
+    "pat": "rocket raider",
+    "en": "ROCKET RAIDER",
+    "zh_cn": "火箭奇袭者",
+    "zh_tw": "火箭襲擊者"
+  },
+  {
+    "pat": "scout strider",
+    "en": "SCOUT STRIDER",
+    "zh_cn": "侦察纵步者",
+    "zh_tw": "偵察闊步者"
+  },
+  {
+    "pat": "shredder tank",
+    "en": "SHREDDER TANK",
+    "zh_cn": "碎裂坦克",
+    "zh_tw": "撕裂者坦克"
+  },
+  {
+    "pat": "hulk bruiser",
+    "en": "HULK BRUISER",
+    "zh_cn": "巨型碾压者",
+    "zh_tw": "巨型殲滅者"
+  },
+  {
+    "pat": "pyro trooper",
+    "en": "PYRO TROOPER",
+    "zh_cn": "炙焰装甲兵",
+    "zh_tw": "焰火騎兵"
+  },
+  {
+    "pat": "bile spewer",
+    "en": "BILE SPEWER",
+    "zh_cn": "吐酸喷吐虫",
+    "zh_tw": "吐酸噴吐蟲"
+  },
+  {
+    "pat": "dragonroach",
+    "en": "DRAGONROACH",
+    "zh_cn": "蟑龙",
+    "zh_tw": "龍蟑"
+  },
+  {
+    "pat": "war strider",
+    "en": "WAR STRIDER",
+    "zh_cn": "战争纵步者",
+    "zh_tw": "戰爭闊步者"
+  },
+  {
+    "pat": "bile titan",
+    "en": "BILE TITAN",
+    "zh_cn": "吐酸泰坦",
+    "zh_tw": "闊步蟲"
+  },
+  {
+    "pat": "devastator",
+    "en": "DEVASTATOR",
+    "zh_cn": "蹂躏者",
+    "zh_tw": "破壞者"
+  },
+  {
+    "pat": "gatekeeper",
+    "en": "GATEKEEPER",
+    "zh_cn": "御门者",
+    "zh_tw": "守門者"
+  },
+  {
+    "pat": "hive guard",
+    "en": "HIVE GUARD",
+    "zh_cn": "虫窝护卫",
+    "zh_tw": "守穴蟲"
+  },
+  {
+    "pat": "vox engine",
+    "en": "VOX ENGINE",
+    "zh_cn": "噪轰引擎",
+    "zh_tw": "噪轟引擎"
+  },
+  {
+    "pat": "berserker",
+    "en": "BERSERKER",
+    "zh_cn": "狂暴者",
+    "zh_tw": "狂暴者"
+  },
+  {
+    "pat": "commissar",
+    "en": "COMMISSAR",
+    "zh_cn": "机械统帅",
+    "zh_tw": "統帥"
+  },
+  {
+    "pat": "harvester",
+    "en": "HARVESTER",
+    "zh_cn": "猎杀器",
+    "zh_tw": "收割機"
+  },
+  {
+    "pat": "hive lord",
+    "en": "HIVE LORD",
+    "zh_cn": "霸王虫",
+    "zh_tw": "霸王蟲"
+  },
+  {
+    "pat": "leviathan",
+    "en": "LEVIATHAN",
+    "zh_cn": "利维坦",
+    "zh_tw": "利維坦"
+  },
+  {
+    "pat": "mg raider",
+    "en": "MG RAIDER",
+    "zh_cn": "机枪奇袭者",
+    "zh_tw": "機槍襲擊者"
+  },
+  {
+    "pat": "scavenger",
+    "en": "SCAVENGER",
+    "zh_cn": "食腐虫",
+    "zh_tw": "清掃蟲"
+  },
+  {
+    "pat": "veracitor",
+    "en": "VERACITOR",
+    "zh_cn": "证真者",
+    "zh_tw": "真實者"
+  },
+  {
+    "pat": "agitator",
+    "en": "AGITATOR",
+    "zh_cn": "惑乱者",
+    "zh_tw": "煽動者"
+  },
+  {
+    "pat": "dropship",
+    "en": "DROPSHIP",
+    "zh_cn": "运输舰",
+    "zh_tw": "空降艇"
+  },
+  {
+    "pat": "fleshmob",
+    "en": "FLESHMOB",
+    "zh_cn": "肉瘤体",
+    "zh_tw": "血肉暴徒"
+  },
+  {
+    "pat": "marauder",
+    "en": "MARAUDER",
+    "zh_cn": "劫掠者",
+    "zh_tw": "掠奪者"
+  },
+  {
+    "pat": "obtruder",
+    "en": "OBTRUDER",
+    "zh_cn": "突入者",
+    "zh_tw": "攪擾者"
+  },
+  {
+    "pat": "overseer",
+    "en": "OVERSEER",
+    "zh_cn": "监视者",
+    "zh_tw": "監督者"
+  },
+  {
+    "pat": "shrieker",
+    "en": "SHRIEKER",
+    "zh_cn": "尖啸虫",
+    "zh_tw": "尖叫蟲"
+  },
+  {
+    "pat": "stingray",
+    "en": "STINGRAY",
+    "zh_cn": "刺魟",
+    "zh_tw": "魟艦"
+  },
+  {
+    "pat": "voteless",
+    "en": "VOTELESS",
+    "zh_cn": "无票者",
+    "zh_tw": "無權者"
+  },
+  {
+    "pat": "brawler",
+    "en": "BRAWLER",
+    "zh_cn": "乱斗者",
+    "zh_tw": "鬥士"
+  },
+  {
+    "pat": "charger",
+    "en": "CHARGER",
+    "zh_cn": "强袭虫",
+    "zh_tw": "衝鋒蟲"
+  },
+  {
+    "pat": "crusher",
+    "en": "CRUSHER",
+    "zh_cn": "粉碎者",
+    "zh_tw": "粉碎者"
+  },
+  {
+    "pat": "gunship",
+    "en": "GUNSHIP",
+    "zh_cn": "炮舰",
+    "zh_tw": "武裝直升機"
+  },
+  {
+    "pat": "impaler",
+    "en": "IMPALER",
+    "zh_cn": "穿刺虫",
+    "zh_tw": "穿刺蟲"
+  },
+  {
+    "pat": "pouncer",
+    "en": "POUNCER",
+    "zh_cn": "猛扑虫",
+    "zh_tw": "食腐蟲"
+  },
+  {
+    "pat": "radical",
+    "en": "RADICAL",
+    "zh_cn": "激进先锋",
+    "zh_tw": "激進份子"
+  },
+  {
+    "pat": "stalker",
+    "en": "STALKER",
+    "zh_cn": "追踪虫",
+    "zh_tw": "跟蹤蟲"
+  },
+  {
+    "pat": "strider",
+    "en": "STRIDER",
+    "zh_cn": "步行者",
+    "zh_tw": "闊步者"
+  },
+  {
+    "pat": "trooper",
+    "en": "TROOPER",
+    "zh_cn": "装甲兵",
+    "zh_tw": "騎兵"
+  },
+  {
+    "pat": "warrior",
+    "en": "WARRIOR",
+    "zh_cn": "武斗虫",
+    "zh_tw": "武鬥蟲"
+  },
+  {
+    "pat": "watcher",
+    "en": "WATCHER",
+    "zh_cn": "守望者",
+    "zh_tw": "看守者"
+  },
+  {
+    "pat": "hunter",
+    "en": "HUNTER",
+    "zh_cn": "追猎虫",
+    "zh_tw": "狩獵蟲"
+  },
+  {
+    "pat": "wretch",
+    "en": "WRETCH",
+    "zh_cn": "悲怜体",
+    "zh_tw": "哀惡者"
+  },
+  {
+    "pat": "gazer",
+    "en": "GAZER",
+    "zh_cn": "凝视者",
+    "zh_tw": "凝視者"
+  },
+  {
+    "pat": "hulk",
+    "en": "HULK",
+    "zh_cn": "巨型者",
+    "zh_tw": "巨型者"
+  },
+  {
+    "pat": "tank",
+    "en": "TANK",
+    "zh_cn": "坦克",
+    "zh_tw": "坦克"
+  },
+  {
+    "pat": "advanced devastator",
+    "en": "ADVANCED DEVASTATOR",
+    "zh_cn": "进阶蹂躏者",
+    "zh_tw": "高階破壞者"
+  },
+  {
+    "pat": "berserker jumppack",
+    "en": "JET BRIGADE BERSERKER",
+    "zh_cn": "喷气旅狂战士",
+    "zh_tw": "噴射隊狂戰士"
+  },
+  {
+    "pat": "conscript jump melee",
+    "en": "JET BRIGADE RAIDER",
+    "zh_cn": "喷气旅奇袭者",
+    "zh_tw": "噴射隊襲擊者"
+  },
+  {
+    "pat": "cyborg hound",
+    "en": "CYBORG HOUND",
+    "zh_cn": "生化猎犬",
+    "zh_tw": "生化獵犬"
+  },
+  {
+    "pat": "turret",
+    "en": "CANNON TURRET",
+    "zh_cn": "炮塔",
+    "zh_tw": "砲塔"
+  },
+  {
+    "pat": "colony spawner",
+    "en": "BULK FABRICATOR",
+    "zh_cn": "巨型构筑者",
+    "zh_tw": "巨型製造廠"
+  },
+  {
+    "pat": "spawner factory",
+    "en": "AUTOMATON FABRICATOR",
+    "zh_cn": "机器人构筑者",
+    "zh_tw": "機器人製造廠"
+  },
+  {
+    "pat": "illuminate dropship",
+    "en": "WARP SHIP",
+    "zh_cn": "穿梭舰",
+    "zh_tw": "傳送艇"
+  },
+  {
+    "pat": "outcast seeker",
+    "en": "OUTCAST SEEKER",
+    "zh_cn": "逐觅光弃者",
+    "zh_tw": "光棄追尋者"
+  },
+  {
+    "pat": "outcast slasher",
+    "en": "OUTCAST SLASHER",
+    "zh_cn": "狂刃光弃者",
+    "zh_tw": "光棄殺戮者"
+  },
+  {
+    "pat": "outcast tracker",
+    "en": "OUTCAST TRACKER",
+    "zh_cn": "循踪光弃者",
+    "zh_tw": "光棄追蹤者"
+  },
+  {
+    "pat": "baneful sentinel",
+    "en": "BANEFUL SENTINEL",
+    "zh_cn": "祸患光能哨兵",
+    "zh_tw": "邪惡哨兵"
+  },
+  {
+    "pat": "prophet illusionist",
+    "en": "PROPHET ILLUSIONIST",
+    "zh_cn": "先知幻光大师",
+    "zh_tw": "先知幻光大師"
+  },
+  {
+    "pat": "zealot",
+    "en": "ZEALOT",
+    "zh_cn": "狂热战士",
+    "zh_tw": "狂熱者"
+  },
+  {
+    "pat": "shield forcefield",
+    "en": "ENERGY SHIELD",
+    "zh_cn": "能量护盾",
+    "zh_tw": "能量護盾"
+  },
+  {
+    "pat": "charger acid",
+    "en": "SPORE CHARGER",
+    "zh_cn": "孢子强袭虫",
+    "zh_tw": "孢子衝鋒蟲"
+  },
+  {
+    "pat": "brood warden",
+    "en": "BROOD WARDEN",
+    "zh_cn": "虫族守卫",
+    "zh_tw": "蟲族看守者"
+  },
+  {
+    "pat": "warrior acid",
+    "en": "BILE WARRIOR",
+    "zh_cn": "吐酸武斗虫",
+    "zh_tw": "膽汁武鬥蟲"
+  },
+  {
+    "pat": "scavenger spitter",
+    "en": "BILE SPITTER",
+    "zh_cn": "吐酸虫",
+    "zh_tw": "膽汁噴吐幼蟲"
+  }
+]
