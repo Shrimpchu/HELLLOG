@@ -1,5 +1,5 @@
 export type Lang = 'zh_cn' | 'zh_tw' | 'en';
-export type TabId = 'overview' | 'stats' | 'awards' | 'reports' | 'customize';
+export type TabId = 'overview' | 'weapons' | 'stats' | 'awards' | 'reports' | 'customize';
 export type FactionId = 'terminids' | 'automatons' | 'illuminate' | 'unknown';
 
 export interface Profile {
@@ -109,6 +109,7 @@ export interface AggregatedWeapon {
   displayName: string;
   image: string;
   isVehicle: boolean;
+  isMelee: boolean;
   kills: number;
   headshots: number;
   heavy: number;

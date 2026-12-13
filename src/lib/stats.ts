@@ -42,12 +42,73 @@ const VEHICLE_KEYWORDS = [
   '偵察車',
 ];
 
+const MELEE_CATALOG_IDS = new Set([
+  'cqc_19_stun_lance',
+  'cqc_30_stun_baton',
+  'cqc_5_combat_hatchet',
+  'cqc_2_saber',
+  'cqc_42_machete',
+  'cqc_73_entrenchment_tool',
+  'entrenchment_tool',
+  'cqc_9_defoliation_tool',
+  'cqc_20_breaching_hammer',
+]);
+
+const MELEE_KEYWORDS = [
+  'melee',
+  'stun lance',
+  'stun baton',
+  'combat hatchet',
+  'hatchet',
+  'saber',
+  'machete',
+  'entrenchment tool',
+  'defoliation tool',
+  'breaching hammer',
+  'one true flag',
+  'super earth flag',
+  '近战',
+  '近戰',
+  '眩晕长矛',
+  '暈眩長槍',
+  '眩晕短棍',
+  '暈眩棍',
+  '短柄斧',
+  '战斗斧',
+  '戰鬥斧',
+  '军刀',
+  '軍刀',
+  '砍刀',
+  '彎刀',
+  '堑壕工具',
+  '掘壕工具',
+  '除叶工具',
+  '除草器',
+  '破门锤',
+  '破門戰錘',
+  '唯一真旗',
+  '超级地球旗',
+  '超級地球旗',
+];
+
 function normName(s: string): string {
   return s
     .toLowerCase()
     .replace(/[\u2018\u2019\u201c\u201d"'`]/g, '')
     .replace(/[^a-z0-9\u4e00-\u9fff]+/g, ' ')
     .trim();
+}
+
+export function isMeleeWeapon(rawKey: string, matchedItem?: CatalogItem | null): boolean {
+  if (matchedItem && MELEE_CATALOG_IDS.has(matchedItem.id)) {
+    return true;
+  }
+  const n = normName(rawKey);
+  if (!n) return false;
+  if (n === 'cqc' || n.startsWith('cqc ') || n.includes(' cqc ')) {
+    return true;
+  }
+  return MELEE_KEYWORDS.some((kw) => n.includes(kw));
 }
 
 const CATALOG_INDEX: Array<{ norm: string; item: CatalogItem; isVehicle: boolean }> = [];
@@ -101,7 +162,10 @@ export function localizeEnemyName(rawName: string, lang: Lang): string {
   return rawName;
 }
 
-export function matchCatalogWeapon(rawKey: string, lang: Lang): { displayName: string; image: string; isVehicle: boolean } {
+export function matchCatalogWeapon(
+  rawKey: string,
+  lang: Lang
+): { displayName: string; image: string; isVehicle: boolean; isMelee: boolean } {
   const n = normName(rawKey);
   let best: { item: CatalogItem; isVehicle: boolean } | null = null;
   let bestScore = 0;
@@ -133,6 +197,7 @@ export function matchCatalogWeapon(rawKey: string, lang: Lang): { displayName: s
       displayName: localized,
       image: best.item.image,
       isVehicle: best.isVehicle,
+      isMelee: !best.isVehicle && isMeleeWeapon(rawKey, best.item),
     };
   }
 
@@ -141,6 +206,7 @@ export function matchCatalogWeapon(rawKey: string, lang: Lang): { displayName: s
     displayName: rawKey,
     image: isVeh ? 'assets/vehicles/exo_45_patriot_exosuit.svg' : 'assets/weapons/ar_23_liberator.png',
     isVehicle: isVeh,
+    isMelee: !isVeh && isMeleeWeapon(rawKey, null),
   };
 }
 
@@ -162,7 +228,7 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
   const factionCounts = { terminids: 0, automatons: 0, illuminate: 0 };
   const weaponMap = new Map<
     string,
-    { rawKey: string; displayName: string; image: string; isVehicle: boolean; kills: number; headshots: number; heavy: number; elite: number }
+    { rawKey: string; displayName: string; image: string; isVehicle: boolean; isMelee: boolean; kills: number; headshots: number; heavy: number; elite: number }
   >();
   const enemyMap = new Map<string, number>();
   const ribbonCounts: Record<string, number> = {};
@@ -198,11 +264,13 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
         displayName: matched.displayName,
         image: matched.image,
         isVehicle: matched.isVehicle,
+        isMelee: matched.isMelee,
         kills: 0,
         headshots: 0,
         heavy: 0,
         elite: 0,
       };
+      cur.isMelee = cur.isMelee || matched.isMelee;
       cur.kills += wVal.kills || 0;
       cur.headshots += wVal.headshots || 0;
       cur.heavy += wVal.heavy || 0;
@@ -279,6 +347,7 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
       displayName: w.displayName,
       image: w.image,
       isVehicle: w.isVehicle,
+      isMelee: w.isMelee,
       kills: w.kills,
       headshots: w.headshots,
       heavy: w.heavy,
@@ -286,7 +355,7 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
       serviceStars: Math.floor(w.kills / 100),
       starProgress: w.kills % 100,
     }))
-    .sort((a, b) => b.kills - a.kills);
+    .sort((a, b) => b.kills - a.kills || a.displayName.localeCompare(b.displayName));
 
   const weapons = allWeapons.filter((w) => !w.isVehicle);
   const vehicles = allWeapons.filter((w) => w.isVehicle);

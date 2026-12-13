@@ -15,6 +15,7 @@ interface HeaderProps {
 
 const TABS: Array<{ id: TabId; labelKey: string }> = [
   { id: 'overview', labelKey: 'tabOverview' },
+  { id: 'weapons', labelKey: 'tabWeapons' },
   { id: 'stats', labelKey: 'tabStats' },
   { id: 'awards', labelKey: 'tabAwards' },
   { id: 'reports', labelKey: 'tabReports' },

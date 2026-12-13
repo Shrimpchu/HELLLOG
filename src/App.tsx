@@ -4,6 +4,7 @@ import { computeCareerStats } from './lib/stats';
 import { Header } from './components/Header';
 import { OnboardingModal } from './components/OnboardingModal';
 import { OverviewView } from './views/OverviewView';
+import { WeaponsView } from './views/WeaponsView';
 import { StatsView } from './views/StatsView';
 import { AwardsView } from './views/AwardsView';
 import { ReportsView } from './views/ReportsView';
@@ -138,6 +139,7 @@ export const App: React.FC = () => {
               }}
             />
           )}
+          {activeTab === 'weapons' && <WeaponsView stats={stats} lang={current.profile.lang} />}
           {activeTab === 'stats' && <StatsView stats={stats} lang={current.profile.lang} />}
           {activeTab === 'awards' && <AwardsView awards={stats.awards} lang={current.profile.lang} />}
           {activeTab === 'reports' && (

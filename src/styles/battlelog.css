@@ -236,7 +236,7 @@ body,
 
 .nav-tabs {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   background: rgba(14, 19, 27, 0.92);
   border: 1px solid var(--panel-border);
   margin-bottom: 14px;
@@ -387,30 +387,57 @@ body,
 
 .showcase-card {
   position: relative;
-  min-height: 214px;
+  min-height: 228px;
   overflow: hidden;
-  background: radial-gradient(circle at 65% 35%, rgba(232, 140, 36, 0.18), rgba(10, 14, 20, 0.92));
+  background: radial-gradient(circle at 28% 48%, rgba(232, 140, 36, 0.16), rgba(10, 14, 20, 0.94));
   display: flex;
   align-items: flex-end;
   justify-content: center;
 }
 
-.showcase-bg-avatar {
+.showcase-bg-rank {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.34;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-54%);
+  width: 214px;
+  height: 214px;
+  object-fit: contain;
+  opacity: 0.56;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.72));
+}
+
+.showcase-bg-rank-subtle {
+  opacity: 0.22;
 }
 
 .showcase-figure {
-  position: relative;
   z-index: 2;
-  max-height: 190px;
-  max-width: 85%;
   object-fit: contain;
-  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.85));
+  pointer-events: none;
+  user-select: none;
+}
+
+.showcase-figure-armor {
+  position: absolute;
+  top: 4px;
+  left: 72px;
+  width: 320px;
+  height: 320px;
+  object-position: center top;
+  filter: drop-shadow(-8px 8px 18px rgba(0, 0, 0, 0.88));
+}
+
+.showcase-figure-rank {
+  position: relative;
+  height: 178px;
+  max-width: 75%;
+  margin-left: 72px;
+  margin-bottom: 26px;
+  filter: drop-shadow(-6px 8px 16px rgba(0, 0, 0, 0.85));
 }
 
 .showcase-caption {
@@ -566,6 +593,119 @@ body,
   gap: 10px;
 }
 
+.weapons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.weapon-tile {
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.weapon-tile:hover {
+  border-color: rgba(232, 140, 36, 0.45);
+  background: rgba(18, 25, 35, 0.72);
+}
+
+.weapon-tile-head {
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.weapon-tile-title-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.weapon-rank-badge {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--text-muted);
+  padding: 1px 5px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.weapon-rank-badge.top {
+  color: #0b0f14;
+  background: var(--bf-amber);
+  border-color: var(--bf-amber);
+}
+
+.weapon-tile-name {
+  font-size: 12px;
+  font-weight: 800;
+  color: #eef3f8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weapon-tile-stars {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text-dim);
+  flex-shrink: 0;
+}
+
+.weapon-tile-stars.earned {
+  color: var(--bf-amber);
+}
+
+.weapon-tile-media {
+  height: 118px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.35));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.weapon-tile-media img {
+  max-width: 100%;
+  max-height: 98px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.75));
+}
+
+.weapon-tile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 10px 10px 8px;
+  text-align: center;
+}
+
+.weapon-tile-stat-val {
+  font-size: 15px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-top: 2px;
+}
+
+.weapon-tile-stat-val.kills {
+  color: var(--bf-amber);
+}
+
+.weapon-tile-progress {
+  padding: 0 10px 10px;
+}
+
 .award-card {
   background: rgba(0, 0, 0, 0.34);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -605,6 +745,22 @@ body,
   .grid-3,
   .grid-2,
   .awards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weapons-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-tabs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .weapons-grid {
     grid-template-columns: 1fr;
   }
 }

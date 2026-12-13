@@ -21,10 +21,10 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
   const lang = profile.lang;
   const rankTitle = lang === 'zh_cn' ? stats.rank.zh_cn : lang === 'zh_tw' ? stats.rank.zh_tw : stats.rank.title;
   const armorItem = CATALOG.armors.find((a) => a.id === profile.armorId) || CATALOG.armors[0];
-  const showcaseFigure =
-    profile.portraitMode === 'armor' && armorItem ? armorItem.image : stats.rank.icon;
+  const isArmorMode = profile.portraitMode === 'armor' && Boolean(armorItem);
+  const showcaseFigure = isArmorMode && armorItem ? armorItem.image : stats.rank.icon;
   const showcaseName =
-    profile.portraitMode === 'armor' && armorItem
+    isArmorMode && armorItem
       ? lang === 'zh_cn'
         ? armorItem.zh_cn
         : lang === 'zh_tw'
@@ -167,10 +167,16 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
 
         <section className="bf-panel">
           <div className="showcase-card" style={{ height: '100%' }}>
-            {profile.customAvatarDataUrl && (
-              <img className="showcase-bg-avatar" src={profile.customAvatarDataUrl} alt="Custom Backdrop" />
-            )}
-            <img className="showcase-figure" src={showcaseFigure} alt={showcaseName} />
+            <img
+              className={`showcase-bg-rank ${isArmorMode ? '' : 'showcase-bg-rank-subtle'}`}
+              src={stats.rank.icon}
+              alt={rankTitle}
+            />
+            <img
+              className={`showcase-figure ${isArmorMode ? 'showcase-figure-armor' : 'showcase-figure-rank'}`}
+              src={showcaseFigure}
+              alt={showcaseName}
+            />
             <div className="showcase-caption">
               <span>{showcaseName}</span>
               <span style={{ color: 'var(--bf-amber)' }}>
