@@ -1,6 +1,12 @@
 export type Lang = 'zh_cn' | 'zh_tw' | 'en';
 export type TabId = 'overview' | 'weapons' | 'stats' | 'awards' | 'reports' | 'customize';
 export type FactionId = 'terminids' | 'automatons' | 'illuminate' | 'unknown';
+export type WeaponCategory = 'primary' | 'secondary' | 'support' | 'throwable' | 'stratagem';
+
+export interface TrackedGoal {
+  kind: 'award' | 'weapon' | 'assignment';
+  id: string;
+}
 
 export interface Profile {
   soldierName: string;
@@ -19,6 +25,8 @@ export interface Profile {
   onboarded: boolean;
   demoMode: boolean;
   reportXpOverrides: Record<string, number>;
+  favoriteReportIds: string[];
+  trackedGoals: TrackedGoal[];
 }
 
 export interface WeaponReportEntry {
@@ -110,10 +118,13 @@ export interface AggregatedWeapon {
   image: string;
   isVehicle: boolean;
   isMelee: boolean;
+  category: WeaponCategory;
   kills: number;
   headshots: number;
   heavy: number;
   elite: number;
+  bestMissionKills: number;
+  missionsUsed: number;
   serviceStars: number;
   starProgress: number;
 }
@@ -132,13 +143,47 @@ export interface AwardStatus {
   medalImage: string;
 }
 
+export interface AssignmentStatus {
+  id: string;
+  tier: 'bronze' | 'silver' | 'gold';
+  current: number;
+  target: number;
+  pct: number;
+  completed: boolean;
+  rewardDogTagId: string;
+}
+
+export interface DogTagDef {
+  id: string;
+  cssClass: string;
+  titleEn: string;
+  titleZhCn: string;
+  titleZhTw: string;
+  unlockEn: string;
+  unlockZhCn: string;
+  unlockZhTw: string;
+  starter?: boolean;
+  assignmentId?: string;
+}
+
 export interface CareerStats {
   totalKills: number;
   totalDeaths: number;
   totalHeadshots: number;
+  totalHits: number;
+  totalDamageDealt: number;
+  maxKillStreak: number;
+  totalHeavyKills: number;
+  totalEliteKills: number;
   totalScore: number;
   totalDurationSec: number;
   totalStructures: number;
+  structureBreakdown: {
+    nest: number;
+    fabricator: number;
+    bulk_fabricator: number;
+    warpship: number;
+  };
   totalMissions: number;
   completedMissions: number;
   completionRate: number;
@@ -157,6 +202,14 @@ export interface CareerStats {
     automatons: { count: number; stars: number; pct: number };
     illuminate: { count: number; stars: number; pct: number };
   };
+  factionKills: {
+    terminids: number;
+    automatons: number;
+    illuminate: number;
+  };
+  totalRibbons: number;
+  totalMedals: number;
+  totalWeaponStars: number;
   weapons: AggregatedWeapon[];
   vehicles: AggregatedWeapon[];
   enemies: AggregatedEnemy[];

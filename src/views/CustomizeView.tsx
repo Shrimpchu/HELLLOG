@@ -2,11 +2,13 @@ import React, { useMemo, useState } from 'react';
 import { FolderOpen, Image as ImageIcon } from 'lucide-react';
 import type { Profile } from '../types';
 import { CATALOG, getRankByLevel } from '../lib/stats';
+import { DOG_TAGS, getDogTagTitle } from '../lib/progression';
 import { t } from '../lib/i18n';
 
 interface CustomizeViewProps {
   profile: Profile;
   dataDir: string;
+  unlockedDogTags: Set<string>;
   onSave: (patch: Partial<Profile>) => void;
   onPickImage: (field: 'customAvatarDataUrl' | 'customBgDataUrl') => void;
   onPickDataDir: () => void;
@@ -16,6 +18,7 @@ interface CustomizeViewProps {
 export const CustomizeView: React.FC<CustomizeViewProps> = ({
   profile,
   dataDir,
+  unlockedDogTags,
   onSave,
   onPickImage,
   onPickDataDir,
@@ -145,9 +148,11 @@ export const CustomizeView: React.FC<CustomizeViewProps> = ({
                   value={profile.dogTagLeft}
                   onChange={(e) => onSave({ dogTagLeft: e.target.value })}
                 >
-                  <option value="bf4_obsidian">Obsidian Carbon</option>
-                  <option value="helldiver_cobalt">Super Earth Cobalt</option>
-                  <option value="crimson_veteran">Malevelon Crimson</option>
+                  {DOG_TAGS.filter((d) => unlockedDogTags.has(d.id) || d.id === profile.dogTagLeft).map((tag) => (
+                    <option key={tag.id} value={tag.id}>
+                      {getDogTagTitle(tag, lang)}
+                    </option>
+                  ))}
                 </select>
               </div>
               <div>
@@ -159,9 +164,11 @@ export const CustomizeView: React.FC<CustomizeViewProps> = ({
                   value={profile.dogTagRight}
                   onChange={(e) => onSave({ dogTagRight: e.target.value })}
                 >
-                  <option value="super_earth_gold">Super Earth Gold</option>
-                  <option value="bf4_obsidian">Obsidian Carbon</option>
-                  <option value="helldiver_cobalt">Super Earth Cobalt</option>
+                  {DOG_TAGS.filter((d) => unlockedDogTags.has(d.id) || d.id === profile.dogTagRight).map((tag) => (
+                    <option key={tag.id} value={tag.id}>
+                      {getDogTagTitle(tag, lang)}
+                    </option>
+                  ))}
                 </select>
               </div>
             </div>

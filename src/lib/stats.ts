@@ -12,6 +12,7 @@ import type {
   MissionReport,
   Profile,
   RankEntry,
+  WeaponCategory,
 } from '../types';
 import { RIBBON_ORDER } from './i18n';
 
@@ -111,6 +112,92 @@ export function isMeleeWeapon(rawKey: string, matchedItem?: CatalogItem | null):
   return MELEE_KEYWORDS.some((kw) => n.includes(kw));
 }
 
+export const CATALOG_NON_MELEE_WEAPON_COUNT = CATALOG.weapons.filter(
+  (item) => !isMeleeWeapon(item.name, item)
+).length;
+
+export function classifyWeaponCategory(rawKey: string, matchedItem?: CatalogItem | null): WeaponCategory {
+  if (matchedItem?.image.endsWith('.svg')) {
+    return 'stratagem';
+  }
+  const id = matchedItem?.id || '';
+  if (id) {
+    if (
+      id.startsWith('g_') ||
+      id.startsWith('ted_') ||
+      id.startsWith('k_2_') ||
+      id.startsWith('tm_1_') ||
+      id.startsWith('be_3_') ||
+      id === 'smokescreen'
+    ) {
+      return 'throwable';
+    }
+    if (
+      id.startsWith('p_') ||
+      id.startsWith('gp_') ||
+      id.startsWith('las_7_') ||
+      id.startsWith('las_58_') ||
+      id.startsWith('sg_22_') ||
+      id.startsWith('plas_15_') ||
+      id.startsWith('m6c_') ||
+      id.startsWith('cqc_')
+    ) {
+      return 'secondary';
+    }
+    if (
+      id.startsWith('mg_') ||
+      id.startsWith('m_105_') ||
+      id.startsWith('m_1000_') ||
+      id.startsWith('mgx_') ||
+      id.startsWith('apw_') ||
+      id.startsWith('eat_') ||
+      id.startsWith('gr_8_') ||
+      id.startsWith('flam_40_') ||
+      id.startsWith('ac_8_') ||
+      id.startsWith('mls_') ||
+      id.startsWith('rl_') ||
+      id.startsWith('faf_') ||
+      id.startsWith('rs_') ||
+      id.startsWith('sta_x3_') ||
+      id.startsWith('las_98_') ||
+      id.startsWith('las_99_') ||
+      id.startsWith('las_44_') ||
+      id.startsWith('gl_21_') ||
+      id.startsWith('gl_28_') ||
+      id.startsWith('gl_52_') ||
+      id.startsWith('arc_3_') ||
+      id.startsWith('sg_88_') ||
+      id.startsWith('tx_41_') ||
+      id.startsWith('plas_45_') ||
+      id.startsWith('s_11_') ||
+      id.startsWith('ms_11_') ||
+      id.startsWith('b_md_') ||
+      id.startsWith('b_flam_') ||
+      id.startsWith('40_k_') ||
+      id.startsWith('amw_') ||
+      id === 'entrenchment_tool'
+    ) {
+      return 'support';
+    }
+    return 'primary';
+  }
+
+  const n = normName(rawKey);
+  if (
+    n.includes('orbital') ||
+    n.includes('eagle') ||
+    n.includes('sentry') ||
+    n.includes('轨道') ||
+    n.includes('軌道') ||
+    n.includes('飞鹰') ||
+    n.includes('飛鷹') ||
+    n.includes('哨戒')
+  ) {
+    return 'stratagem';
+  }
+  return 'primary';
+}
+
 const CATALOG_INDEX: Array<{ norm: string; item: CatalogItem; isVehicle: boolean }> = [];
 for (const item of CATALOG.vehicles) {
   for (const field of [item.name, item.zh_cn, item.zh_tw]) {
@@ -131,6 +218,7 @@ interface EnemyEntry {
 }
 
 const ENEMIES: EnemyEntry[] = enemiesRaw as EnemyEntry[];
+export const ENEMY_CATALOG_COUNT = ENEMIES.length;
 
 export function localizeEnemyName(rawName: string, lang: Lang): string {
   const n = normName(rawName);
@@ -165,7 +253,7 @@ export function localizeEnemyName(rawName: string, lang: Lang): string {
 export function matchCatalogWeapon(
   rawKey: string,
   lang: Lang
-): { displayName: string; image: string; isVehicle: boolean; isMelee: boolean } {
+): { displayName: string; image: string; isVehicle: boolean; isMelee: boolean; category: WeaponCategory } {
   const n = normName(rawKey);
   let best: { item: CatalogItem; isVehicle: boolean } | null = null;
   let bestScore = 0;
@@ -198,6 +286,7 @@ export function matchCatalogWeapon(
       image: best.item.image,
       isVehicle: best.isVehicle,
       isMelee: !best.isVehicle && isMeleeWeapon(rawKey, best.item),
+      category: classifyWeaponCategory(rawKey, best.item),
     };
   }
 
@@ -207,6 +296,7 @@ export function matchCatalogWeapon(
     image: isVeh ? 'assets/vehicles/exo_45_patriot_exosuit.svg' : 'assets/weapons/ar_23_liberator.png',
     isVehicle: isVeh,
     isMelee: !isVeh && isMeleeWeapon(rawKey, null),
+    category: classifyWeaponCategory(rawKey, null),
   };
 }
 
@@ -219,16 +309,36 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
   let totalKills = 0;
   let totalDeaths = 0;
   let totalHeadshots = 0;
+  let totalHits = 0;
+  let totalDamageDealt = 0;
+  let maxKillStreak = 0;
+  let totalHeavyKills = 0;
+  let totalEliteKills = 0;
   let totalScore = 0;
   let totalDurationSec = 0;
   let totalStructures = 0;
+  const structureBreakdown = { nest: 0, fabricator: 0, bulk_fabricator: 0, warpship: 0 };
   let completedMissions = 0;
   let missionXpSum = 0;
 
   const factionCounts = { terminids: 0, automatons: 0, illuminate: 0 };
+  const factionKills = { terminids: 0, automatons: 0, illuminate: 0 };
   const weaponMap = new Map<
     string,
-    { rawKey: string; displayName: string; image: string; isVehicle: boolean; isMelee: boolean; kills: number; headshots: number; heavy: number; elite: number }
+    {
+      rawKey: string;
+      displayName: string;
+      image: string;
+      isVehicle: boolean;
+      isMelee: boolean;
+      category: WeaponCategory;
+      kills: number;
+      headshots: number;
+      heavy: number;
+      elite: number;
+      bestMissionKills: number;
+      missionsUsed: number;
+    }
   >();
   const enemyMap = new Map<string, number>();
   const ribbonCounts: Record<string, number> = {};
@@ -238,10 +348,17 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
     totalKills += r.kills || 0;
     totalDeaths += r.deaths || 0;
     totalHeadshots += r.headshots || 0;
+    totalHits += r.hits || 0;
+    totalDamageDealt += r.damage_dealt || 0;
+    if ((r.max_streak || 0) > maxKillStreak) maxKillStreak = r.max_streak || 0;
     totalScore += r.score_total || 0;
     totalDurationSec += r.duration_sec || 0;
 
     const st = r.structures || {};
+    structureBreakdown.nest += st.nest || 0;
+    structureBreakdown.fabricator += st.fabricator || 0;
+    structureBreakdown.bulk_fabricator += st.bulk_fabricator || 0;
+    structureBreakdown.warpship += st.warpship || 0;
     const stSum = (st.nest || 0) + (st.fabricator || 0) + (st.bulk_fabricator || 0) + (st.warpship || 0);
     totalStructures += stSum;
 
@@ -253,8 +370,20 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
       factionCounts[r.faction] += 1;
     }
 
+    const fMap = r.factions || {};
+    const fSum = (fMap.terminids || 0) + (fMap.automatons || 0) + (fMap.illuminate || 0);
+    if (fSum > 0) {
+      factionKills.terminids += fMap.terminids || 0;
+      factionKills.automatons += fMap.automatons || 0;
+      factionKills.illuminate += fMap.illuminate || 0;
+    } else if (r.faction === 'terminids' || r.faction === 'automatons' || r.faction === 'illuminate') {
+      factionKills[r.faction] += r.kills || 0;
+    }
+
     const overrideXp = profile.reportXpOverrides?.[r.session_id];
     missionXpSum += overrideXp !== undefined ? overrideXp : r.xp_estimated || 0;
+
+    const reportWeaponKills = new Map<string, number>();
 
     for (const [wKey, wVal] of Object.entries(r.weapons || {})) {
       const matched = matchCatalogWeapon(wKey, profile.lang);
@@ -265,17 +394,36 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
         image: matched.image,
         isVehicle: matched.isVehicle,
         isMelee: matched.isMelee,
+        category: matched.category,
         kills: 0,
         headshots: 0,
         heavy: 0,
         elite: 0,
+        bestMissionKills: 0,
+        missionsUsed: 0,
       };
       cur.isMelee = cur.isMelee || matched.isMelee;
-      cur.kills += wVal.kills || 0;
+      const wKills = wVal.kills || 0;
+      const wHeavy = wVal.heavy || 0;
+      const wElite = wVal.elite || 0;
+      cur.kills += wKills;
       cur.headshots += wVal.headshots || 0;
-      cur.heavy += wVal.heavy || 0;
-      cur.elite += wVal.elite || 0;
+      cur.heavy += wHeavy;
+      cur.elite += wElite;
+      totalHeavyKills += wHeavy;
+      totalEliteKills += wElite;
       weaponMap.set(bucketKey, cur);
+      reportWeaponKills.set(bucketKey, (reportWeaponKills.get(bucketKey) || 0) + wKills);
+    }
+
+    for (const [bucketKey, mKills] of reportWeaponKills.entries()) {
+      const entry = weaponMap.get(bucketKey);
+      if (entry) {
+        entry.missionsUsed += 1;
+        if (mKills > entry.bestMissionKills) {
+          entry.bestMissionKills = mKills;
+        }
+      }
     }
 
     for (const [eKey, eKills] of Object.entries(r.enemies || {})) {
@@ -348,10 +496,13 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
       image: w.image,
       isVehicle: w.isVehicle,
       isMelee: w.isMelee,
+      category: w.category,
       kills: w.kills,
       headshots: w.headshots,
       heavy: w.heavy,
       elite: w.elite,
+      bestMissionKills: w.bestMissionKills,
+      missionsUsed: w.missionsUsed,
       serviceStars: Math.floor(w.kills / 100),
       starProgress: w.kills % 100,
     }))
@@ -382,13 +533,23 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
     pct: count % 100,
   });
 
+  const totalRibbons = awards.reduce((acc, a) => acc + a.ribbons, 0);
+  const totalMedals = awards.reduce((acc, a) => acc + a.medals, 0);
+  const totalWeaponStars = allWeapons.reduce((acc, w) => acc + w.serviceStars, 0);
+
   return {
     totalKills,
     totalDeaths,
     totalHeadshots,
+    totalHits,
+    totalDamageDealt,
+    maxKillStreak,
+    totalHeavyKills,
+    totalEliteKills,
     totalScore,
     totalDurationSec,
     totalStructures,
+    structureBreakdown,
     totalMissions,
     completedMissions,
     completionRate,
@@ -407,6 +568,10 @@ export function computeCareerStats(profile: Profile, reports: MissionReport[]): 
       automatons: makeFaction(factionCounts.automatons),
       illuminate: makeFaction(factionCounts.illuminate),
     },
+    factionKills,
+    totalRibbons,
+    totalMedals,
+    totalWeaponStars,
     weapons,
     vehicles,
     enemies,

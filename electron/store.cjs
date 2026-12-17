@@ -21,6 +21,8 @@ const DEFAULT_PROFILE = {
   onboarded: false,
   demoMode: false,
   reportXpOverrides: {},
+  favoriteReportIds: [],
+  trackedGoals: [],
 };
 
 function getDataDir(profile) {
@@ -52,7 +54,13 @@ function loadProfile() {
   }
   try {
     const raw = JSON.parse(fs.readFileSync(p, 'utf8'));
-    return { ...DEFAULT_PROFILE, ...raw, reportXpOverrides: { ...(raw.reportXpOverrides || {}) } };
+    return {
+      ...DEFAULT_PROFILE,
+      ...raw,
+      reportXpOverrides: { ...(raw.reportXpOverrides || {}) },
+      favoriteReportIds: Array.isArray(raw.favoriteReportIds) ? raw.favoriteReportIds : [],
+      trackedGoals: Array.isArray(raw.trackedGoals) ? raw.trackedGoals : [],
+    };
   } catch {
     return { ...DEFAULT_PROFILE };
   }

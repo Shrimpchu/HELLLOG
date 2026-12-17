@@ -1,22 +1,39 @@
-import React from 'react';
-import type { CareerStats, LiveSession, MissionReport, Profile } from '../types';
-import { CATALOG, formatDuration, formatNum, localizeEnemyName } from '../lib/stats';
+import React, { useMemo } from 'react';
+import { Pin, Star } from 'lucide-react';
+import type { AssignmentStatus, CareerStats, LiveSession, MissionReport, Profile, TrackedGoal } from '../types';
+import {
+  CATALOG,
+  CATALOG_NON_MELEE_WEAPON_COUNT,
+  ENEMY_CATALOG_COUNT,
+  formatDuration,
+  formatNum,
+  localizeEnemyName,
+} from '../lib/stats';
+import { DOG_TAGS, getDogTagCssClass, getUnlockedDogTagIds, resolveTrackedGoals } from '../lib/progression';
 import { t } from '../lib/i18n';
 
 interface OverviewViewProps {
   profile: Profile;
   stats: CareerStats;
   reports: MissionReport[];
+  assignments: AssignmentStatus[];
   liveSession: LiveSession | null;
   onOpenReport: (sessionId: string) => void;
+  onToggleTrack: (goal: TrackedGoal) => void;
+  onOpenDogTags: () => void;
+  onToggleFavorite: (sessionId: string) => void;
 }
 
 export const OverviewView: React.FC<OverviewViewProps> = ({
   profile,
   stats,
   reports,
+  assignments,
   liveSession,
   onOpenReport,
+  onToggleTrack,
+  onOpenDogTags,
+  onToggleFavorite,
 }) => {
   const lang = profile.lang;
   const rankTitle = lang === 'zh_cn' ? stats.rank.zh_cn : lang === 'zh_tw' ? stats.rank.zh_tw : stats.rank.title;
@@ -38,21 +55,52 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
   const donutDash = (stats.completionRate / 100) * donutCirc;
 
   const factionRows = [
-    { id: 'terminids', label: t(lang, 'terminids'), data: stats.factionMissions.terminids, tag: 'BUGS' },
-    { id: 'automatons', label: t(lang, 'automatons'), data: stats.factionMissions.automatons, tag: 'BOTS' },
-    { id: 'illuminate', label: t(lang, 'illuminate'), data: stats.factionMissions.illuminate, tag: 'SQUIDS' },
+    { id: 'terminids', label: t(lang, 'terminids'), data: stats.factionMissions.terminids },
+    { id: 'automatons', label: t(lang, 'automatons'), data: stats.factionMissions.automatons },
+    { id: 'illuminate', label: t(lang, 'illuminate'), data: stats.factionMissions.illuminate },
   ];
 
   const topWeapons = stats.weapons.slice(0, 3);
   const topVehicles = stats.vehicles.slice(0, 3);
 
-  const dogTagClass = (style: string, fallback: string) => {
-    if (style === 'super_earth_gold') return 'dogtag-gold';
-    if (style === 'helldiver_cobalt') return 'dogtag-cobalt';
-    if (style === 'crimson_veteran') return 'dogtag-crimson';
-    if (style === 'bf4_obsidian') return 'dogtag-obsidian';
-    return fallback;
-  };
+  const trackedCards = useMemo(
+    () => resolveTrackedGoals(profile, stats, assignments, lang),
+    [profile, stats, assignments, lang]
+  );
+  const hasPinnedGoals = (profile.trackedGoals || []).length > 0;
+
+  const completionBars = useMemo(() => {
+    const unlockedMedals = stats.awards.filter((a) => a.medals > 0).length;
+    const unlockedRibbons = stats.awards.filter((a) => a.ribbons > 0).length;
+    const completedAssignments = assignments.filter((a) => a.completed).length;
+    const weaponsUsed = stats.weapons.filter((w) => !w.isMelee && w.kills > 0).length;
+    const enemiesSeen = stats.enemies.length;
+    const unlockedTags = getUnlockedDogTagIds(assignments).size;
+
+    const makeItem = (key: string, label: string, current: number, total: number) => ({
+      key,
+      label,
+      current,
+      total: Math.max(1, total),
+      pct: Math.min(100, Math.round((current / Math.max(1, total)) * 100)),
+    });
+
+    return [
+      makeItem('medals', t(lang, 'medalsUnit'), unlockedMedals, stats.awards.length),
+      makeItem('ribbons', t(lang, 'ribbonsUnit'), unlockedRibbons, stats.awards.length),
+      makeItem('assignments', t(lang, 'assignmentsUnit'), completedAssignments, assignments.length),
+      makeItem('weapons', t(lang, 'weaponsUsedUnit'), weaponsUsed, CATALOG_NON_MELEE_WEAPON_COUNT),
+      makeItem('enemies', t(lang, 'enemiesSeenUnit'), enemiesSeen, ENEMY_CATALOG_COUNT),
+      makeItem('dogtags', t(lang, 'dogTagsUnit'), unlockedTags, DOG_TAGS.length),
+    ];
+  }, [stats, assignments, lang]);
+
+  const sparklineReports = useMemo(() => reports.slice(0, 15).reverse(), [reports]);
+  const maxSparkKills = useMemo(
+    () => Math.max(1, ...sparklineReports.map((r) => r.kills || 0)),
+    [sparklineReports]
+  );
+  const favSet = useMemo(() => new Set(profile.favoriteReportIds || []), [profile.favoriteReportIds]);
 
   return (
     <div>
@@ -252,12 +300,13 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
           </div>
         </section>
 
-        <section className="bf-panel">
+        <section className="bf-panel" onClick={onOpenDogTags} style={{ cursor: 'pointer' }}>
           <div className="bf-panel-head">
             <span>{t(lang, 'dogTags')}</span>
+            <span style={{ color: 'var(--bf-amber)' }}>{t(lang, 'dogTagsTab')}</span>
           </div>
           <div className="bf-panel-body dogtags-wrap">
-            <div className={`dogtag-plate ${dogTagClass(profile.dogTagLeft, 'dogtag-obsidian')}`}>
+            <div className={`dogtag-plate ${getDogTagCssClass(profile.dogTagLeft, 'dogtag-obsidian')}`}>
               <div style={{ fontSize: 10, opacity: 0.75, letterSpacing: '0.1em' }}>HELLDIVERS 2</div>
               <div>
                 <div style={{ fontSize: 11, fontWeight: 700, opacity: 0.85 }}>
@@ -266,7 +315,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
                 <div style={{ fontSize: 14, fontWeight: 800 }}>{profile.soldierName || 'Helldiver'}</div>
               </div>
             </div>
-            <div className={`dogtag-plate ${dogTagClass(profile.dogTagRight, 'dogtag-gold')}`}>
+            <div className={`dogtag-plate ${getDogTagCssClass(profile.dogTagRight, 'dogtag-gold')}`}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <span style={{ fontSize: 10, fontWeight: 800 }}>LV {stats.rank.level}</span>
                 <img src={stats.rank.icon} alt="Rank" style={{ width: 22, height: 22, objectFit: 'contain' }} />
@@ -278,6 +327,47 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
           </div>
         </section>
       </div>
+
+      {/* Tracked / Suggested Goals */}
+      {trackedCards.length > 0 && (
+        <section className="bf-panel" style={{ marginBottom: 12 }}>
+          <div className="bf-panel-head">
+            <span>{hasPinnedGoals ? t(lang, 'trackedGoals') : t(lang, 'suggestedGoals')}</span>
+            <span style={{ color: 'var(--text-muted)' }}>{trackedCards.length}</span>
+          </div>
+          <div className="bf-panel-body">
+            <div className="goals-grid">
+              {trackedCards.map((g) => (
+                <div key={g.key} className="goal-card">
+                  <div className="goal-card-top">
+                    {g.icon && <img src={g.icon} alt={g.title} className="goal-card-icon" />}
+                    <div style={{ minWidth: 0, flex: 1 }}>
+                      <div className="goal-card-title" title={g.title}>
+                        {g.title}
+                      </div>
+                      <div className="goal-card-sub">{g.subtitle}</div>
+                    </div>
+                    <button
+                      className={`bf-btn ${g.isPinned ? 'bf-btn-primary' : ''}`}
+                      style={{ padding: '3px 7px', fontSize: 10 }}
+                      onClick={() => onToggleTrack({ kind: g.kind, id: g.id })}
+                      title={g.isPinned ? t(lang, 'untrack') : t(lang, 'track')}
+                    >
+                      <Pin size={11} />
+                    </button>
+                  </div>
+                  <div className="bf-progress-track" style={{ height: 14 }}>
+                    <div className="bf-progress-fill" style={{ width: `${g.pct}%` }} />
+                    <div className="bf-progress-label">
+                      {formatNum(g.current)} / {formatNum(g.target)}
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Row 3: TOP WEAPONS | TOP VEHICLES */}
       <div className="grid-2">
@@ -354,50 +444,117 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
         </section>
       </div>
 
-      {/* Row 4: BATTLE REPORTS (full width, TOP GAME MODES removed per spec) */}
+      {/* Completion Level */}
+      <section className="bf-panel" style={{ marginBottom: 12 }}>
+        <div className="bf-panel-head">
+          <span>{t(lang, 'completionLevel')}</span>
+        </div>
+        <div className="bf-panel-body">
+          <div className="completion-grid">
+            {completionBars.map((bar) => (
+              <div key={bar.key} className="completion-item">
+                <div className="completion-item-head">
+                  <span>{bar.label}</span>
+                  <span style={{ color: 'var(--bf-amber)' }}>
+                    {bar.current} / {bar.total}
+                  </span>
+                </div>
+                <div className="bf-progress-track" style={{ height: 12 }}>
+                  <div className="bf-progress-fill" style={{ width: `${bar.pct}%` }} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Row 4: BATTLE REPORTS + 15-Match Sparkline */}
       <section className="bf-panel">
         <div className="bf-panel-head">
           <span>{t(lang, 'battleReports')}</span>
-          <span style={{ color: 'var(--text-muted)' }}>{reports.length}</span>
+          <span style={{ color: 'var(--text-muted)' }}>
+            {reports.length} · {t(lang, 'sparklineTitle')}
+          </span>
         </div>
         <div className="bf-panel-body">
           {reports.length === 0 ? (
             <div style={{ color: 'var(--text-muted)', fontSize: 13 }}>{t(lang, 'noReports')}</div>
           ) : (
-            <table className="bf-table">
-              <thead>
-                <tr>
-                  <th>DATE</th>
-                  <th>FACTION</th>
-                  <th>{t(lang, 'duration')}</th>
-                  <th>{t(lang, 'kills')}</th>
-                  <th>{t(lang, 'kd')}</th>
-                  <th>{t(lang, 'score')}</th>
-                  <th>{t(lang, 'xpEarned')}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {reports.slice(0, 6).map((r) => {
-                  const xp = profile.reportXpOverrides?.[r.session_id] ?? r.xp_estimated ?? 0;
-                  const kd = (r.deaths || 0) > 0 ? (r.kills / r.deaths).toFixed(2) : String(r.kills);
+            <>
+              <div className="sparkline-wrap">
+                {sparklineReports.map((r) => {
+                  const pct = Math.max(12, Math.round(((r.kills || 0) / maxSparkKills) * 100));
+                  const factionClass =
+                    r.faction === 'terminids' || r.faction === 'automatons' || r.faction === 'illuminate'
+                      ? r.faction
+                      : 'unknown';
                   return (
-                    <tr
+                    <button
                       key={r.session_id}
+                      type="button"
+                      className="sparkline-bar-col"
                       onClick={() => onOpenReport(r.session_id)}
-                      style={{ cursor: 'pointer' }}
+                      title={`${t(lang, r.faction || 'unknown')} · ${r.kills} ${t(lang, 'kills')} · ${formatDuration(r.duration_sec)}`}
                     >
-                      <td>{String(r.started_at || r.session_id).replace('T', ' ')}</td>
-                      <td style={{ color: 'var(--bf-amber)', fontWeight: 700 }}>{t(lang, r.faction || 'unknown')}</td>
-                      <td>{formatDuration(r.duration_sec)}</td>
-                      <td>{r.kills}</td>
-                      <td>{kd}</td>
-                      <td>{formatNum(r.score_total)}</td>
-                      <td>+{formatNum(xp)} XP</td>
-                    </tr>
+                      <span className="sparkline-val">{r.kills}</span>
+                      <span className="sparkline-bar-track">
+                        <span className={`sparkline-bar ${factionClass}`} style={{ height: `${pct}%` }} />
+                      </span>
+                    </button>
                   );
                 })}
-              </tbody>
-            </table>
+              </div>
+
+              <table className="bf-table">
+                <thead>
+                  <tr>
+                    <th style={{ width: 32 }} />
+                    <th>DATE</th>
+                    <th>FACTION</th>
+                    <th>{t(lang, 'duration')}</th>
+                    <th>{t(lang, 'kills')}</th>
+                    <th>{t(lang, 'kd')}</th>
+                    <th>{t(lang, 'score')}</th>
+                    <th>{t(lang, 'xpEarned')}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {reports.slice(0, 6).map((r) => {
+                    const xp = profile.reportXpOverrides?.[r.session_id] ?? r.xp_estimated ?? 0;
+                    const kd = (r.deaths || 0) > 0 ? (r.kills / r.deaths).toFixed(2) : String(r.kills);
+                    const isFav = favSet.has(r.session_id);
+                    return (
+                      <tr
+                        key={r.session_id}
+                        onClick={() => onOpenReport(r.session_id)}
+                        style={{ cursor: 'pointer' }}
+                      >
+                        <td
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            onToggleFavorite(r.session_id);
+                          }}
+                          style={{ textAlign: 'center' }}
+                        >
+                          <Star
+                            size={13}
+                            color={isFav ? 'var(--bf-amber)' : 'var(--text-dim)'}
+                            fill={isFav ? 'var(--bf-amber)' : 'none'}
+                          />
+                        </td>
+                        <td>{String(r.started_at || r.session_id).replace('T', ' ')}</td>
+                        <td style={{ color: 'var(--bf-amber)', fontWeight: 700 }}>{t(lang, r.faction || 'unknown')}</td>
+                        <td>{formatDuration(r.duration_sec)}</td>
+                        <td>{r.kills}</td>
+                        <td>{kd}</td>
+                        <td>{formatNum(r.score_total)}</td>
+                        <td>+{formatNum(xp)} XP</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </>
           )}
         </div>
       </section>

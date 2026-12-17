@@ -18,27 +18,29 @@
    - **士兵立绘展示**：以当前军衔图标作为左对齐背景，由放大后的 **117 套官方护甲立绘**前景部分遮挡展示；亦支持切换为纯官方军衔徽章，并支持上传本地自定义头像与背景图。
    - **阵营服役星 (`SERVICE STARS`)**：终结族 / 机器人 / 光能族三大阵营独立进度条，**每 100 场任务晋升 1 颗服役星（`★`）**。
    - **团队协作 (`TEAM PLAY`)** 与 **双狗牌 (`DOG TAGS`)**：任务完成率环形图、摧毁设施统计，以及可自定义样式的战地风格双狗牌。
-   - **常用武器 / 常用载具 (`TOP WEAPONS` / `TOP VEHICLES`)** 与 **近期战报 (`BATTLE REPORTS`)**。
+   - **追踪目标与生涯完成度 (`TRACKED GOALS` & `COMPLETION LEVEL`)**：支持一键钉选奖章、武器勤务之星或委任任务，并在总览展示 6 项生涯完成度进度条。
+   - **近期 15 场战绩走势 (`RECENT 15 MISSIONS`)** 与 **近期战报 (`BATTLE REPORTS`)**：按阵营着色的交互式 15 场击杀走势柱状图与星标收藏。
 
 2. **武器库平铺视图 (`WEAPONS`)**
-   - 每行 3 张卡片平铺展示所有已有击杀记录的武器（自动排除近战武器），按击杀数降序排列，呈现击杀、爆头、重型击杀及勤务之星进度。
+   - 支持按主武器 / 佩枪 / 支援武器 / 投掷物 / 战略配备分类筛选，每行 3 张卡片平铺展示所有已有击杀记录的武器（自动排除近战武器），点击卡片可在右侧详情面板查看爆头率、单场最高击杀、出战次数与追踪按钮。
 
 3. **全量数据统计 (`STATS`)**
-   - 可排序、可搜索的武器与载具明细表（击杀数、爆头数、重型击杀、武器服役星 `100 杀/星`），以及敌方单位击杀明细。
+   - 包含 **6 卡片生涯明细 (`DETAILS`)**（常规作战、作战效率、三大阵营、高价值目标、设施摧毁、荣誉进度）、可排序搜索的武器与载具明细表，以及敌方单位击杀明细。
 
-4. **16 种勋带与 16 种奖章 (`AWARDS`)**
-   - 完整收录 Mod 的 16 种战地 4 勋带及对应 16 枚战地 4 奖章（**每 50 条勋带晋升 1 枚奖章**）。
+4. **勋带奖章、委任任务与狗牌馆 (`AWARDS` / `ASSIGNMENTS` / `DOG TAGS`)**
+   - 16 对战地 4 勋带/奖章配对卡片与右侧详情追踪面板。
+   - 12 项青铜/白银/黄金 **委任任务 (`ASSIGNMENTS`)** 与 12 款可解锁 **狗牌 (`DOG TAGS`)** 实时双槽位预览。
 
-5. **战报历史与实时监控 (`REPORTS` & `IN MISSION`)**
-   - 自动监听 `%USERPROFILE%\Documents\HELLLOG\sessions\`（实时任务 JSONL 流）与 `reports\`（任务结算 JSON）。
-   - 支持单场战报经验值手动修正与战报删除。
+5. **战报历史 2.0 与实时监控 (`REPORTS` & `IN MISSION`)**
+   - 新增战报收藏筛选、阵营英雄横幅、4 项本场高光徽章、得分构成环形图与最佳武器/载具卡片。
+   - 自动监听 `%USERPROFILE%\Documents\HELLLOG\sessions\`（实时任务 JSONL 流）与 `reports\`（任务结算 JSON），支持手动修正经验与删除战报。
 
 6. **个性化设置 (`CUSTOMIZE`) & 三语界面**
    - 支持 **简体中文 / 繁體中文 / English** 一键切换、演示数据（Demo Data）预览模式与自定义遥测数据目录。
 
 ### 快速开始
 
-1. 从 [Releases](https://github.com/Shrimpchu/HELLLOG/releases) 下载 `HELLLOG-v0.2.0-win-x64.exe` 直接运行（便携单文件，无需安装）。
+1. 从 [Releases](https://github.com/Shrimpchu/HELLLOG/releases) 下载 `HELLLOG-v0.3.0-win-x64.exe` 直接运行（便携单文件，无需安装）。
 2. 在《绝地潜兵 2》中安装 **[BF4 Kill Feedback v0.10.0+](https://github.com/Shrimpchu/hd2-bf4-killfeed/releases)** 并保持 `HELLLOG 数据导出` 开启（默认开启）。
 3. 正常进行任务，HELLLOG 会自动在 `%USERPROFILE%\Documents\HELLLOG\` 中实时更新战绩。
 
@@ -52,11 +54,11 @@
 
 ### Features
 
-- **BF4 Battlelog Dashboard (`OVERVIEW`)**: Official HD2 **Lv 1–300** ranks & XP curve, dynamic `0–500` **SKILL** rating, `K/D` / `SPM` / `KPM`, 3-Faction **Service Stars** (`100 missions = 1 ★`), Team Play completion donut, customizable Dual **Dog Tags**, Top Weapons & Vehicles (100% offline assets), Soldier Showcase (enlarged Helldiver portrait over a left-aligned current rank icon backdrop, or Rank Icon mode + custom avatar/background), and recent Battle Reports.
-- **Tiled Weapons Arsenal (`WEAPONS`)**: 3-column tiled gallery displaying all weapons with recorded kills (excluding melee), sorted descending by kills with headshots, heavy kills, and Weapon Service Stars (`100 kills = 1 ★`) progress.
-- **Full Arsenal & Enemy Stats (`STATS`)**: Searchable and sortable weapon/stratagem/vehicle table with Weapon Service Stars (`100 kills = 1 ★`) and enemy breakdown.
-- **16 Ribbons & 16 Medals (`AWARDS`)**: Tracks all 16 BF4 Ribbons and their 16 corresponding BF4 Medals (`50 ribbons = 1 medal`).
-- **Battle Reports & Live Telemetry (`REPORTS` & `IN MISSION`)**: Automatically watches `%USERPROFILE%\Documents\HELLLOG\sessions\` (live JSONL) and `reports\` (post-mission JSON), with per-report XP editing and deletion.
+- **BF4 Battlelog Dashboard (`OVERVIEW`)**: Official HD2 **Lv 1–300** ranks & XP curve, dynamic `0–500` **SKILL** rating, `K/D` / `SPM` / `KPM`, 3-Faction **Service Stars** (`100 missions = 1 ★`), Team Play completion donut, Dual **Dog Tags**, Tracked/Suggested Goals, 6-bar **Completion Level**, 15-match interactive Sparkline, Top Weapons & Vehicles, Soldier Showcase (enlarged Helldiver portrait over a left-aligned current rank icon backdrop), and recent Battle Reports.
+- **Tiled Weapons Arsenal (`WEAPONS`)**: 3-column tiled gallery with category filters (Primary, Secondary, Support, Throwable, Stratagem), excluding melee and sorted descending by kills, plus a sticky right-hand Weapon Inspector (HS%, Elite kills, Best Round, Missions Used, and Track toggle).
+- **Full Arsenal, Details & Enemy Stats (`STATS`)**: 6-card Battlelog **Details** breakdown, searchable/sortable weapon/stratagem/vehicle table, and enemy breakdown.
+- **Awards, Assignments & Dog Tags (`AWARDS`)**: Paired Medal + Ribbon tiles with sticky inspector & Track pinning, 12 Bronze/Silver/Gold **Assignments**, and a 12-tag **Dog Tags** gallery with live dual-slot preview.
+- **Battle Reports 2.0 & Live Telemetry (`REPORTS` & `IN MISSION`)**: Favorite report filtering, faction hero banner, 4 Round Highlight cards, Score Breakdown Donut, Best Weapon/Vehicle cards, plus live JSONL tailing and per-report XP editing/deletion.
 - **Trilingual UI (`CUSTOMIZE`)**: Supports Simplified Chinese, Traditional Chinese, and English, plus Demo Data mode and custom data folder selection.
 
 ### Development

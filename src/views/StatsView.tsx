@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import type { CareerStats, Lang } from '../types';
-import { formatNum } from '../lib/stats';
+import { formatDuration, formatNum } from '../lib/stats';
 import { t } from '../lib/i18n';
 
 interface StatsViewProps {
@@ -11,7 +11,7 @@ interface StatsViewProps {
 type SortKey = 'kills' | 'headshots' | 'heavy' | 'displayName';
 
 export const StatsView: React.FC<StatsViewProps> = ({ stats, lang }) => {
-  const [subTab, setSubTab] = useState<'weapons' | 'enemies'>('weapons');
+  const [subTab, setSubTab] = useState<'details' | 'weapons' | 'enemies'>('details');
   const [search, setSearch] = useState('');
   const [sortKey, setSortKey] = useState<SortKey>('kills');
   const [sortAsc, setSortAsc] = useState(false);
@@ -38,10 +38,20 @@ export const StatsView: React.FC<StatsViewProps> = ({ stats, lang }) => {
     }
   };
 
+  const hsPct = stats.totalKills > 0 ? Math.round((stats.totalHeadshots / stats.totalKills) * 100) : 0;
+  const avgKills = stats.totalMissions > 0 ? Math.round(stats.totalKills / stats.totalMissions) : 0;
+  const topEnemy = stats.enemies[0] ? `${stats.enemies[0].name} (${formatNum(stats.enemies[0].kills)})` : t(lang, 'none');
+
   return (
     <div className="bf-panel">
       <div className="bf-panel-head">
-        <div style={{ display: 'flex', gap: 8 }}>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button
+            className={`bf-btn ${subTab === 'details' ? 'bf-btn-primary' : ''}`}
+            onClick={() => setSubTab('details')}
+          >
+            {t(lang, 'detailsTab')}
+          </button>
           <button
             className={`bf-btn ${subTab === 'weapons' ? 'bf-btn-primary' : ''}`}
             onClick={() => setSubTab('weapons')}
@@ -68,7 +78,187 @@ export const StatsView: React.FC<StatsViewProps> = ({ stats, lang }) => {
       </div>
 
       <div className="bf-panel-body">
-        {subTab === 'weapons' ? (
+        {subTab === 'details' ? (
+          <div className="grid-3" style={{ marginBottom: 0 }}>
+            <section className="bf-panel">
+              <div className="bf-panel-head">
+                <span>{t(lang, 'combatCard')}</span>
+              </div>
+              <div className="bf-panel-body details-card-list">
+                <div className="details-row">
+                  <span>{t(lang, 'kills')}</span>
+                  <strong style={{ color: 'var(--bf-amber)' }}>{formatNum(stats.totalKills)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'liveDeaths')}</span>
+                  <strong>{formatNum(stats.totalDeaths)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'kd')}</span>
+                  <strong>{stats.kd.toFixed(2)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'headshots')}</span>
+                  <strong>{formatNum(stats.totalHeadshots)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'headshotRate')}</span>
+                  <strong>{hsPct}%</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'totalHits')}</span>
+                  <strong>{formatNum(stats.totalHits)}</strong>
+                </div>
+              </div>
+            </section>
+
+            <section className="bf-panel">
+              <div className="bf-panel-head">
+                <span>{t(lang, 'efficiencyCard')}</span>
+              </div>
+              <div className="bf-panel-body details-card-list">
+                <div className="details-row">
+                  <span>{t(lang, 'score')}</span>
+                  <strong style={{ color: 'var(--bf-amber)' }}>{formatNum(stats.totalScore)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'spm')}</span>
+                  <strong>{formatNum(stats.spm)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'kpm')}</span>
+                  <strong>{stats.kpm.toFixed(2)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'time')}</span>
+                  <strong>{formatDuration(stats.totalDurationSec)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'avgKills')}</span>
+                  <strong>{formatNum(avgKills)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'maxStreak')}</span>
+                  <strong>{formatNum(stats.maxKillStreak)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'damageDealt')}</span>
+                  <strong>{formatNum(stats.totalDamageDealt)}</strong>
+                </div>
+              </div>
+            </section>
+
+            <section className="bf-panel">
+              <div className="bf-panel-head">
+                <span>{t(lang, 'factionsCard')}</span>
+              </div>
+              <div className="bf-panel-body details-card-list">
+                <div className="details-row">
+                  <span>{t(lang, 'terminids')}</span>
+                  <strong>
+                    {formatNum(stats.factionKills.terminids)} ({stats.factionMissions.terminids.count})
+                  </strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'automatons')}</span>
+                  <strong>
+                    {formatNum(stats.factionKills.automatons)} ({stats.factionMissions.automatons.count})
+                  </strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'illuminate')}</span>
+                  <strong>
+                    {formatNum(stats.factionKills.illuminate)} ({stats.factionMissions.illuminate.count})
+                  </strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'completion')}</span>
+                  <strong style={{ color: 'var(--bf-amber)' }}>{stats.completionRate}%</strong>
+                </div>
+              </div>
+            </section>
+
+            <section className="bf-panel">
+              <div className="bf-panel-head">
+                <span>{t(lang, 'hvtCard')}</span>
+              </div>
+              <div className="bf-panel-body details-card-list">
+                <div className="details-row">
+                  <span>{t(lang, 'heavyCol')}</span>
+                  <strong style={{ color: 'var(--bf-amber)' }}>{formatNum(stats.totalHeavyKills)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'eliteCol')}</span>
+                  <strong>{formatNum(stats.totalEliteKills)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'distinctEnemies')}</span>
+                  <strong>{stats.enemies.length}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'topEnemy')}</span>
+                  <strong style={{ textAlign: 'right' }}>{topEnemy}</strong>
+                </div>
+              </div>
+            </section>
+
+            <section className="bf-panel">
+              <div className="bf-panel-head">
+                <span>{t(lang, 'structuresCard')}</span>
+              </div>
+              <div className="bf-panel-body details-card-list">
+                <div className="details-row">
+                  <span>{t(lang, 'structures')}</span>
+                  <strong style={{ color: 'var(--bf-amber)' }}>{formatNum(stats.totalStructures)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'nestLabel')}</span>
+                  <strong>{formatNum(stats.structureBreakdown.nest)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'fabricatorLabel')}</span>
+                  <strong>{formatNum(stats.structureBreakdown.fabricator)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'bulkFabLabel')}</span>
+                  <strong>{formatNum(stats.structureBreakdown.bulk_fabricator)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'warpshipLabel')}</span>
+                  <strong>{formatNum(stats.structureBreakdown.warpship)}</strong>
+                </div>
+              </div>
+            </section>
+
+            <section className="bf-panel">
+              <div className="bf-panel-head">
+                <span>{t(lang, 'honorsCard')}</span>
+              </div>
+              <div className="bf-panel-body details-card-list">
+                <div className="details-row">
+                  <span>{t(lang, 'rank')}</span>
+                  <strong style={{ color: 'var(--bf-amber)' }}>LV {stats.rank.level}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'skill')}</span>
+                  <strong>{stats.skill}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'totalMedals')}</span>
+                  <strong>{formatNum(stats.totalMedals)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'totalRibbons')}</span>
+                  <strong>{formatNum(stats.totalRibbons)}</strong>
+                </div>
+                <div className="details-row">
+                  <span>{t(lang, 'weaponStars')}</span>
+                  <strong>★ {formatNum(stats.totalWeaponStars)}</strong>
+                </div>
+              </div>
+            </section>
+          </div>
+        ) : subTab === 'weapons' ? (
           combinedArsenal.length === 0 ? (
             <div style={{ color: 'var(--text-muted)', fontSize: 13 }}>{t(lang, 'noWeaponData')}</div>
           ) : (

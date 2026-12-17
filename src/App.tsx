@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import type { AppState, Lang, Profile, TabId } from './types';
+import type { AppState, Lang, Profile, TabId, TrackedGoal } from './types';
 import { computeCareerStats } from './lib/stats';
+import { computeAssignments, getUnlockedDogTagIds } from './lib/progression';
 import { Header } from './components/Header';
 import { OnboardingModal } from './components/OnboardingModal';
 import { OverviewView } from './views/OverviewView';
@@ -28,6 +29,8 @@ const FALLBACK_STATE: AppState = {
     onboarded: true,
     demoMode: true,
     reportXpOverrides: {},
+    favoriteReportIds: [],
+    trackedGoals: [],
   },
   dataDir: 'Documents\\HELLLOG',
   reports: [],
@@ -37,6 +40,7 @@ const FALLBACK_STATE: AppState = {
 export const App: React.FC = () => {
   const [state, setState] = useState<AppState | null>(null);
   const [activeTab, setActiveTab] = useState<TabId>('overview');
+  const [awardsSubTab, setAwardsSubTab] = useState<'awards' | 'assignments' | 'dogtags'>('awards');
   const [selectedReportId, setSelectedReportId] = useState<string | null>(null);
 
   useEffect(() => {
@@ -56,6 +60,14 @@ export const App: React.FC = () => {
   const stats = useMemo(
     () => computeCareerStats(current.profile, current.reports),
     [current.profile, current.reports]
+  );
+  const assignments = useMemo(
+    () => computeAssignments(stats, current.reports),
+    [stats, current.reports]
+  );
+  const unlockedDogTags = useMemo(
+    () => getUnlockedDogTagIds(assignments),
+    [assignments]
   );
 
   const saveProfile = async (patch: Partial<Profile>) => {
@@ -106,6 +118,24 @@ export const App: React.FC = () => {
     setState(next);
   };
 
+  const handleToggleTrack = (goal: TrackedGoal) => {
+    const existing = current.profile.trackedGoals || [];
+    const exists = existing.some((g) => g.kind === goal.kind && g.id === goal.id);
+    const nextGoals = exists
+      ? existing.filter((g) => !(g.kind === goal.kind && g.id === goal.id))
+      : [...existing, goal].slice(-4);
+    saveProfile({ trackedGoals: nextGoals });
+  };
+
+  const handleToggleFavorite = (sessionId: string) => {
+    const existing = current.profile.favoriteReportIds || [];
+    const exists = existing.includes(sessionId);
+    const nextFavs = exists
+      ? existing.filter((id) => id !== sessionId)
+      : [...existing, sessionId];
+    saveProfile({ favoriteReportIds: nextFavs });
+  };
+
   const bgStyle = current.profile.customBgDataUrl
     ? { backgroundImage: `url("${current.profile.customBgDataUrl}")` }
     : undefined;
@@ -132,16 +162,39 @@ export const App: React.FC = () => {
               profile={current.profile}
               stats={stats}
               reports={current.reports}
+              assignments={assignments}
               liveSession={current.liveSession}
               onOpenReport={(sid) => {
                 setSelectedReportId(sid);
                 setActiveTab('reports');
               }}
+              onToggleTrack={handleToggleTrack}
+              onOpenDogTags={() => {
+                setAwardsSubTab('dogtags');
+                setActiveTab('awards');
+              }}
+              onToggleFavorite={handleToggleFavorite}
             />
           )}
-          {activeTab === 'weapons' && <WeaponsView stats={stats} lang={current.profile.lang} />}
+          {activeTab === 'weapons' && (
+            <WeaponsView
+              stats={stats}
+              lang={current.profile.lang}
+              trackedGoals={current.profile.trackedGoals || []}
+              onToggleTrack={handleToggleTrack}
+            />
+          )}
           {activeTab === 'stats' && <StatsView stats={stats} lang={current.profile.lang} />}
-          {activeTab === 'awards' && <AwardsView awards={stats.awards} lang={current.profile.lang} />}
+          {activeTab === 'awards' && (
+            <AwardsView
+              stats={stats}
+              profile={current.profile}
+              assignments={assignments}
+              initialSubTab={awardsSubTab}
+              onToggleTrack={handleToggleTrack}
+              onSaveProfile={saveProfile}
+            />
+          )}
           {activeTab === 'reports' && (
             <ReportsView
               reports={current.reports}
@@ -150,12 +203,14 @@ export const App: React.FC = () => {
               onSelect={setSelectedReportId}
               onEditXp={handleEditXp}
               onDelete={handleDeleteReport}
+              onToggleFavorite={handleToggleFavorite}
             />
           )}
           {activeTab === 'customize' && (
             <CustomizeView
               profile={current.profile}
               dataDir={current.dataDir}
+              unlockedDogTags={unlockedDogTags}
               onSave={saveProfile}
               onPickImage={handlePickImage}
               onPickDataDir={handlePickDataDir}
