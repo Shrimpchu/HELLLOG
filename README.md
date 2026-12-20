@@ -44,6 +44,11 @@
 2. 在《绝地潜兵 2》中安装 **[BF4 Kill Feedback v0.10.0+](https://github.com/Shrimpchu/hd2-bf4-killfeed/releases)** 并保持 `HELLLOG 数据导出` 开启（默认开启）。
 3. 正常进行任务，HELLLOG 会自动在 `%USERPROFILE%\Documents\HELLLOG\` 中实时更新战绩。
 
+### 开源协议
+
+本项目采用 **MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)** 协议开源，详见 [LICENSE](./LICENSE)。  
+`Copyright (c) 2026 Shrimpchu`
+
 ---
 
 <a id="english"></a>
@@ -68,3 +73,8 @@ npm install
 npm run typecheck
 npm run dist:win
 ```
+
+### License
+
+Licensed under the **MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)**. See [LICENSE](./LICENSE) for the full license text.  
+`Copyright (c) 2026 Shrimpchu`

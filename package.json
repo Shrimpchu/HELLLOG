@@ -4,7 +4,7 @@
   "description": "Battlefield 4 Battlelog-styled desktop companion and career telemetry dashboard for Helldivers 2.",
   "main": "electron/main.cjs",
   "author": "Shrimpchu",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "scripts": {
     "dev:vite": "vite",
     "build:vite": "vite build",

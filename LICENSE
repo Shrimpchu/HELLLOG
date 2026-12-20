@@ -1,0 +1,35 @@
+MIT + NO CLAUDE License (MITNC-1.0)
+
+Copyright (c) 2026 Shrimpchu
+
+Permission is hereby granted, free of charge, to any person or entity obtaining a copy
+of this software and associated documentation files (the "Software"), to deal in the
+Software without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the following
+conditions:
+
+1. EXCLUSION OF ANTHROPIC:
+The permissions granted above explicitly DO NOT apply to Anthropic, PBC, its affiliates,
+subsidiaries, or any successors, nor to any employees, contractors, or personnel acting
+on their behalf. Furthermore, this license denies permission to any Anthropic-operated
+or commissioned web crawlers, scrapers, data ingestion tools, training pipelines,
+post-training, fine-tuning, reinforcement learning, distillation, evaluation or
+benchmarking frameworks, products, and internal research models.
+
+2. TEXT AND DATA MINING (TDM) RESERVATION:
+The copyright holder expressly reserves all rights with respect to Text and Data Mining (TDM)
+and machine learning training rights, including any applicable opt-outs under Article 4(3)
+of EU Directive 2019/790 (Digital Single Market Directive) and any similar local legislation,
+as they apply to the parties excluded in Section 1.
+
+3. CONDITIONS:
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
